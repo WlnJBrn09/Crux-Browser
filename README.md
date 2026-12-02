@@ -139,7 +139,8 @@ See the spec for isolation, the Wayland protocols used, and known limits.
   ```
 
 ### Version Scheme
-Crux uses a dual-version convention managed by `build/util/version.py`:
+Crux uses a dual-version convention managed by
+`crux-tools version` (`tools/crux_tools/`):
 - `../chrome/VERSION.chromium` holds the upstream Chromium version
   (`159.0.8154.18`).
 - `../chrome/VERSION` holds `MAJOR=159` (Chromium milestone) plus the Crux
@@ -150,15 +151,15 @@ Crux uses a dual-version convention managed by `build/util/version.py`:
 
 To resync versions after bumping `package.json`:
 ```bash
-python3 build/util/version.py update --crux-version 1.102.28 ../chrome/VERSION
-python3 build/util/version.py gen ../chrome/VERSION
+cargo run --release --quiet --manifest-path tools/crux_tools/Cargo.toml -- version update --crux-version 1.102.28 ../chrome/VERSION
+cargo run --release --quiet --manifest-path tools/crux_tools/Cargo.toml -- version gen ../chrome/VERSION
 ```
 
 ## Verification & Testing
 
-1. **Policy, Branding, Patch, Localization & Build-Artifact Suite (Python):**
+1. **Policy, Branding, Patch, Localization & Build-Artifact Suite (Rust):**
    ```bash
-   python3 test/debloat_defaults_test.py -v
+   cargo run --release --quiet --manifest-path tools/crux_tools/Cargo.toml -- verify -v
    # or via package.json script:
    pnpm run test:crux
    ```
@@ -179,7 +180,7 @@ Upstream keeps editing the removed files, so merges show modify/delete
 conflicts; resolve them by re-running (after a Linux build exists):
 
 ```bash
-python3 script/crux_prune_platforms.py --out-dir ../out/Release --apply
+cargo run --release --quiet --manifest-path tools/crux_tools/Cargo.toml -- prune-platforms --out-dir ../out/Release --apply
 ```
 
 The script only removes a file if the Linux build neither compiles, includes
@@ -193,7 +194,7 @@ name. The upstream name survives only where it names something external:
 licence notices (MPL-2.0 requires keeping them), hostnames/URLs of servers and
 sites run by others, third-party npm/crate names, and header/SKU/app-id values
 those servers expect. After an upstream merge, run
-`python3 script/crux_rename_upstream.py apply`, then regenerate patches;
+`cargo run --release --quiet --manifest-path tools/crux_tools/Cargo.toml -- rename-upstream apply`, then regenerate patches;
 `check` (run by the verification suite) lists anything left over.
 
 ## Patch Management

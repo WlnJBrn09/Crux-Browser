@@ -142,9 +142,15 @@ async function applyPatches(printPatchFailuresInJson?: boolean) {
   }
 
   util.run(
-    'python3',
+    'cargo',
     [
-      path.join(config.cruxCoreDir, 'build', 'util', 'version.py'),
+      'run',
+      '--release',
+      '--quiet',
+      '--manifest-path',
+      path.join(config.cruxCoreDir, 'tools', 'crux_tools', 'Cargo.toml'),
+      '--',
+      'version',
       'update',
       path.join(config.srcDir, 'chrome', 'VERSION'),
       '--crux-version',

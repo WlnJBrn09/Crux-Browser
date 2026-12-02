@@ -347,7 +347,7 @@ def __wrap_python_with_chromium_src_inputs_handler(ctx, rule, handlers):
 
         # Create handler with Crux-specific utility files and other inputs.
         handlers[new_handler_name] = __create_handler([
-            "crux/script/crux_chromium_utils.py",
+            "crux/script/crux_chromium_utils.abi3.so",
             "crux/script/override_utils.py",
             "crux/tools/typescript/tsc_timeout_retry.py",
         ])
