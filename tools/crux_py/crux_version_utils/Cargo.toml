@@ -1,0 +1,12 @@
+[package]
+name = "crux_version_utils"
+version = "0.1.0"
+edition = "2021"
+license = "MPL-2.0"
+
+[lib]
+name = "crux_version_utils"
+crate-type = ["cdylib"]
+
+[dependencies]
+pyo3 = { workspace = true }

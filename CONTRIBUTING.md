@@ -7,7 +7,7 @@ parent `src/` directory by `pnpm run init`.
 ## Ground rules
 
 - **Arch Linux only.** macOS, Windows, Android, and iOS code is pruned from the
-  tree. Don't reintroduce it; `script/crux_prune_platforms.py` re-applies the
+  tree. Don't reintroduce it; `crux-tools prune-platforms` re-applies the
   prune after an upstream merge.
 - **Never edit the Chromium tree (`../`) directly.** Every change to Chromium
   must be a patch in `patches/` (see below). A sync reverts untracked edits
@@ -16,7 +16,7 @@ parent `src/` directory by `pnpm run init`.
   Crux name. The upstream name survives only in licence notices, external
   hostnames/URLs, third-party package names, and server-expected header/SKU
   values. After an upstream merge run
-  `python3 script/crux_rename_upstream.py apply`, then regenerate patches;
+  `cargo run --release --quiet --manifest-path tools/crux_tools/Cargo.toml -- rename-upstream apply`, then regenerate patches;
   `check` lists anything left over.
 - **Keep comments and commit messages succinct** — the essential "why" only.
 
@@ -33,7 +33,7 @@ Run the verification suite (policy, branding, patch, localization, prune, and
 build-artifact checks):
 
 ```bash
-python3 test/debloat_defaults_test.py -v
+cargo run --release --quiet --manifest-path tools/crux_tools/Cargo.toml -- verify -v
 # or: pnpm run test:crux
 ```
 
@@ -54,6 +54,6 @@ pushes and pull requests.
 After bumping `package.json`, resync:
 
 ```bash
-python3 build/util/version.py update --crux-version <x.y.z> ../chrome/VERSION
-python3 build/util/version.py gen ../chrome/VERSION
+cargo run --release --quiet --manifest-path tools/crux_tools/Cargo.toml -- version update --crux-version <x.y.z> ../chrome/VERSION
+cargo run --release --quiet --manifest-path tools/crux_tools/Cargo.toml -- version gen ../chrome/VERSION
 ```

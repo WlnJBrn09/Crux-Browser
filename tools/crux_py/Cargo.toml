@@ -1,0 +1,14 @@
+[workspace]
+resolver = "2"
+members = [
+    "crux_app_bundle_utils",
+    "crux_chromium_utils",
+    "crux_license_helper",
+    "crux_version_utils",
+]
+
+[workspace.dependencies]
+pyo3 = { version = "0.30", features = ["extension-module", "abi3-py39"] }
+
+[profile.release]
+opt-level = 2

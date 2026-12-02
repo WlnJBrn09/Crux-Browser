@@ -132,7 +132,7 @@ execution:
    `.pdl`, `.json`, `.html`, etc.)
 2. For each input file, checks if a `crux/chromium_src/` override exists
 3. Adds all found overrides to the action's input list
-4. Ensures Crux utility scripts (`crux_chromium_utils.py`,
+4. Ensures Crux utility scripts (`crux_chromium_utils.abi3.so`,
    `override_utils.py`) are uploaded for remote execution
 
 The handler also attaches a remote wrapper script that:

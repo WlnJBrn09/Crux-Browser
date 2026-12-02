@@ -54,7 +54,7 @@ def merge_rewrapper_cfg(rewrapper_cfg, tool, _host_os):
                         '{src_dir}/buildtools/reclient_cfgs/python/'
                         'python_remote_wrapper'
                     ),
-                    '{src_dir}/crux/script/crux_chromium_utils.py',
+                    '{src_dir}/crux/script/crux_chromium_utils.abi3.so',
                     '{src_dir}/crux/script/override_utils.py',
                 ],
                 'remote_wrapper': (

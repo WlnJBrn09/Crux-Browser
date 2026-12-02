@@ -32,7 +32,7 @@
     "mass_rename": "node ./build/commands/scripts/commands.js mass_rename",
     "docs": "node ./build/commands/scripts/commands.js docs",
     "test": "node ./build/commands/scripts/test.ts",
-    "test:crux": "python3 ./test/debloat_defaults_test.py",
+    "test:crux": "cargo run --release --quiet --manifest-path tools/crux_tools/Cargo.toml -- verify",
     "list_affected_tests": "node ./build/commands/scripts/commands.js list_affected_tests",
     "test:scripts": "node ./build/commands/scripts/testScripts.ts",
     "eslint": "eslint --quiet .",

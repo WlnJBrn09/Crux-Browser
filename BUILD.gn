@@ -834,35 +834,14 @@ if (current_toolchain == host_toolchain) {
 }
 
 if (is_win && enable_resource_allowlist_generation) {
-  # Merge chrome_resource_allowlist and wireguard resources allowlist to keep
-  # wireguard resources in pak files. When VPN is disabled, just copy the chrome
-  # allowlist.
-  if (enable_crux_vpn_v1) {
-    action("merge_allowlists") {
-      deps = [
-        "//crux/browser/crux_vpn/win/crux_vpn_wireguard_service:wireguard_resource_allowlist",
-        "//chrome:resource_allowlist",
-      ]
-
-      script = "//crux//resources/crux_allowlist.py"
-      source_allowlist = "$root_gen_dir/chrome/chrome_resource_allowlist.txt"
-      args = [
-        "--repack_allowlist",
-        rebase_path(source_allowlist, root_build_dir),
-        "--crux_allowlist",
-        rebase_path(wireguard_resource_allowlist_file, root_build_dir),
-        "--output",
-        rebase_path(crux_allowlist_file, root_build_dir),
-      ]
-
-      outputs = [ crux_allowlist_file ]
-    }
-  } else {
-    # When VPN is disabled, just copy the chrome resource allowlist.
-    copy("merge_allowlists") {
-      deps = [ "//chrome:resource_allowlist" ]
-      sources = [ "$root_gen_dir/chrome/chrome_resource_allowlist.txt" ]
-      outputs = [ crux_allowlist_file ]
-    }
+  # Crux VPN is compile-time disabled (asserted in
+  # //crux/components/crux_vpn/common/buildflags), so there is no wireguard
+  # allowlist to merge: just copy the chrome resource allowlist. The former
+  # merge action (resources/crux_allowlist.py) now lives in Rust as
+  # `crux-tools allowlist` for manual use.
+  copy("merge_allowlists") {
+    deps = [ "//chrome:resource_allowlist" ]
+    sources = [ "$root_gen_dir/chrome/chrome_resource_allowlist.txt" ]
+    outputs = [ crux_allowlist_file ]
   }
 }

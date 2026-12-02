@@ -13,12 +13,12 @@ jobs:
     container: archlinux:latest
     steps:
       - name: Install tools
-        run: pacman -Syu --noconfirm --needed git python
+        run: pacman -Syu --noconfirm --needed git rust
       - uses: actions/checkout@v5
       - name: Mark workspace safe for git
         run: git config --global --add safe.directory '*'
       - name: Run Crux verification suite
-        run: python3 ./test/debloat_defaults_test.py -v
+        run: cargo run --release --quiet --manifest-path tools/crux_tools/Cargo.toml -- verify -v
 
   packaging-lint:
     runs-on: ubuntu-latest
