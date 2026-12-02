@@ -3,8 +3,15 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-import { spawnSync } from 'node:child_process'
+// Implementation lives in Rust (tools/crux_node); this loader re-exports it.
+import nativeImport from './crux_build_native.cjs'
 import type { ChildProcess } from 'node:child_process'
+
+interface CruxBuildNative {
+  killProcessTree(child: ChildProcess | null): void
+}
+
+const native = nativeImport as unknown as CruxBuildNative
 
 /**
  * Stop a process and its descendants. On Windows, `child.kill()` often only
@@ -12,48 +19,5 @@ import type { ChildProcess } from 'node:child_process'
  * `pgrep -P` is used to walk descendants before SIGKILL (same idea as `/T`).
  */
 export function killProcessTree(child: ChildProcess | null | undefined) {
-  if (!child?.pid) {
-    return
-  }
-  if (process.platform === 'win32') {
-    killWindowsProcessSubtree(child.pid)
-  } else {
-    killPosixProcessSubtree(child.pid)
-  }
-}
-
-/** Kill `pid` and every descendant (Windows). Uses `taskkill /T /F`. */
-function killWindowsProcessSubtree(pid: number) {
-  spawnSync('taskkill', ['/PID', String(pid), '/T', '/F'], {
-    stdio: 'ignore',
-    windowsHide: true,
-  })
-}
-
-/** Kill `pid` and every descendant (POSIX). */
-function killPosixProcessSubtree(pid: number) {
-  for (const childPid of getDirectChildPidsOnPosix(pid)) {
-    killPosixProcessSubtree(childPid)
-  }
-  try {
-    process.kill(pid, 'SIGKILL')
-  } catch {
-    // Process may already have exited.
-  }
-}
-
-function getDirectChildPidsOnPosix(ppid: number): number[] {
-  const result = spawnSync('pgrep', ['-P', String(ppid)], {
-    encoding: 'utf8',
-    stdio: ['ignore', 'pipe', 'pipe'],
-  })
-  if (result.status !== 0) {
-    return []
-  }
-  return result.stdout
-    .trim()
-    .split('\n')
-    .filter(Boolean)
-    .map((s) => parseInt(s, 10))
-    .filter((n) => !Number.isNaN(n))
+  native.killProcessTree(child ?? null)
 }

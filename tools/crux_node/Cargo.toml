@@ -1,0 +1,24 @@
+[package]
+name = "crux_build_native"
+version = "0.1.0"
+edition = "2021"
+license = "MPL-2.0"
+description = "Rust N-API addon carrying the former calculateFileChecksum/ciDetect/commandsUtils/processUtil build-lib logic"
+
+[lib]
+name = "crux_build_native"
+crate-type = ["cdylib"]
+
+[dependencies]
+libc = "0.2"
+md-5 = "0.10"
+napi = { version = "3", features = ["napi9"] }
+napi-derive = "3"
+sha1 = "0.10"
+sha2 = "0.10"
+
+[build-dependencies]
+napi-build = "2"
+
+[profile.release]
+opt-level = 2
