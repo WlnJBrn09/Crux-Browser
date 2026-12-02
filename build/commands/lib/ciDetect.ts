@@ -3,38 +3,27 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-export const isTeamcity = process.env.TEAMCITY_VERSION !== undefined
+// Implementation lives in Rust (tools/crux_node); this loader re-exports it.
+import nativeImport from './crux_build_native.cjs'
+
+interface CruxBuildNative {
+  isTeamcity(): boolean
+  detectCi(env?: NodeJS.ProcessEnv): boolean
+  activeAiAgentEnvVars(env?: NodeJS.ProcessEnv): string[]
+}
+
+const native = nativeImport as unknown as CruxBuildNative
+
+export const isTeamcity = native.isTeamcity()
 
 export function detectCI(env: NodeJS.ProcessEnv = process.env): boolean {
-  // TODO(http://brave.dev/b/56449): Experimental implementation for integration
-  // with our bots generator.
-  // A recipe sets this; what CI still needs comes from its builder instead.
-  if (env.CRUX_RECIPES_ENGINE !== undefined) {
-    return false
-  }
-  return env.BUILD_ID !== undefined || env.TEAMCITY_VERSION !== undefined
+  return native.detectCi(env)
 }
 
 export const isCI = detectCI()
 
-// Matches depot_tools' `gclient_utils.AI_AGENT_ENV_VARS`.
-const AI_AGENT_ENV_VARS = [
-  'GEMINI_CLI',
-  'CLAUDECODE',
-  'ANTIGRAVITY_AGENT',
-  'CODEX_SANDBOX',
-  'CURSOR_AGENT',
-  'COPILOT_CLI',
-  'AI_AGENT',
-]
-
 export function activeAiAgentEnvVars(
   env: NodeJS.ProcessEnv = process.env,
 ): string[] {
-  return AI_AGENT_ENV_VARS.filter((name) => {
-    const value = env[name]
-    return (
-      value !== undefined && !['', '0', 'false'].includes(value.toLowerCase())
-    )
-  })
+  return native.activeAiAgentEnvVars(env)
 }
