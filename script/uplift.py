@@ -33,21 +33,26 @@ from lib.github import (
 
 
 class PrConfig:
-    channel_names = channels()
-    channels_to_process = []
-    is_verbose = False
-    is_dryrun = False
-    branches_to_push = []
-    master_pr_number = -1
-    github_token = None
-    team_reviewers = ['uplift-approvers']
-    parsed_owners = []
-    milestones = None
-    title = None
-    labels = []
+    def __init__(self):
+        self.channel_names = channels()
+        self.channels_to_process = []
+        self.is_verbose = False
+        self.is_dryrun = False
+        self.branches_to_push = []
+        self.master_pr_number = -1
+        self.github_token = None
+        self.team_reviewers = ['uplift-approvers']
+        self.parsed_owners = []
+        self.milestones = None
+        self.title = None
+        self.labels = []
 
     def initialize(self, args):
         try:
+            self.channels_to_process = []
+            self.branches_to_push = []
+            self.parsed_owners = []
+            self.labels = []
             self.is_verbose = args.verbose
             self.is_dryrun = args.dry_run
             self.title = args.title
@@ -92,21 +97,34 @@ def is_nightly(channel):
 
 # given something like "1.5.2", return branch version ("1.5.x")
 def get_current_version_branch(version):
-    version = str(version)
+    version = str(version).strip()
+    if not version:
+        raise ValueError('Version string cannot be empty')
     if version[0] == 'v':
         version = version[1:]
     parts = version.split('.', 3)
+    if len(parts) < 3 or not parts[0].isdigit() or not parts[1].isdigit():
+        raise ValueError(f'Invalid version string: {version!r}')
     parts[2] = 'x'
     return '.'.join(parts)
 
 
 # given something like "1.6.x", get previous version ("1.5.x")
 def get_previous_version_branch(version):
-    version = str(version)
+    version = str(version).strip()
+    if not version:
+        raise ValueError('Version string cannot be empty')
     if version[0] == 'v':
         version = version[1:]
     parts = version.split('.', 3)
-    parts[1] = str(int(parts[1]) - 1)
+    if len(parts) < 3 or not parts[0].isdigit() or not parts[1].isdigit():
+        raise ValueError(f'Invalid version string: {version!r}')
+    minor = int(parts[1])
+    if minor <= 0:
+        raise ValueError(
+            f'Cannot compute previous minor version for: {version!r}'
+        )
+    parts[1] = str(minor - 1)
     parts[2] = 'x'
     return '.'.join(parts)
 

@@ -248,6 +248,15 @@ TEST(CruxMouseKeysTest, ReleaseRunsEvenWhenInactive) {
   EXPECT_TRUE(m.OnKeyReleased(Key::kSpace, kChord).release_left);
 }
 
+TEST(CruxMouseKeysTest, CancelClearsConsumedSpaceState) {
+  KeyStateMachine m;
+  ASSERT_TRUE(m.OnKeyPressed(Key::kSpace, kChord, false, true).consume);
+  const KeyResult cancelled = m.Cancel();
+  EXPECT_TRUE(cancelled.release_left);
+  // A subsequent plain Space release must not be swallowed after cancellation.
+  EXPECT_FALSE(m.OnKeyReleased(Key::kSpace, kNone).consume);
+}
+
 TEST(CruxMouseKeysTest, PhysicalButtonClearsSyntheticHold) {
   KeyStateMachine m;
   m.OnKeyPressed(Key::kSpace, kChord, false, true);
@@ -337,6 +346,32 @@ TEST(CruxArrowScrollTest, AccelerationOffUsesBaseSpeed) {
   t.OnArrowKeyDown(1, false, now);
   now += base::Seconds(5);
   EXPECT_DOUBLE_EQ(t.OnArrowKeyDown(1, true, now), 2.0);
+}
+
+TEST(CruxArrowScrollTest, ReleasingOtherArrowDoesNotResetActiveHold) {
+  ArrowScrollTracker t;
+  t.set_settings({.acceleration_enabled = true,
+                  .base_speed = 1.0,
+                  .max_speed = 4.5});
+  base::TimeTicks now = base::TimeTicks() + base::Seconds(1);
+  // Hold Up, then switch to holding Down, then release Up.
+  t.OnArrowKeyDown(-1, false, now);
+  now += base::Milliseconds(33);
+  t.OnArrowKeyDown(1, false, now);
+  for (int i = 0; i < 20; ++i) {
+    now += base::Milliseconds(33);
+    t.OnArrowKeyDown(1, true, now);
+  }
+  const double before = t.OnArrowKeyDown(1, true, now);
+  EXPECT_GT(before, 2.0);
+  // Releasing Up must not reset the active Down ramp.
+  t.OnArrowKeyUp(-1);
+  now += base::Milliseconds(33);
+  EXPECT_GE(t.OnArrowKeyDown(1, true, now), before);
+  // Releasing Down resets the ramp.
+  t.OnArrowKeyUp(1);
+  now += base::Milliseconds(33);
+  EXPECT_DOUBLE_EQ(t.OnArrowKeyDown(1, true, now), 1.0);
 }
 
 TEST(CruxArrowScrollTest, SettingsAreSanitized) {

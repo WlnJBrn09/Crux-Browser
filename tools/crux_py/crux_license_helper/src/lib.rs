@@ -8,7 +8,7 @@ use std::path::{Path, PathBuf};
 use std::process::Command;
 use std::sync::{Mutex, OnceLock};
 
-use pyo3::exceptions::PyValueError;
+use pyo3::exceptions::{PyKeyError, PyOSError, PyRuntimeError, PyTypeError, PyValueError};
 use pyo3::prelude::*;
 use pyo3::types::{PyAny, PyDict, PyList, PySet, PyTuple};
 
@@ -40,21 +40,33 @@ fn get_rust_workspace_transitive_deps(root: &str, workspace: &str) -> PyResult<V
             .map_err(|e| PyValueError::new_err(format!("parsing {}: {e}", path.display())))
     };
     let ws_toml = parse_toml(&ws_abs.join("Cargo.toml"))?;
-    let members: Vec<String> = ws_toml["workspace"]["members"]
+    let workspace_table = ws_toml
+        .get("workspace")
+        .ok_or_else(|| PyKeyError::new_err("workspace"))?
+        .as_table()
+        .ok_or_else(|| PyTypeError::new_err("workspace must be a table"))?;
+    let members: Vec<String> = workspace_table
+        .get("members")
+        .ok_or_else(|| PyKeyError::new_err("members"))?
         .as_array()
-        .map(|a| {
-            a.iter()
-                .filter_map(|v| v.as_str().map(str::to_string))
-                .collect()
+        .ok_or_else(|| PyTypeError::new_err("workspace.members must be an array"))?
+        .iter()
+        .map(|v| {
+            v.as_str()
+                .map(str::to_string)
+                .ok_or_else(|| PyTypeError::new_err("workspace.members entries must be strings"))
         })
-        .unwrap_or_default();
+        .collect::<PyResult<Vec<_>>>()?;
 
     let mut direct: HashSet<String> = HashSet::new();
     for member in &members {
         let member_toml = parse_toml(&ws_abs.join(member).join("Cargo.toml"))?;
-        if let Some(deps) = member_toml.get("dependencies").and_then(|d| d.as_table()) {
-            direct.extend(deps.keys().cloned());
-        }
+        let deps = member_toml
+            .get("dependencies")
+            .ok_or_else(|| PyKeyError::new_err("dependencies"))?
+            .as_table()
+            .ok_or_else(|| PyTypeError::new_err("dependencies must be a table"))?;
+        direct.extend(deps.keys().cloned());
     }
 
     let vendor_dir = ws_abs.join("vendor");
@@ -161,20 +173,19 @@ fn root_py<'py, T>(bound: &Bound<'py, T>) -> Python<'py> {
     bound.py()
 }
 
-fn contains_files(path: &Path) -> bool {
+fn contains_files(path: &Path) -> std::io::Result<bool> {
     let mut stack = vec![path.to_path_buf()];
     while let Some(dir) = stack.pop() {
-        if let Ok(entries) = std::fs::read_dir(&dir) {
-            for entry in entries.flatten() {
-                match entry.file_type() {
-                    Ok(t) if t.is_dir() => stack.push(entry.path()),
-                    Ok(_) => return true,
-                    Err(_) => {}
-                }
+        for entry in std::fs::read_dir(&dir)? {
+            let entry = entry?;
+            if entry.file_type()?.is_dir() {
+                stack.push(entry.path());
+            } else {
+                return Ok(true);
             }
         }
     }
-    false
+    Ok(false)
 }
 
 #[pyfunction]
@@ -186,7 +197,7 @@ fn contains_files_py(path: &str) -> PyResult<bool> {
             "{path} not found"
         )));
     }
-    Ok(contains_files(p))
+    contains_files(p).map_err(|e| PyOSError::new_err(format!("reading {path}: {e}")))
 }
 
 #[pyfunction]
@@ -210,16 +221,41 @@ fn check_crux_missing_license(
     let crux_dir = script_path(py)
         .and_then(|p| p.parent().map(|p| p.to_path_buf()))
         .unwrap_or_default();
+    let status_arg = format!("{rel}/LICENSE");
     let output = Command::new("git")
-        .args(["status", "-z", &format!("{rel}/LICENSE")])
+        .args(["status", "-z", &status_arg])
         .current_dir(&crux_dir)
         .output()
-        .map_err(|e| pyo3::exceptions::PyOSError::new_err(format!("git status: {e}")))?;
+        .map_err(|e| PyOSError::new_err(format!("git status: {e}")))?;
+    if !output.status.success() {
+        let code = output.status.code().unwrap_or(1);
+        let cmd = vec!["git", "status", "-z", status_arg.as_str()];
+        if let Ok(subprocess) = py.import("subprocess") {
+            if let Ok(exc_cls) = subprocess.getattr("CalledProcessError") {
+                if let Ok(exc) = exc_cls.call1((
+                    code,
+                    cmd,
+                    output.stdout.as_slice(),
+                    output.stderr.as_slice(),
+                )) {
+                    return Err(PyErr::from_value(exc));
+                }
+            }
+        }
+        return Err(PyRuntimeError::new_err(format!(
+            "git status failed ({}): {}",
+            output.status,
+            String::from_utf8_lossy(&output.stderr).trim()
+        )));
+    }
     if String::from_utf8_lossy(&output.stdout).starts_with("??") {
         return Ok(()); // Ignore untracked files
     }
     let root = repository_root().lock().unwrap().clone().unwrap_or_default();
-    if !contains_files(&Path::new(&root).join(path)) {
+    let dir_path = Path::new(&root).join(path);
+    let has_files = contains_files(&dir_path)
+        .map_err(|e| PyOSError::new_err(format!("reading {}: {e}", dir_path.display())))?;
+    if !has_files {
         return Ok(()); // Empty directories do not require license.
     }
     println!(

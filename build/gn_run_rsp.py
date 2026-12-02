@@ -62,6 +62,13 @@ def main():
         else:
             break
 
+    if len(env_vars) >= len(args):
+        print(
+            f'No command specified in response file {response_file}',
+            file=sys.stderr,
+        )
+        sys.exit(1)
+
     # Ensure the command contains a path (absolute or relative)
     cmd = args[len(env_vars)]
     if os.path.basename(cmd) == cmd:

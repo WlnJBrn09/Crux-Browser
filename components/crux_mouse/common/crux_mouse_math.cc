@@ -242,6 +242,7 @@ KeyResult KeyStateMachine::OnKeyReleased(Key key, const Modifiers& modifiers) {
 KeyResult KeyStateMachine::Cancel() {
   KeyResult result;
   ClearArrows();
+  space_consumed_ = false;
   if (left_held_) {
     left_held_ = false;
     result.release_left = true;
@@ -292,6 +293,12 @@ double ArrowScrollTracker::OnArrowKeyDown(int direction,
   const double t = (now - hold_start_) / kArrowRampDuration;
   return settings_.base_speed +
          (settings_.max_speed - settings_.base_speed) * SmoothStep(t);
+}
+
+void ArrowScrollTracker::OnArrowKeyUp(int direction) {
+  if (direction != 0 && direction == direction_) {
+    Reset();
+  }
 }
 
 void ArrowScrollTracker::Reset() {

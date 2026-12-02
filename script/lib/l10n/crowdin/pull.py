@@ -5,7 +5,6 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-import html
 import json
 import os
 import re
@@ -14,6 +13,7 @@ import lxml.etree  # pylint: disable=import-error
 from lib.l10n.grd_utils import (
     get_grd_strings,
     get_xtb_files,
+    resolve_safe_grd_path,
 )
 from lib.l10n.crowdin.common import (
     get_acceptable_json_lang_codes,
@@ -46,7 +46,7 @@ def pull_source_file_from_crowdin(
         for lang_code, xtb_rel_path in xtb_files:
             if lang and lang != lang_code:
                 continue
-            xtb_file_path = os.path.join(base_path, xtb_rel_path)
+            xtb_file_path = resolve_safe_grd_path(base_path, xtb_rel_path)
             print(f'Updating: {xtb_file_path} {lang_code}')
             xml_content = get_crowdin_translation_file_content(
                 channel, source_file_path, filename, lang_code, dump_path
@@ -224,8 +224,9 @@ def generate_xtb_content(lang_code, grd_strings, translations):
                     create_xtb_format_translation_tag(fingerprint, translation)
                 )
 
-    xml_string = lxml.etree.tostring(translationbundle_tag, encoding='utf-8')
-    xml_string = html.unescape(xml_string.decode('utf-8'))
+    xml_string = lxml.etree.tostring(
+        translationbundle_tag, encoding='utf-8'
+    ).decode('utf-8')
     xml_string = (
         '<?xml version="1.0" ?>\n<!DOCTYPE translationbundle>\n' + xml_string
     )
@@ -317,14 +318,16 @@ def check_plural_string_formatting(grd_string_content, translation_content):
 
 def create_xtb_format_translation_tag(fingerprint, string_value):
     """Creates child XTB elements for each translation tag"""
-    string_tag = lxml.etree.Element('translation')
-    string_tag.set('id', str(fingerprint))
-    if string_value.count('<') != string_value.count('>'):
-        assert False, (
-            'Warning: Unmatched < character, consider fixing on Crowdin, '
-            f'force encoding the following string: {string_value}'
+    try:
+        # Parse inline XML markup (such as <ph name="..."/>) so lxml keeps
+        # valid child elements while properly escaping text characters.
+        string_tag = lxml.etree.fromstring(
+            f'<translation>{string_value}</translation>'
         )
-    string_tag.text = string_value
+    except lxml.etree.XMLSyntaxError:
+        string_tag = lxml.etree.Element('translation')
+        string_tag.text = string_value
+    string_tag.set('id', str(fingerprint))
     string_tag.tail = '\n'
     return string_tag
 
@@ -352,17 +355,21 @@ def generate_json_content(l10n_content, source_file_path):
     source_strings = get_json_strings(source_file_path)
     content = {}
     for string_name, string_value, string_desc in source_strings:
-        if string_name not in l10n_data:
+        entry = l10n_data.get(string_name)
+        if not isinstance(entry, dict) or 'message' not in entry:
             content[string_name] = {
                 "message": string_value,
                 "description": string_desc,
             }
         else:
-            # Fix escaped double quotes in values
+            message = entry.get("message")
+            if isinstance(message, str):
+                # Fix escaped double quotes in values
+                message = message.replace('\\"', '"')
+            else:
+                message = string_value
             content[string_name] = {
-                "message": l10n_data[string_name]["message"].replace(
-                    '\\"', '"'
-                ),
-                "description": l10n_data[string_name]["description"],
+                "message": message,
+                "description": entry.get("description", string_desc),
             }
     return json.dumps(content, ensure_ascii=False, indent=2) + '\n'

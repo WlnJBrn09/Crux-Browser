@@ -243,8 +243,8 @@ def get_stale_issues(page=1):
     get_headers = {}
     response = repo.issues().get(params=get_data, headers=get_headers)
 
-    link_header = get_headers['ResponseHeaders']['Link']
-    has_pages_remaining = link_header and link_header.find('rel="next"') != -1
+    link_header = get_headers.get('ResponseHeaders', {}).get('Link', '')
+    has_pages_remaining = bool(link_header and 'rel="next"' in link_header)
 
     stale_issues = []
     now = datetime.now(timezone.utc)

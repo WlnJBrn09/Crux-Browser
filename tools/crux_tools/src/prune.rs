@@ -160,6 +160,11 @@ fn normalize(path: &str) -> String {
     parts.join("/")
 }
 
+/// Generated `.gni` files that are untracked in git and created by build
+/// hooks (`crux-tools version gen`, etc.), so `drop_dangling_imports` must
+/// never strip their imports even on a fresh checkout.
+const GENERATED_GNI_FILES: [&str; 1] = ["build/version.gni"];
+
 /// Removes import("//crux/...") lines whose target no longer exists.
 fn drop_dangling_imports(crux: &Path) -> Result<(), String> {
     let imp = Regex::new(r#"(?m)^[ \t]*import\("//crux/([^"]+)"\)[ \t]*\n"#).unwrap();
@@ -172,7 +177,8 @@ fn drop_dangling_imports(crux: &Path) -> Result<(), String> {
         let content =
             std::fs::read_to_string(&full).map_err(|e| format!("reading {path}: {e}"))?;
         let new = imp.replace_all(&content, |caps: &regex::Captures| {
-            if crux.join(&caps[1]).exists() {
+            let target = &caps[1];
+            if GENERATED_GNI_FILES.contains(&target) || crux.join(target).exists() {
                 caps[0].to_string()
             } else {
                 String::new()

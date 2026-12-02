@@ -2,7 +2,6 @@ name: Crux Verification
 
 on:
   push:
-    branches: [main]
   pull_request:
     branches: [main]
 
@@ -13,12 +12,18 @@ jobs:
     container: archlinux:latest
     steps:
       - name: Install tools
-        run: pacman -Syu --noconfirm --needed git rust
+        run: pacman -Syu --noconfirm --needed git rust python diffutils
       - uses: actions/checkout@v5
       - name: Mark workspace safe for git
         run: git config --global --add safe.directory '*'
+      - name: Run crux-tools unit tests
+        run: cargo test --locked --manifest-path tools/crux_tools/Cargo.toml
       - name: Run Crux verification suite
-        run: cargo run --release --quiet --manifest-path tools/crux_tools/Cargo.toml -- verify -v
+        run: cargo run --release --locked --quiet --manifest-path tools/crux_tools/Cargo.toml -- verify -v
+      - name: Verify crux_py extensions are fresh and compile
+        run: |
+          tools/crux_py/build.sh --check
+          cargo build --release --locked --manifest-path tools/crux_py/Cargo.toml
 
   packaging-lint:
     runs-on: ubuntu-latest

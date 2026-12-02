@@ -10,6 +10,7 @@ import '../settings_page/settings_section.js';
 import {PrefServiceObserverMixinLit} from '/shared/settings/prefs2/pref_service_observer_mixin_lit.js';
 import type {SliderTick} from 'chrome://resources/cr_elements/cr_slider/cr_slider.js';
 import {CrLitElement} from 'chrome://resources/lit/v3_0/lit.rollup.js';
+import type {PropertyValues} from 'chrome://resources/lit/v3_0/lit.rollup.js';
 
 import {getSearchManager} from '../search_settings.js';
 import type {SearchResult} from '../search_settings.js';
@@ -58,12 +59,20 @@ export class SettingsCruxMousePageElement
       mouseEnabledPref_: {type: Object},
       accelerationPref_: {type: Object},
       arrowAccelerationPref_: {type: Object},
+      baseSpeedPref_: {type: Object},
+      maxSpeedPref_: {type: Object},
+      arrowBaseSpeedPref_: {type: Object},
+      arrowMaxSpeedPref_: {type: Object},
     };
   }
 
   protected accessor mouseEnabledPref_: PrefObject<boolean>|undefined;
   protected accessor accelerationPref_: PrefObject<boolean>|undefined;
   protected accessor arrowAccelerationPref_: PrefObject<boolean>|undefined;
+  protected accessor baseSpeedPref_: PrefObject<number>|undefined;
+  protected accessor maxSpeedPref_: PrefObject<number>|undefined;
+  protected accessor arrowBaseSpeedPref_: PrefObject<number>|undefined;
+  protected accessor arrowMaxSpeedPref_: PrefObject<number>|undefined;
 
   protected readonly baseSpeedTicks_ = ticks(BASE_SPEEDS);
   protected readonly maxSpeedTicks_ = ticks(MAX_SPEEDS);
@@ -76,7 +85,66 @@ export class SettingsCruxMousePageElement
       'crux.mouse.enabled': 'mouseEnabledPref_',
       'crux.mouse.acceleration_enabled': 'accelerationPref_',
       'crux.scroll.arrow_acceleration_enabled': 'arrowAccelerationPref_',
+      'crux.mouse.base_speed': 'baseSpeedPref_',
+      'crux.mouse.max_speed': 'maxSpeedPref_',
+      'crux.scroll.arrow_base_speed': 'arrowBaseSpeedPref_',
+      'crux.scroll.arrow_max_speed': 'arrowMaxSpeedPref_',
     });
+  }
+
+  override updated(changedProperties: PropertyValues<this>) {
+    super.updated(changedProperties);
+    const changed = changedProperties as Map<PropertyKey, unknown>;
+    this.enforceSpeedOrder_(
+        changed.has('baseSpeedPref_'),
+        changed.has('maxSpeedPref_'),
+        this.baseSpeedPref_,
+        this.maxSpeedPref_,
+        'crux.mouse.base_speed',
+        'crux.mouse.max_speed',
+        BASE_SPEEDS,
+        MAX_SPEEDS);
+    this.enforceSpeedOrder_(
+        changed.has('arrowBaseSpeedPref_'),
+        changed.has('arrowMaxSpeedPref_'),
+        this.arrowBaseSpeedPref_,
+        this.arrowMaxSpeedPref_,
+        'crux.scroll.arrow_base_speed',
+        'crux.scroll.arrow_max_speed',
+        ARROW_BASE_SPEEDS,
+        ARROW_MAX_SPEEDS);
+  }
+
+  // Keep persisted max_speed >= base_speed so the sliders match Sanitized().
+  private enforceSpeedOrder_(
+      baseChanged: boolean,
+      maxChanged: boolean,
+      basePref: PrefObject<number>|undefined,
+      maxPref: PrefObject<number>|undefined,
+      baseKey: string,
+      maxKey: string,
+      baseTicks: number[],
+      maxTicks: number[]) {
+    if ((!baseChanged && !maxChanged) || !basePref || !maxPref) {
+      return;
+    }
+    if (maxPref.value >= basePref.value) {
+      return;
+    }
+    if (maxChanged && !baseChanged) {
+      const loweredBase =
+          [...baseTicks].reverse().find(v => v <= maxPref.value) ??
+          baseTicks[0];
+      if (loweredBase !== basePref.value) {
+        chrome.settingsPrivate.setPref(baseKey, loweredBase);
+      }
+    } else {
+      const raisedMax = maxTicks.find(v => v >= basePref.value) ??
+          maxTicks[maxTicks.length - 1];
+      if (raisedMax !== maxPref.value) {
+        chrome.settingsPrivate.setPref(maxKey, raisedMax);
+      }
+    }
   }
 
   protected isMouseDisabled_(): boolean {

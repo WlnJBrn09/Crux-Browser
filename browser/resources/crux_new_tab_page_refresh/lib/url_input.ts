@@ -7,14 +7,15 @@ export function urlFromInput(input: string) {
   if (/\s/.test(input)) {
     return null
   }
-  const bits = input.split('.')
-  if (bits.length <= 1 || bits.join('').length === 0) {
-    return null
-  }
-  if (!input.includes('://')) {
+  const schemes = new Set(['http:', 'https:'])
+  const hasExplicitScheme = /^[a-z][a-z0-9+.-]*:\/\//i.test(input)
+  if (!hasExplicitScheme) {
+    const bits = input.split('.')
+    if (bits.length <= 1 || bits.join('').length === 0) {
+      return null
+    }
     input = `https://${input}`
   }
-  const schemes = new Set(['http:', 'https:'])
   try {
     const url = new URL(input)
     if (!schemes.has(url.protocol)) {

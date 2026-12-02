@@ -75,13 +75,20 @@ function ImageBackground(props: ImageBackgroundProps) {
   // background and only update the background CSS variable when the image has
   // finished loading.
   React.useEffect(() => {
+    let cancelled = false
     loadImage(props.url).then((loaded) => {
+      if (cancelled) {
+        return
+      }
       if (loaded) {
         setBackgroundVariable(`url(${CSS.escape(props.url)})`)
       } else if (props.onLoadError) {
         props.onLoadError()
       }
     })
+    return () => {
+      cancelled = true
+    }
   }, [props.url])
 
   const classNames = ['image-background']

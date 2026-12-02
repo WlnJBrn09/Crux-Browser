@@ -177,24 +177,55 @@ def cruxify_grd_in_place(source_string_path):
     write_xml_file_from_tree(source_string_path, source_xml_tree)
 
 
+def resolve_safe_grd_path(base_dir, rel_path, root_dir=None):
+    """Join a GRD-declared relative path onto base_dir, preventing escapes."""
+    if not rel_path or os.path.isabs(rel_path):
+        raise ValueError(f'Unsafe absolute path in GRD: {rel_path!r}')
+    if rel_path.replace('\\', '/').startswith('/'):
+        raise ValueError(f'Unsafe root-relative path in GRD: {rel_path!r}')
+    boundary = os.path.realpath(root_dir if root_dir is not None else base_dir)
+    joined = os.path.join(base_dir, rel_path)
+    resolved = os.path.realpath(joined)
+    if os.path.commonpath([boundary, resolved]) != boundary:
+        raise ValueError(
+            f'GRD path {rel_path!r} escapes allowed directory {boundary!r}'
+        )
+    return joined
+
+
+def _part_boundary_dir(grd_file_path):
+    """Return the enclosing source tree root allowed for <part> includes."""
+    grd_real = os.path.realpath(grd_file_path)
+    crux_root = os.path.realpath(
+        os.path.join(os.path.dirname(__file__), '..', '..', '..')
+    )
+    src_root = os.path.dirname(crux_root)
+    if os.path.commonpath([crux_root, grd_real]) == crux_root:
+        return crux_root
+    if os.path.commonpath([src_root, grd_real]) == src_root:
+        return src_root
+    return os.path.dirname(grd_real)
+
+
 def get_override_file_path(source_string_path):
     """Obtain src/crux source string override path for local grd strings with
     replacements"""
     filename = os.path.basename(source_string_path)
-    (basename, ext) = filename.split('.')
+    basename, dot_ext = os.path.splitext(filename)
+    ext = dot_ext.lstrip('.')
     if ext == 'xtb':
         # _override goes after the string name but before the _[locale].xtb part
         parts = basename.split('_')
         parts.insert(-1, 'override')
-        override_string_path = posixpath.join(
-            os.path.dirname(source_string_path),
-            '.'.join(('_'.join(parts), ext)),
-        )
+        override_filename = '_'.join(parts) + '.' + ext
+    elif ext:
+        override_filename = basename + '_override.' + ext
     else:
-        override_string_path = posixpath.join(
-            os.path.dirname(source_string_path),
-            '.'.join((basename + '_override', ext)),
-        )
+        override_filename = basename + '_override'
+    override_string_path = posixpath.join(
+        os.path.dirname(source_string_path),
+        override_filename,
+    )
     return override_string_path
 
 
@@ -262,12 +293,12 @@ def update_xtbs_locally(grd_file_path, crux_source_root, only_for_lang):
         if not only_for_lang or only_for_lang == lang
     ]
     xtb_file_paths = [
-        os.path.join(grd_base_path, path)
+        resolve_safe_grd_path(grd_base_path, path)
         for (lang, path) in xtb_files
         if not only_for_lang or only_for_lang == lang
     ]
     chromium_xtb_file_paths = [
-        os.path.join(chromium_grd_base_path, path)
+        resolve_safe_grd_path(chromium_grd_base_path, path)
         for (lang, path) in chromium_xtb_files
         if not only_for_lang or only_for_lang == lang
     ]
@@ -341,10 +372,12 @@ def combine_override_xtb_into_original(source_string_path, only_for_lang):
         (override_lang, override_xtb_path) = override_xtb_file
         assert lang == override_lang
 
-        xtb_tree = lxml.etree.parse(os.path.join(source_base_path, xtb_path))
-        override_xtb_tree = lxml.etree.parse(
-            os.path.join(override_base_path, override_xtb_path)
+        xtb_full_path = resolve_safe_grd_path(source_base_path, xtb_path)
+        override_xtb_full_path = resolve_safe_grd_path(
+            override_base_path, override_xtb_path
         )
+        xtb_tree = lxml.etree.parse(xtb_full_path)
+        override_xtb_tree = lxml.etree.parse(override_xtb_full_path)
         translationbundle = xtb_tree.xpath('//translationbundle')[0]
         override_translations = override_xtb_tree.xpath('//translation')
         translations = xtb_tree.xpath('//translation')
@@ -375,10 +408,10 @@ def combine_override_xtb_into_original(source_string_path, only_for_lang):
                 encoding='utf-8',
             ).strip()
         )
-        with open(os.path.join(source_base_path, xtb_path), mode='wb') as f:
+        with open(xtb_full_path, mode='wb') as f:
             f.write(xtb_content)
         # Delete the override xtb for this lang
-        os.remove(os.path.join(override_base_path, override_xtb_path))
+        os.remove(override_xtb_full_path)
 
 
 def get_xtb_files(grd_file_path):
@@ -599,12 +632,15 @@ def get_grd_message_tags(grd_file_path):
             assert False, f'Unexpected tag name {element.tag}'
 
     elements = lxml.etree.parse(grd_file_path).findall('.//part')
+    part_boundary = _part_boundary_dir(grd_file_path)
     for element in elements:
         grd_base_path = os.path.dirname(grd_file_path)
         grd_part_filename = element.get('file')
         if grd_part_filename in ['chromeos_strings.grdp']:
             continue
-        grd_part_path = os.path.join(grd_base_path, grd_part_filename)
+        grd_part_path = resolve_safe_grd_path(
+            grd_base_path, grd_part_filename, root_dir=part_boundary
+        )
         part_output_elements = get_grd_message_tags(grd_part_path)
         output_elements.extend(part_output_elements)
 

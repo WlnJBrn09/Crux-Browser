@@ -8,7 +8,9 @@ from __future__ import absolute_import
 from builtins import str
 import json
 import base64
+import os
 import re
+import tempfile
 import time
 import urllib.error
 import urllib.parse
@@ -529,11 +531,29 @@ def push_branches_to_remote(path, branches_to_push, dryrun=False, token=None):
                     ['git', 'remote', 'get-url', '--push', 'origin']
                 ).strip()
                 if response.startswith('https://'):
-                    if len(str(token)) == 0:
+                    if not token:
                         raise Exception('GitHub token cannot be null or empty!')
-                    remote = response.replace(
-                        'https://', 'https://' + token + ':x-oauth-basic@'
-                    )
-                    execute(['git', 'push', '-u', remote, branch_to_push])
+                    with tempfile.TemporaryDirectory(
+                        prefix='crux_git_askpass_'
+                    ) as tmpdir:
+                        askpass = os.path.join(tmpdir, 'askpass.sh')
+                        with open(askpass, 'w', encoding='utf-8') as f:
+                            f.write(
+                                '#!/bin/sh\n'
+                                'case "$1" in\n'
+                                '  *Username*|*username*) '
+                                'printf "%s\\n" "$CRUX_GIT_ASKPASS_TOKEN" ;;\n'
+                                '  *) printf "x-oauth-basic\\n" ;;\n'
+                                'esac\n'
+                            )
+                        os.chmod(askpass, 0o700)
+                        env = os.environ.copy()
+                        env['GIT_ASKPASS'] = askpass
+                        env['GIT_TERMINAL_PROMPT'] = '0'
+                        env['CRUX_GIT_ASKPASS_TOKEN'] = token
+                        execute(
+                            ['git', 'push', '-u', 'origin', branch_to_push],
+                            env=env,
+                        )
                 else:
                     execute(['git', 'push', '-u', 'origin', branch_to_push])

@@ -24,6 +24,7 @@ from lib.l10n.grd_utils import (
     INSTALLER_STRINGS,
     GOOGLE_CHROME_STRINGS_MIGRATION_MAP,
     get_override_file_path,
+    resolve_safe_grd_path,
     textify,
     write_xml_file_from_tree,
 )
@@ -281,7 +282,7 @@ def apply_origin_branding(source_string_path, xml_tree):
     grd_base_path = os.path.dirname(source_string_path)
     xtb_files = get_xtb_files(source_string_path)
     for _lang, xtb_path in xtb_files:
-        xtb_full_path = os.path.join(grd_base_path, xtb_path)
+        xtb_full_path = resolve_safe_grd_path(grd_base_path, xtb_path)
         if not os.path.exists(xtb_full_path):
             continue
         xtb_tree = etree.parse(xtb_full_path)
@@ -310,7 +311,7 @@ def parse_args():
     parser = argparse.ArgumentParser(
         description='Rebase strings/l10n on the current Chromium version.'
     )
-    parser.add_argument('--source_string_path', nargs=1)
+    parser.add_argument('--source_string_path', nargs=1, required=True)
     return parser.parse_args()
 
 
@@ -438,7 +439,7 @@ def main():
     print(f'Rebasing source string file: {source_string_path}')
     print(f'filename: {filename}')
 
-    (basename, _) = filename.split('.')
+    basename, _ = os.path.splitext(filename)
 
     # crux_origin_strings is already cruxified from the copy of
     # crux_strings.grd, so skip the Chromium-based processing.

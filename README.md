@@ -32,7 +32,8 @@ in `~/.config/crux-browser-flags.conf`.
 ## Getting the source & building
 
 You need [`depot_tools`](https://commondatastorage.googleapis.com/chrome-infra-docs/flat/depot_tools/docs/html/depot_tools_tutorial.html#_setting_up)
-on your `PATH` and the Node.js version pinned in `package.json`. The repo must
+on your `PATH`, a Rust toolchain (`rust` / `cargo`, e.g. `pacman -S rust` on
+Arch Linux), and the Node.js version pinned in `package.json`. The repo must
 be checked out into `src/crux` inside a project folder; the bootstrap fetches
 Chromium into the sibling `src/` directory (tens of gigabytes — allow time).
 
@@ -130,6 +131,10 @@ See the spec for isolation, the Wayland protocols used, and known limits.
 
 - **Node.js:** `>=26.13.1 <27.0.0` (enforced with `"onFail": "error"` in
   `package.json`).
+- **Rust / Cargo:** Required to build and run the host CLI (`tools/crux_tools/`,
+  locked via `Cargo.lock`; the first build fetches crates from crates.io and
+  subsequent runs reuse the compiled release binary) and to rebuild the PyO3
+  Python extensions (`tools/crux_py/build.sh`).
 - **Local build config (`.env`):**
   ```dotenv
   target_os=linux

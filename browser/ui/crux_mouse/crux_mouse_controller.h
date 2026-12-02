@@ -58,6 +58,9 @@ class CruxMouseController : public ui::EventHandler {
   void Apply(const KeyResult& result, const ui::CruxPointerState& state);
   void PressLeft(const ui::CruxPointerState& state);
   void ReleaseLeft();
+  // Sends a virtual left-button release through the active (or any live)
+  // Wayland toplevel extension so the compositor can never stay stuck down.
+  bool ReleaseVirtualLeftButton();
   void ClickRight(const ui::CruxPointerState& state);
   // Synthetic-event fallback when the compositor lacks a virtual pointer.
   void DispatchFallback(ui::EventType type,
@@ -97,10 +100,13 @@ class CruxMouseController : public ui::EventHandler {
 
   // Left press came from the virtual pointer (vs. fallback events).
   bool left_via_compositor_ = false;
-  // Left button changes we caused that have not come back yet, so physical
-  // presses can be told apart (CRUXMOUSE.md "Physical Mouse Coexistence").
+  // Left/right button changes we caused that have not come back yet, so
+  // physical presses can be told apart (CRUXMOUSE.md "Physical Mouse
+  // Coexistence") and modifier stripping stays scoped to our events.
   int pending_left_events_ = 0;
   base::TimeTicks pending_left_deadline_;
+  int pending_right_events_ = 0;
+  base::TimeTicks pending_right_deadline_;
   base::TimeTicks modifier_strip_until_;
   // Our own fallback events re-enter OnMouseEvent; they are not physical.
   bool dispatching_fallback_ = false;

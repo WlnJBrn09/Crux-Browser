@@ -29,10 +29,21 @@ export function SearchBox(props: Props) {
   const [expanded, setExpanded] = React.useState(false)
   const inputRef = React.useRef<HTMLInputElement>(null)
 
+  const visible = searchFeatureEnabled && showSearchBox
+
+  React.useEffect(() => {
+    if (!visible && expanded) {
+      setExpanded(false)
+    }
+  }, [visible, expanded])
+
   // Allow document styles to update based on expand state.
   React.useEffect(() => {
-    document.body.classList.toggle('search-box-expanded', expanded)
-  }, [expanded])
+    document.body.classList.toggle('search-box-expanded', visible && expanded)
+    return () => {
+      document.body.classList.remove('search-box-expanded')
+    }
+  }, [visible, expanded])
 
   function focusInput() {
     inputRef.current?.focus()
@@ -45,7 +56,7 @@ export function SearchBox(props: Props) {
     }
   }
 
-  if (!searchFeatureEnabled || !showSearchBox) {
+  if (!visible) {
     return null
   }
 

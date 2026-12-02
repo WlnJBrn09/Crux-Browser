@@ -37,10 +37,11 @@ def extract_license_info(directory):
         'License Text': None,
     }
 
+    header_fields = ('Name', 'URL', 'License', 'License File')
     with open(readme_path, mode='rt', encoding='utf-8') as file_handle:
         for line in file_handle:
-            for field in metadata:
-                if f'{field}:' in line:
+            for field in header_fields:
+                if line.startswith(f'{field}:'):
                     metadata[field] = line[len(field) + 1 :].strip()
                     break
 
@@ -63,10 +64,20 @@ def extract_license_info(directory):
 
 
 def read_license_text(filename):
-    # README.chromium files assume UNIX path separators.
-    full_path = os.path.dirname(SOURCE_ROOT)
-    for piece in filename.split('/'):
-        full_path = os.path.join(full_path, piece)
+    # README.chromium files assume UNIX path separators (optionally prefixed
+    # with '/' relative to the Chromium src/ root).
+    if not filename or '\\' in filename:
+        print(f'Invalid license file path: {filename}')
+        sys.exit(1)
+    tree_root = os.path.realpath(os.path.dirname(SOURCE_ROOT))
+    parts = [p for p in filename.lstrip('/').split('/') if p]
+    if not parts or any(part in ('.', '..') for part in parts):
+        print(f'Unsafe license file path: {filename}')
+        sys.exit(1)
+    full_path = os.path.realpath(os.path.join(tree_root, *parts))
+    if os.path.commonpath([tree_root, full_path]) != tree_root:
+        print(f'License file escapes source tree: {filename}')
+        sys.exit(1)
 
     if not os.path.isfile(full_path):
         print(f'License file not found: {full_path}')

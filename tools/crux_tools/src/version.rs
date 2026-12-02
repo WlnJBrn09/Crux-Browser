@@ -77,18 +77,27 @@ fn git_head_contents(version_file: &Path) -> Result<String, String> {
     root::git(Path::new(&toplevel), &["show", &format!("HEAD:{pathspec}")], false)
 }
 
+/// UTC year from a Unix timestamp (seconds since 1970-01-01T00:00:00Z).
+fn year_from_unix_secs(secs: i64) -> i64 {
+    // Civil-from-days (Howard Hinnant's algorithm).
+    let z = secs.div_euclid(86_400) + 719_468;
+    let era = z.div_euclid(146_097);
+    let doe = z.rem_euclid(146_097);
+    let yoe = (doe - doe / 1460 + doe / 36_524 - doe / 146_096) / 365;
+    let y = yoe + era * 400;
+    let doy = doe - (365 * yoe + yoe / 4 - yoe / 100);
+    let mp = (5 * doy + 2) / 153;
+    let m = if mp < 10 { mp + 3 } else { mp - 9 };
+    y + i64::from(m <= 2)
+}
+
 /// Current year (UTC) from the system clock, no date crate needed.
 fn current_year() -> i64 {
     let secs = std::time::SystemTime::now()
         .duration_since(std::time::UNIX_EPOCH)
         .map(|d| d.as_secs() as i64)
         .unwrap_or(0);
-    // Civil-from-days (Howard Hinnant's algorithm).
-    let z = secs.div_euclid(86_400) + 719_468;
-    let era = z.div_euclid(146_097);
-    let doe = z.rem_euclid(146_097);
-    let yoe = (doe - doe / 1460 + doe / 36_524 - doe / 146_096) / 365;
-    yoe + era * 400
+    year_from_unix_secs(secs)
 }
 
 pub fn gen(version_file: &Path, crux_root: &Path) -> Result<(), String> {
@@ -148,12 +157,25 @@ pub fn run(args: &[String]) -> Result<(), String> {
             other if other.starts_with("--crux-version=") => {
                 crux_version = Some(other["--crux-version=".len()..].to_string());
             }
-            other => version_file = Some(PathBuf::from(other)),
+            other if other.starts_with('-') => {
+                return Err(format!("unknown option: {other}"));
+            }
+            other => {
+                if version_file.is_some() {
+                    return Err(format!("unexpected extra argument: {other}"));
+                }
+                version_file = Some(PathBuf::from(other));
+            }
         }
     }
     let version_file = version_file.ok_or("missing chrome/VERSION path")?;
     match cmd.as_str() {
-        "gen" => gen(&version_file, &root::find_crux_root()?),
+        "gen" => {
+            if crux_version.is_some() {
+                return Err("--crux-version is only valid with 'version update'".into());
+            }
+            gen(&version_file, &root::find_crux_root()?)
+        }
         "update" => update(
             &version_file,
             crux_version.as_deref().ok_or("--crux-version is required")?,
@@ -182,5 +204,23 @@ mod tests {
     #[test]
     fn year_is_sane() {
         assert!((2024..2100).contains(&current_year()));
+    }
+
+    #[test]
+    fn civil_year_handles_jan_feb_and_leap_day() {
+        // 1970-01-01
+        assert_eq!(year_from_unix_secs(0), 1970);
+        // 2024-02-29 (leap day: 19782 days after epoch)
+        assert_eq!(year_from_unix_secs(19_782 * 86_400), 2024);
+        // 2024-03-01
+        assert_eq!(year_from_unix_secs(19_783 * 86_400), 2024);
+        // 2026-01-01 (20454 days after epoch)
+        assert_eq!(year_from_unix_secs(20_454 * 86_400), 2026);
+        // 2026-01-15
+        assert_eq!(year_from_unix_secs(20_468 * 86_400), 2026);
+        // 2026-02-15
+        assert_eq!(year_from_unix_secs(20_499 * 86_400), 2026);
+        // 2026-12-31
+        assert_eq!(year_from_unix_secs(20_818 * 86_400), 2026);
     }
 }

@@ -27,6 +27,7 @@ def parse_args():
     parser.add_argument(
         '--source_string_path',
         nargs=1,
+        required=True,
         help='path to the source file (GRD or JSON)',
     )
     parser.add_argument(
@@ -54,7 +55,8 @@ def main():
     print(f'[pull-l10n] Channel: {channel}')
     dump_path = None
     if args.debug:
-        dump_path = os.path.join(tempfile.gettempdir(), 'CrowdinCurrent.txt')
+        debug_dir = tempfile.mkdtemp(prefix='crux_crowdin_debug_')
+        dump_path = os.path.join(debug_dir, 'CrowdinCurrent.txt')
         print(f'DEBUG: Content dump file = {dump_path}')
 
     source_string_path = os.path.join(

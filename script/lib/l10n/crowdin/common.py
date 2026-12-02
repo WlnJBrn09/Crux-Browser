@@ -118,12 +118,16 @@ def get_json_strings(json_file_path):
     with open(json_file_path, mode='r', encoding='utf-8') as f:
         data = json.load(f)
     strings = []
-    for key in data:
+    for key, value in data.items():
+        if not isinstance(value, dict) or 'message' not in value:
+            print(
+                f'Warning: skipping malformed l10n entry {key!r} '
+                f'in {json_file_path}'
+            )
+            continue
         string_name = key
-        string_value = data[key]["message"]
-        string_desc = (
-            data[key]["description"] if "description" in data[key] else ""
-        )
+        string_value = value.get("message", "")
+        string_desc = value.get("description", "")
         string_tuple = (string_name, string_value, string_desc)
         strings.append(string_tuple)
     return strings

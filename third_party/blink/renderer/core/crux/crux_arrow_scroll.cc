@@ -105,8 +105,10 @@ ScopedArrowScroll::~ScopedArrowScroll() {
 }
 
 void OnArrowKeyUp(int key_code) {
-  if (key_code == VKEY_UP || key_code == VKEY_DOWN) {
-    Tracker().Reset();
+  if (key_code == VKEY_UP) {
+    Tracker().OnArrowKeyUp(-1);
+  } else if (key_code == VKEY_DOWN) {
+    Tracker().OnArrowKeyUp(1);
   }
 }
 

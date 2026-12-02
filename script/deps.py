@@ -13,8 +13,9 @@ import sys
 import tarfile
 import tempfile
 import time
+from urllib.parse import urlsplit
 
-from lib.util import extract_zip
+from lib.util import extract_zip, validate_tar_member
 
 try:
     from urllib2 import HTTPError, URLError, urlopen
@@ -25,6 +26,9 @@ except ImportError:  # For Py3 compatibility
 
 def DownloadUrl(url, output_file):
     """Download url into output_file."""
+    scheme = urlsplit(url).scheme
+    if scheme not in ('http', 'https'):
+        raise ValueError(f'Unsupported URL scheme: {scheme!r}')
     CHUNK_SIZE = 4096
     TOTAL_DOTS = 10
     num_retries = 3
@@ -32,10 +36,17 @@ def DownloadUrl(url, output_file):
 
     while True:
         try:
+            output_file.seek(0)
+            output_file.truncate()
             sys.stdout.write('Downloading %s ' % url)
             sys.stdout.flush()
-            response = urlopen(url)
-            total_size = int(response.info().get('Content-Length').strip())
+            response = urlopen(url, timeout=60)
+            raw_content_length = response.info().get('Content-Length')
+            total_size = None
+            if raw_content_length is not None:
+                stripped = raw_content_length.strip()
+                if stripped.isdigit():
+                    total_size = int(stripped)
             bytes_done = 0
             dots_printed = 0
             while True:
@@ -44,11 +55,12 @@ def DownloadUrl(url, output_file):
                     break
                 output_file.write(chunk)
                 bytes_done += len(chunk)
-                num_dots = TOTAL_DOTS * bytes_done / total_size
-                sys.stdout.write('.' * int(num_dots - dots_printed))
-                sys.stdout.flush()
-                dots_printed = num_dots
-            if bytes_done != total_size:
+                if total_size is not None and total_size > 0:
+                    num_dots = TOTAL_DOTS * bytes_done / total_size
+                    sys.stdout.write('.' * int(num_dots - dots_printed))
+                    sys.stdout.flush()
+                    dots_printed = num_dots
+            if total_size is not None and bytes_done != total_size:
                 raise URLError(
                     "only got {} of {} bytes".format(bytes_done, total_size)
                 )
@@ -75,6 +87,14 @@ def EnsureDirExists(path):
 
 
 def VerifySHA256(path, expected, url):
+    if not isinstance(expected, str) or len(expected) != 64:
+        raise ValueError(f'Invalid expected SHA-256 digest: {expected!r}')
+    try:
+        int(expected, 16)
+    except ValueError as exc:
+        raise ValueError(
+            f'Invalid expected SHA-256 digest: {expected!r}'
+        ) from exc
     with open(path, 'rb') as f:
         actual = hashlib.file_digest(f, 'sha256').hexdigest()
     if actual.lower() != expected.lower():
@@ -93,7 +113,7 @@ def DownloadAndUnpack(url, output_dir, path_prefix=None, sha256=None):
         try:
             DownloadUrl(url, tmp_file)
             tmp_file.close()
-            if sha256:
+            if sha256 is not None:
                 VerifySHA256(tmp_file.name, sha256, url)
             try:
                 os.unlink(output_dir)
@@ -105,14 +125,21 @@ def DownloadAndUnpack(url, output_dir, path_prefix=None, sha256=None):
                 extract_zip(tmp_file.name, output_dir, path_prefix)
             else:
                 with tarfile.open(tmp_file.name, mode='r:*') as t:
-                    members = None
+                    members = t.getmembers()
                     if path_prefix is not None:
                         members = [
                             m
-                            for m in t.getmembers()
+                            for m in members
                             if m.name.startswith(path_prefix)
                         ]
-                    t.extractall(path=output_dir, members=members)
+                    for member in members:
+                        validate_tar_member(member, output_dir)
+                    if hasattr(tarfile, 'data_filter'):
+                        t.extractall(
+                            path=output_dir, members=members, filter='data'
+                        )
+                    else:
+                        t.extractall(path=output_dir, members=members)
         finally:
             os.unlink(tmp_file.name)
 
@@ -123,13 +150,15 @@ def DownloadIfChanged(
     """Run download_fn() only if dest_dir isn't already recorded as
     containing a download from url. On success, records url in a
     '.url' file inside dest_dir so subsequent calls can skip."""
+    sha256 = kwargs.get('sha256')
+    stamp = f'{url}\n{sha256.lower()}' if sha256 else url
     url_file = os.path.join(dest_dir, '.url')
     try:
         with open(url_file, encoding='utf-8') as f:
-            if f.read() == url:
+            if f.read() == stamp:
                 return
     except FileNotFoundError:
         pass
     download_fn(url, dest_dir, *args, **kwargs)
     with open(url_file, 'w', newline='\n', encoding='utf-8') as f:
-        f.write(url)
+        f.write(stamp)

@@ -55,13 +55,31 @@ pub fn git(cwd: &Path, args: &[&str], allow_fail: bool) -> Result<String, String
     Ok(String::from_utf8_lossy(&out.stdout).into_owned())
 }
 
-/// Runs git and returns raw stdout bytes (for -z output).
+/// Runs git and returns raw stdout bytes (for -z output), failing on non-zero exit.
 pub fn git_bytes(cwd: &Path, args: &[&str]) -> Result<Vec<u8>, String> {
+    git_bytes_allow_codes(cwd, args, &[0])
+}
+
+/// Runs git and returns raw stdout bytes when exit status is in `allowed_codes`.
+pub fn git_bytes_allow_codes(
+    cwd: &Path,
+    args: &[&str],
+    allowed_codes: &[i32],
+) -> Result<Vec<u8>, String> {
     let out = Command::new("git")
         .args(args)
         .current_dir(cwd)
         .output()
         .map_err(|e| format!("git {}: {e}", args.first().copied().unwrap_or("")))?;
+    let code = out.status.code();
+    if !code.is_some_and(|c| allowed_codes.contains(&c)) {
+        return Err(format!(
+            "git {} failed (status {}): {}",
+            args.first().copied().unwrap_or(""),
+            out.status,
+            String::from_utf8_lossy(&out.stderr).trim()
+        ));
+    }
     Ok(out.stdout)
 }
 

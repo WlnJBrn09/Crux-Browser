@@ -22,6 +22,15 @@ ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
 SRC="$(cd "$ROOT/.." && pwd)"
 OUT="$SRC/out/$BUILD_CONFIG"
 PKGVER="$(python3 -c "import json; print(json.load(open('$ROOT/package.json'))['version'])")"
+PKGBUILD_FILE="$ROOT/packaging/arch/PKGBUILD"
+if [[ -f "$PKGBUILD_FILE" ]]; then
+  PKGBUILD_VER="$(sed -n 's/^pkgver=//p' "$PKGBUILD_FILE" | head -n1)"
+  if [[ "$PKGBUILD_VER" != "$PKGVER" ]]; then
+    echo "error: packaging/arch/PKGBUILD pkgver ($PKGBUILD_VER) != package.json version ($PKGVER)" >&2
+    echo "Update pkgver=$PKGVER in $PKGBUILD_FILE before staging." >&2
+    exit 1
+  fi
+fi
 DIST_NAME="crux-browser-$PKGVER-linux-x64"
 STAGE="$ROOT/packaging/arch/dist/$DIST_NAME"
 TARBALL="$ROOT/packaging/arch/$DIST_NAME.tar.gz"
