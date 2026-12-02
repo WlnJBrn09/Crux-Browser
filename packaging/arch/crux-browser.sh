@@ -10,8 +10,11 @@ FLAGS=()
 FLAGS_FILE="$XDG_CONFIG_HOME/crux-browser-flags.conf"
 if [[ -f "$FLAGS_FILE" ]]; then
   while IFS= read -r line || [[ -n "$line" ]]; do
-    [[ "$line" =~ ^[[:space:]]*# ]] && continue
-    [[ -z "${line// }" ]] && continue
+    # Strip trailing CR (CRLF files) and leading/trailing whitespace.
+    line="${line%$'\r'}"
+    line="${line#"${line%%[![:space:]]*}"}"
+    line="${line%"${line##*[![:space:]]}"}"
+    [[ -z "$line" || "$line" == \#* ]] && continue
     FLAGS+=("$line")
   done < "$FLAGS_FILE"
 fi

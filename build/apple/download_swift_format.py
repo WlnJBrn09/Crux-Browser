@@ -27,6 +27,14 @@ def main():
     swift_format_bin = os.path.join(output_dir, 'swift-format')
     if get_swift_format_hash(swift_format_bin) != args.sha256hash:
         deps.DownloadAndUnpack(url, output_dir)
+        actual_hash = get_swift_format_hash(swift_format_bin)
+        if actual_hash != args.sha256hash:
+            if os.path.exists(swift_format_bin):
+                os.remove(swift_format_bin)
+            raise ValueError(
+                f'SHA-256 mismatch for downloaded swift-format binary: '
+                f'expected {args.sha256hash}, got {actual_hash}'
+            )
         # Add execute privileges since they are not preserved in the zip
         os.chmod(swift_format_bin, 0o755)
 

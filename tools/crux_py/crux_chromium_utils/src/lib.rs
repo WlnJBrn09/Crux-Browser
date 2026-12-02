@@ -10,7 +10,16 @@ use pyo3::exceptions::{PyAssertionError, PyRuntimeError};
 use pyo3::prelude::*;
 use pyo3::types::{PyAny, PyDict, PyList};
 
-const MODULE_FILE_MARKER: &str = "crux/script/crux_chromium_utils.abi3.so";
+// Committed source markers that exist in fresh checkouts even before
+// tools/crux_py/build.sh has produced script/*.abi3.so binaries.
+const SRC_DIR_MARKERS: [&str; 2] = [
+    "crux/package.json",
+    "crux/tools/crux_py/Cargo.toml",
+];
+
+fn is_src_dir(dir: &Path) -> bool {
+    SRC_DIR_MARKERS.iter().all(|marker| dir.join(marker).is_file())
+}
 
 fn assert_err(msg: String) -> PyErr {
     PyAssertionError::new_err(msg)
@@ -38,7 +47,7 @@ fn src_dir_impl(py: Python<'_>) -> PyResult<String> {
         None => std::env::current_dir().unwrap_or_else(|_| PathBuf::from("/")),
     };
     loop {
-        if current.join(MODULE_FILE_MARKER).exists() {
+        if is_src_dir(&current) {
             let found = current.to_string_lossy().into_owned();
             let _ = CACHE.set(found.clone());
             return Ok(found);
@@ -56,19 +65,45 @@ fn get_src_dir(py: Python<'_>) -> PyResult<String> {
     src_dir_impl(py)
 }
 
-/// os.path.normpath for OS paths.
+/// os.path.normpath for OS paths (preserving unresolved leading `..` on
+/// relative paths and collapsing `..` at root on absolute paths).
 fn normpath(path: &str) -> String {
+    use std::path::Component;
+
     let p = Path::new(path);
-    let mut out = PathBuf::new();
+    let mut stack: Vec<Component<'_>> = Vec::new();
+    let mut is_absolute = false;
     for comp in p.components() {
-        use std::path::Component::*;
         match comp {
-            CurDir => {}
-            ParentDir => {
-                out.pop();
+            Component::Prefix(_) => {
+                stack.push(comp);
             }
-            other => out.push(other.as_os_str()),
+            Component::RootDir => {
+                is_absolute = true;
+                stack.push(comp);
+            }
+            Component::CurDir => {}
+            Component::ParentDir => match stack.last() {
+                Some(Component::Normal(_)) => {
+                    stack.pop();
+                }
+                Some(Component::RootDir) => {
+                    // On absolute paths, `/..` stays at `/`.
+                }
+                _ => {
+                    if !is_absolute {
+                        stack.push(Component::ParentDir);
+                    }
+                }
+            },
+            Component::Normal(_) => {
+                stack.push(comp);
+            }
         }
+    }
+    let mut out = PathBuf::new();
+    for comp in stack {
+        out.push(comp.as_os_str());
     }
     let s = out.to_string_lossy().into_owned();
     if s.is_empty() {

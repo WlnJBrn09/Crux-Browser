@@ -8,15 +8,66 @@ from __future__ import print_function
 import atexit
 import contextlib
 import errno
+import os
+import re
 import shutil
 import subprocess
 import sys
 import tarfile
 import tempfile
-import os
 import zipfile
 
 from .config import is_verbose_mode
+
+_CREDENTIAL_URL_RE = re.compile(r'(https?://)([^/\s@]+)@')
+_SENSITIVE_FLAGS = frozenset({'--private_key_passphrase', '--password', '--token'})
+
+
+def _redact_argv(argv):
+    """Return a log-safe string representation of argv with secrets redacted."""
+    if isinstance(argv, str):
+        return _CREDENTIAL_URL_RE.sub(r'\1***@', argv)
+    redacted = []
+    redact_next = False
+    for arg in argv:
+        text = str(arg)
+        if redact_next:
+            redacted.append('***')
+            redact_next = False
+            continue
+        if text in _SENSITIVE_FLAGS:
+            redacted.append(text)
+            redact_next = True
+            continue
+        if any(text.startswith(flag + '=') for flag in _SENSITIVE_FLAGS):
+            flag = text.split('=', 1)[0]
+            redacted.append(flag + '=***')
+            continue
+        redacted.append(_CREDENTIAL_URL_RE.sub(r'\1***@', text))
+    return ' '.join(redacted)
+
+
+def validate_tar_member(member, destination):
+    """Raise ValueError if a tar member would write or link outside destination."""
+    dest_real = os.path.realpath(destination)
+    if os.path.isabs(member.name):
+        raise ValueError(f'Unsafe absolute tar member path: {member.name!r}')
+    if member.isdev() or member.isfifo():
+        raise ValueError(f'Unsafe special tar member: {member.name!r}')
+    target = os.path.realpath(os.path.join(dest_real, member.name))
+    if os.path.commonpath([dest_real, target]) != dest_real:
+        raise ValueError(f'Tar member escapes destination: {member.name!r}')
+    if member.issym() or member.islnk():
+        if os.path.isabs(member.linkname):
+            raise ValueError(
+                f'Unsafe absolute tar link target: {member.linkname!r}'
+            )
+        base = os.path.dirname(target) if member.issym() else dest_real
+        link_target = os.path.realpath(os.path.join(base, member.linkname))
+        if os.path.commonpath([dest_real, link_target]) != dest_real:
+            raise ValueError(
+                f'Tar link escapes destination: {member.name!r} -> {member.linkname!r}'
+            )
 
 
 def tempdir(prefix=''):
@@ -49,7 +100,16 @@ def scoped_env(key, value):
 
 def extract_tarball(tarball_path, member, destination):
     with tarfile.open(tarball_path) as tarball:
-        tarball.extract(member, destination)
+        tarinfo = (
+            member
+            if isinstance(member, tarfile.TarInfo)
+            else tarball.getmember(member)
+        )
+        validate_tar_member(tarinfo, destination)
+        if hasattr(tarfile, 'data_filter'):
+            tarball.extract(tarinfo, destination, filter='data')
+        else:
+            tarball.extract(tarinfo, destination)
 
 
 def get_lzma_exec():
@@ -144,9 +204,9 @@ def safe_mkdir(path):
 
 
 def execute(argv, env=os.environ):  # pylint: disable=dangerous-default-value
+    argv_string = _redact_argv(argv)
     if is_verbose_mode():
-        print(' '.join(argv))
-    argv_string = argv if isinstance(argv, str) else ' '.join(argv)
+        print(argv_string)
     try:
         with subprocess.Popen(
             argv,
@@ -181,7 +241,7 @@ def execute(argv, env=os.environ):  # pylint: disable=dangerous-default-value
 # pylint: disable=dangerous-default-value
 def execute_stdout(argv, env=os.environ):
     if is_verbose_mode():
-        print(' '.join(argv))
+        print(_redact_argv(argv))
         try:
             subprocess.check_call(argv, env=env)
         except subprocess.CalledProcessError as e:

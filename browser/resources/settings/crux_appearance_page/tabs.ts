@@ -134,9 +134,14 @@ export class SettingsCruxAppearanceTabsElement extends SettingsCruxAppearanceTab
       // conditions and computed bindings in this element's own template. The
       // controls themselves read/write via `pref-key` directly.
       verticalTabsEnabledPref_: Object,
+      verticalTabsCollapsedPref_: Object,
       verticalTabsHideCompletelyWhenCollapsedPref_: Object,
+      verticalTabsFloatingPref_: Object,
       verticalTabsShowToggleButtonPref_: Object,
       scrollableHorizontalTabStripPref_: Object,
+      focusModeEnabledPref_: Object,
+      compactHorizontalTabsPref_: Object,
+      cruxTabModePref_: Object,
 
       // Resolved once at page load: which pref backs the "float on mouse
       // over" control depends on whether upstream's vertical tabs feature
@@ -167,6 +172,17 @@ export class SettingsCruxAppearanceTabsElement extends SettingsCruxAppearanceTab
     }
   }
 
+  static get observers() {
+    return [
+      'syncCruxTabMode_(verticalTabsEnabledPref_.value, ' +
+          'verticalTabsCollapsedPref_.value, ' +
+          'verticalTabsHideCompletelyWhenCollapsedPref_.value, ' +
+          'verticalTabsFloatingPref_.value, ' +
+          'focusModeEnabledPref_.value, ' +
+          'compactHorizontalTabsPref_.value)',
+    ]
+  }
+
   declare private cruxTabModes_: Array<{value: number, name: string}>
   declare private tabMinWidthModes_: Array<{
     value: number,
@@ -177,12 +193,18 @@ export class SettingsCruxAppearanceTabsElement extends SettingsCruxAppearanceTab
       Array<{value: number, name: string}>
   declare private verticalTabsToggleEnabled_: boolean
   declare private verticalTabsEnabledPref_: PrefObject<boolean>|undefined
+  declare private verticalTabsCollapsedPref_: PrefObject<boolean>|undefined
   declare private verticalTabsHideCompletelyWhenCollapsedPref_:
       PrefObject<boolean>|undefined
+  declare private verticalTabsFloatingPref_: PrefObject<boolean>|undefined
   declare private verticalTabsShowToggleButtonPref_: PrefObject<boolean>|undefined
   declare private scrollableHorizontalTabStripPref_: PrefObject<boolean>|undefined
+  declare private focusModeEnabledPref_: PrefObject<boolean>|undefined
+  declare private compactHorizontalTabsPref_: PrefObject<boolean>|undefined
+  declare private cruxTabModePref_: PrefObject<number>|undefined
   declare private floatingModePrefKey_: string
   declare private verticalTabsEnabledPrefKey_: string
+  private applyingTabMode_ = false
 
   override connectedCallback() {
     super.connectedCallback()
@@ -195,22 +217,57 @@ export class SettingsCruxAppearanceTabsElement extends SettingsCruxAppearanceTab
     this.mirrorPrefs({
       // Mirror based on which backend is active
       [this.verticalTabsEnabledPrefKey_]: 'verticalTabsEnabledPref_',
+      'crux.tabs.vertical_tabs_collapsed': 'verticalTabsCollapsedPref_',
       'crux.tabs.vertical_tabs_hide_completely_when_collapsed':
           'verticalTabsHideCompletelyWhenCollapsedPref_',
+      [this.floatingModePrefKey_]: 'verticalTabsFloatingPref_',
       'crux.tabs.vertical_tabs_show_toggle_button':
           'verticalTabsShowToggleButtonPref_',
       'crux.tabs.scrollable_horizontal_tab_strip':
           'scrollableHorizontalTabStripPref_',
+      'crux.focus_mode.enabled': 'focusModeEnabledPref_',
+      'crux.tabs.compact_horizontal_tabs': 'compactHorizontalTabsPref_',
+      'crux.tabs.crux_tab_mode': 'cruxTabModePref_',
     })
+  }
+
+  private syncCruxTabMode_() {
+    if (this.applyingTabMode_ ||
+        !this.verticalTabsEnabledPref_ ||
+        !this.verticalTabsHideCompletelyWhenCollapsedPref_ ||
+        !this.focusModeEnabledPref_ ||
+        !this.compactHorizontalTabsPref_ ||
+        !this.cruxTabModePref_) {
+      return
+    }
+    let derivedMode: number
+    if (this.verticalTabsEnabledPref_.value) {
+      const autoHide =
+          this.verticalTabsHideCompletelyWhenCollapsedPref_.value ||
+          (Boolean(this.verticalTabsCollapsedPref_?.value) &&
+           Boolean(this.verticalTabsFloatingPref_?.value))
+      derivedMode = autoHide ? 0 : 4
+    } else if (this.focusModeEnabledPref_.value) {
+      derivedMode = 1
+    } else if (this.compactHorizontalTabsPref_.value) {
+      derivedMode = 2
+    } else {
+      derivedMode = 3
+    }
+    if (derivedMode !== this.cruxTabModePref_.value) {
+      chrome.settingsPrivate.setPref('crux.tabs.crux_tab_mode', derivedMode)
+    }
   }
 
   private onCruxTabModeChange_(e: Event) {
     const target = e.target as { pref?: PrefObject<number> } | null
     const mode = target?.pref?.value ?? 0
+    const pending: Array<Promise<boolean>> = []
     const setPref = (key: string, value: boolean) => {
-      chrome.settingsPrivate.setPref(key, value)
+      pending.push(chrome.settingsPrivate.setPref(key, value))
     }
 
+    this.applyingTabMode_ = true
     switch (mode) {
       case 0: // Crux Vertical: hidden at edge, pops out on hover
         setPref(this.verticalTabsEnabledPrefKey_, true)
@@ -244,6 +301,9 @@ export class SettingsCruxAppearanceTabsElement extends SettingsCruxAppearanceTab
         setPref('crux.tabs.compact_horizontal_tabs', false)
         break
     }
+    Promise.all(pending).finally(() => {
+      this.applyingTabMode_ = false
+    })
   }
 
   private onOpenExtensionsClick_() {

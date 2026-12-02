@@ -195,7 +195,11 @@ hooks = [
     # Generate //crux/build/version.gni from chrome/VERSION.
     'name': 'crux_version_gni',
     'pattern': '.',
-    'action': ['python3', 'build/util/version.py', 'gen', '../chrome/VERSION'],
+    'action': [
+      'cargo', 'run', '--release', '--locked', '--quiet',
+      '--manifest-path', 'tools/crux_tools/Cargo.toml',
+      '--', 'version', 'gen', '../chrome/VERSION',
+    ],
   },
   {
     # Downloads & overwrites Chromium's swift-format dep on macOS only

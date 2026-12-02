@@ -67,7 +67,7 @@ def get_release(repo, tag, allow_published_release_updates=False):
 
 
 def release_channel():
-    channel = os.environ['CHANNEL']
+    channel = os.environ.get('CHANNEL')
     message = (
         'Error: Please set the $CHANNEL '
         'environment variable, which is your release channel'
@@ -92,7 +92,7 @@ def retry_func(try_func, catch, retries, catch_func=None):
         except catch as e:
             print(
                 '[ERROR] Caught exception {}, {} retries left. {}'.format(
-                    catch, count, e.message
+                    catch, retries - count, e
                 )
             )
             if catch_func:

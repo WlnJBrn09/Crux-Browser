@@ -187,6 +187,8 @@ class ArrowScrollTracker {
 
   // `direction` is -1 for Up and +1 for Down.
   double OnArrowKeyDown(int direction, bool is_repeat, base::TimeTicks now);
+  // Resets the ramp only when `direction` matches the currently tracked hold.
+  void OnArrowKeyUp(int direction);
   void Reset();
 
  private:

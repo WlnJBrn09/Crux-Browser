@@ -42,6 +42,8 @@ TEST(CruxBrowserDefaultsTest, TelemetryP3ADisabledByDefault) {
 TEST(CruxBrowserDefaultsTest, ZenTabPrefsDefaults) {
   TestingPrefServiceSimple prefs;
   crux_tabs::RegisterCruxProfilePrefs(prefs.registry());
+  TestingPrefServiceSimple local_state;
+  crux_tabs::RegisterLocalStatePrefs(local_state.registry());
 
   EXPECT_EQ(prefs.GetInteger(crux_tabs::kCruxTabMode),
             static_cast<int>(crux_tabs::CruxTabMode::kCruxVertical));
@@ -52,7 +54,7 @@ TEST(CruxBrowserDefaultsTest, ZenTabPrefsDefaults) {
   EXPECT_FALSE(prefs.GetBoolean(crux_tabs::kVerticalTabsShowTitleOnWindow));
   EXPECT_EQ(prefs.GetInteger(crux_tabs::kVerticalTabsExpandedWidth), 200);
   EXPECT_TRUE(prefs.GetBoolean(crux_tabs::kSharedPinnedTab));
-  EXPECT_FALSE(prefs.GetBoolean(crux_tabs::kCompactHorizontalTabs));
+  EXPECT_FALSE(local_state.GetBoolean(crux_tabs::kCompactHorizontalTabs));
 }
 
 }  // namespace

@@ -18,19 +18,29 @@ WEB_DISCOVERY_DIR = os.path.join(SOURCE_ROOT, 'vendor', 'web-discovery-project')
 def main():
     args = parse_args()
 
-    pnpm = shutil.which('pnpm') or shutil.which('npm')
-    if not pnpm:
+    pnpm = shutil.which('pnpm')
+    npm = None if pnpm else shutil.which('npm')
+    pkg_mgr = pnpm or npm
+    if not pkg_mgr:
         raise RuntimeError('Unable to find pnpm or npm in PATH')
 
     with scoped_cwd(WEB_DISCOVERY_DIR):
         if args.verbose:
             enable_verbose_mode()
         if args.install:
-            execute_stdout([pnpm, 'install', '--frozen-lockfile', '--yes'])
+            if pnpm:
+                execute_stdout([pnpm, 'install', '--frozen-lockfile', '--yes'])
+            elif os.path.isfile('package-lock.json'):
+                execute_stdout([npm, 'ci'])
+            else:
+                raise RuntimeError(
+                    'pnpm is required to install web-discovery-project '
+                    'dependencies (no package-lock.json for npm fallback)'
+                )
         if args.build:
             env = os.environ.copy()
             env["OUTPUT_PATH"] = args.output_path
-            execute_stdout([pnpm, 'run', 'build-module'], env=env)
+            execute_stdout([pkg_mgr, 'run', 'build-module'], env=env)
 
 
 def parse_args():

@@ -39,6 +39,7 @@ export function Clock() {
     if (!showClock) {
       return
     }
+    setTime(Date.now())
     const timer = setInterval(() => setTime(Date.now()), 2000)
     return () => clearInterval(timer)
   }, [showClock])

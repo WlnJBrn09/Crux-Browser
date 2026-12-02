@@ -171,11 +171,12 @@ pub fn rename_text(text: &str) -> String {
         let caps = match eng.allowed.captures_from_pos(text, scan) {
             Ok(Some(caps)) => caps,
             Ok(None) => break,
-            // Backtrack limit on a pathological span: step one char and
-            // retry (keeps the scan moving instead of abandoning the line).
+            // Backtrack limit on a pathological span (e.g. a minified line):
+            // fail closed by preserving the remainder verbatim so protected
+            // URLs or licence notices are never corrupted.
             Err(_) => {
-                scan = next_char_boundary(text, scan);
-                continue;
+                out.push_str(&text[pos..]);
+                return out;
             }
         };
         let whole = caps.get(0).unwrap();
@@ -235,13 +236,15 @@ fn tracked(crux: &Path) -> Result<Vec<String>, String> {
         .collect())
 }
 
-fn files_mentioning(crux: &Path) -> HashSet<String> {
+fn files_mentioning(crux: &Path) -> Result<HashSet<String>, String> {
     let old = old();
-    let out = root::git_bytes(crux, &["grep", "-lIzi", &old]).unwrap_or_default();
-    out.split(|b| *b == 0)
+    // git grep exits 0 on matches, 1 on no matches, and >1 on error.
+    let out = root::git_bytes_allow_codes(crux, &["grep", "-lIzi", &old], &[0, 1])?;
+    Ok(out
+        .split(|b| *b == 0)
         .filter(|p| !p.is_empty())
         .map(|p| String::from_utf8_lossy(p).into_owned())
-        .collect()
+        .collect())
 }
 
 fn read_text(path: &Path) -> Option<String> {
@@ -256,7 +259,7 @@ fn read_text(path: &Path) -> Option<String> {
 pub fn find_leftovers(crux: &Path) -> Result<Vec<(String, usize, String)>, String> {
     let eng = engine();
     let mut found = Vec::new();
-    let mentioning = files_mentioning(crux);
+    let mentioning = files_mentioning(crux)?;
     for path in tracked(crux)? {
         if is_skipped(&path) {
             continue;
@@ -275,8 +278,7 @@ pub fn find_leftovers(crux: &Path) -> Result<Vec<(String, usize, String)>, Strin
         }
         let Some(text) = read_text(&full) else { continue };
         for (i, line) in text.split('\n').enumerate() {
-            if !line.contains("Copyright")
-                && eng.word.find(line).ok().flatten().is_some()
+            if eng.word.find(line).ok().flatten().is_some()
                 && rename_text(line) != line
             {
                 found.push((path.clone(), i + 1, line.trim().chars().take(160).collect()));
@@ -299,7 +301,11 @@ fn apply(crux: &Path) -> Result<(), String> {
         }
         if let Some(text) = read_text(&full) {
             if eng.word.find(&text).ok().flatten().is_some() {
-                let new = rename_text(&text);
+                let new = text
+                    .split('\n')
+                    .map(rename_text)
+                    .collect::<Vec<_>>()
+                    .join("\n");
                 if new != text {
                     std::fs::write(&full, new).map_err(|e| format!("writing {path}: {e}"))?;
                 }
@@ -308,7 +314,7 @@ fn apply(crux: &Path) -> Result<(), String> {
     }
     for path in &files {
         let new = rename_path(path);
-        if new != *path && crux.join(path).exists() {
+        if new != *path && crux.join(path).symlink_metadata().is_ok() {
             if let Some(parent) = crux.join(&new).parent() {
                 std::fs::create_dir_all(parent)
                     .map_err(|e| format!("mkdir {}: {e}", parent.display()))?;
@@ -373,6 +379,9 @@ pub fn run(args: &[String]) -> Result<(), String> {
     if leftovers.is_empty() {
         Ok(())
     } else {
-        Err(format!("{} leftover(s)", leftovers.len()))
+        // Leftovers were already printed above; return empty Err so main exits 1
+        // without printing a duplicate error prefix, while real I/O or git errors
+        // from check/apply still print their diagnostics.
+        Err(String::new())
     }
 }

@@ -280,29 +280,53 @@ void CruxMouseController::OnMouseEvent(ui::MouseEvent* event) {
       (event->type() == ui::EventType::kMousePressed ||
        event->type() == ui::EventType::kMouseReleased) &&
       (event->changed_button_flags() & ui::EF_LEFT_MOUSE_BUTTON);
+  const bool right_changed =
+      (event->type() == ui::EventType::kMousePressed ||
+       event->type() == ui::EventType::kMouseReleased) &&
+      (event->changed_button_flags() & ui::EF_RIGHT_MOUSE_BUTTON);
+  bool matched_own_button = dispatching_fallback_;
+  bool physical_button_event = false;
   if (left_changed && !dispatching_fallback_) {
     if (pending_left_events_ > 0 && now <= pending_left_deadline_) {
       --pending_left_events_;
+      matched_own_button = true;
     } else {
-      // Physical left button: forget our hold so Space release does not send
-      // a second mouseup.
+      // Physical left button (or a virtual press echo misattributed after a
+      // physical press): forget our hold and immediately balance any virtual
+      // press so the compositor's virtual button can never stay stuck down.
+      physical_button_event = true;
       pending_left_events_ = 0;
       if (keys_.left_held()) {
         keys_.OnPhysicalLeftButton();
       }
-      if (left_via_compositor_ &&
-          event->type() == ui::EventType::kMouseReleased) {
-        // Balance the virtual device; the client already saw this release.
+      if (left_via_compositor_) {
         left_via_compositor_ = false;
-        if (target_ && HostAlive(target_->host)) {
-          target_->extension->CruxPointerButton(ui::EF_LEFT_MOUSE_BUTTON,
-                                                false);
+        if (ReleaseVirtualLeftButton() &&
+            event->type() == ui::EventType::kMousePressed) {
+          ++pending_left_events_;
+          pending_left_deadline_ = now + kPendingButtonTimeout;
         }
       }
       UpdateTimer();
     }
+  } else if (right_changed && !dispatching_fallback_) {
+    if (pending_right_events_ > 0 && now <= pending_right_deadline_) {
+      --pending_right_events_;
+      matched_own_button = true;
+    } else {
+      pending_right_events_ = 0;
+      physical_button_event = true;
+    }
   }
-  if (GestureActive() || now < modifier_strip_until_) {
+  auto* target_window = static_cast<aura::Window*>(event->target());
+  const bool on_active_target = target_ && HostAlive(target_->host) &&
+                                target_window &&
+                                target_window->GetHost() == target_->host;
+  const bool is_move_or_drag = event->type() == ui::EventType::kMouseMoved ||
+                               event->type() == ui::EventType::kMouseDragged;
+  if (matched_own_button ||
+      (on_active_target && !physical_button_event && is_move_or_drag &&
+       (GestureActive() || now < modifier_strip_until_))) {
     event->SetFlags(event->flags() & ~kStrippedModifiers);
   }
 }
@@ -338,26 +362,29 @@ void CruxMouseController::PressLeft(const ui::CruxPointerState& state) {
                    state);
 }
 
+bool CruxMouseController::ReleaseVirtualLeftButton() {
+  // The virtual pointer belongs to the connection, so any live toplevel can
+  // release it; never leave the compositor with a stuck button.
+  ui::WaylandToplevelExtension* extension =
+      target_ && HostAlive(target_->host) ? target_->extension.get() : nullptr;
+  if (!extension && aura::Env::HasInstance()) {
+    for (aura::WindowTreeHost* host :
+         aura::Env::GetInstance()->window_tree_hosts()) {
+      if ((extension = ToplevelExtension(host))) {
+        break;
+      }
+    }
+  }
+  return extension &&
+         extension->CruxPointerButton(ui::EF_LEFT_MOUSE_BUTTON, false);
+}
+
 void CruxMouseController::ReleaseLeft() {
   const base::TimeTicks now = base::TimeTicks::Now();
   modifier_strip_until_ = now + kModifierStripTime;
   if (left_via_compositor_) {
     left_via_compositor_ = false;
-    // The virtual pointer belongs to the connection, so any live toplevel can
-    // release it; never leave the compositor with a stuck button.
-    ui::WaylandToplevelExtension* extension =
-        target_ && HostAlive(target_->host) ? target_->extension.get()
-                                            : nullptr;
-    if (!extension && aura::Env::HasInstance()) {
-      for (aura::WindowTreeHost* host :
-           aura::Env::GetInstance()->window_tree_hosts()) {
-        if ((extension = ToplevelExtension(host))) {
-          break;
-        }
-      }
-    }
-    if (extension &&
-        extension->CruxPointerButton(ui::EF_LEFT_MOUSE_BUTTON, false)) {
+    if (ReleaseVirtualLeftButton()) {
       ++pending_left_events_;
       pending_left_deadline_ = now + kPendingButtonTimeout;
     }
@@ -371,13 +398,17 @@ void CruxMouseController::ReleaseLeft() {
 }
 
 void CruxMouseController::ClickRight(const ui::CruxPointerState& state) {
-  modifier_strip_until_ = base::TimeTicks::Now() + kModifierStripTime;
+  const base::TimeTicks now = base::TimeTicks::Now();
+  modifier_strip_until_ = now + kModifierStripTime;
   if (!target_) {
     return;
   }
   if (state.can_press_buttons &&
       target_->extension->CruxPointerButton(ui::EF_RIGHT_MOUSE_BUTTON, true)) {
-    target_->extension->CruxPointerButton(ui::EF_RIGHT_MOUSE_BUTTON, false);
+    const bool released = target_->extension->CruxPointerButton(
+        ui::EF_RIGHT_MOUSE_BUTTON, false);
+    pending_right_events_ += released ? 2 : 1;
+    pending_right_deadline_ = now + kPendingButtonTimeout;
     return;
   }
   DispatchFallback(ui::EventType::kMousePressed, ui::EF_RIGHT_MOUSE_BUTTON,
@@ -401,12 +432,19 @@ void CruxMouseController::DispatchFallback(ui::EventType type,
   const gfx::PointF location = gfx::ScalePoint(state.location, to_pixels);
   ui::MouseEvent mouse(type, location, location, ui::EventTimeForNow(), button,
                        button);
-  if (type == ui::EventType::kMousePressed) {
-    fallback_last_count_ = fallback_clicks_.OnPress(
-        base::TimeTicks::Now(), state.location, kDoubleClickInterval,
-        kDoubleClickDistance);
+  int click_count = 1;
+  if (button == ui::EF_LEFT_MOUSE_BUTTON) {
+    if (type == ui::EventType::kMousePressed) {
+      fallback_last_count_ = fallback_clicks_.OnPress(
+          base::TimeTicks::Now(), state.location, kDoubleClickInterval,
+          kDoubleClickDistance);
+    }
+    click_count = std::max(fallback_last_count_, 1);
+  } else if (type == ui::EventType::kMousePressed) {
+    // Right-clicks must never increment or continue a left-click streak.
+    fallback_clicks_.Reset();
   }
-  mouse.SetClickCount(std::max(fallback_last_count_, 1));
+  mouse.SetClickCount(click_count);
   base::AutoReset<bool> dispatching(&dispatching_fallback_, true);
   std::ignore = host->GetEventSink()->OnEventFromSource(&mouse);
 }
@@ -446,6 +484,11 @@ void CruxMouseController::OnChordLost() {
 }
 
 void CruxMouseController::OnTick() {
+  PrefService* prefs = GetPrefs();
+  if (!prefs || !prefs->GetBoolean(kEnabled)) {
+    CancelGesture();
+    return;
+  }
   ui::CruxPointerState state;
   if (!RefreshTarget(&state) || !state.keyboard_focused ||
       !state.pointer_inside) {

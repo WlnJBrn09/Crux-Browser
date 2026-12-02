@@ -141,23 +141,57 @@ async function applyPatches(printPatchFailuresInJson?: boolean) {
     process.exit(1)
   }
 
-  util.run(
-    'cargo',
-    [
-      'run',
-      '--release',
-      '--quiet',
-      '--manifest-path',
-      path.join(config.cruxCoreDir, 'tools', 'crux_tools', 'Cargo.toml'),
-      '--',
-      'version',
-      'update',
-      path.join(config.srcDir, 'chrome', 'VERSION'),
-      '--crux-version',
-      config.cruxVersion,
-    ],
-    config.defaultOptions,
+  const cruxToolsDir = path.join(config.cruxCoreDir, 'tools', 'crux_tools')
+  const cruxToolsBin = path.join(
+    cruxToolsDir,
+    'target',
+    'release',
+    process.platform === 'win32' ? 'crux-tools.exe' : 'crux-tools',
   )
+  const versionUpdateArgs = [
+    'version',
+    'update',
+    path.join(config.srcDir, 'chrome', 'VERSION'),
+    '--crux-version',
+    config.cruxVersion,
+  ]
+  const isCruxToolsFresh = () => {
+    if (!fs.existsSync(cruxToolsBin)) {
+      return false
+    }
+    const binMtime = fs.statSync(cruxToolsBin).mtimeMs
+    const inputs = [
+      path.join(cruxToolsDir, 'Cargo.toml'),
+      path.join(cruxToolsDir, 'Cargo.lock'),
+    ]
+    const srcDir = path.join(cruxToolsDir, 'src')
+    if (fs.existsSync(srcDir)) {
+      for (const entry of fs.readdirSync(srcDir)) {
+        inputs.push(path.join(srcDir, entry))
+      }
+    }
+    return inputs.every(
+      (f) => !fs.existsSync(f) || fs.statSync(f).mtimeMs <= binMtime,
+    )
+  }
+  if (isCruxToolsFresh()) {
+    util.run(cruxToolsBin, versionUpdateArgs, config.defaultOptions)
+  } else {
+    util.run(
+      'cargo',
+      [
+        'run',
+        '--release',
+        '--locked',
+        '--quiet',
+        '--manifest-path',
+        path.join(cruxToolsDir, 'Cargo.toml'),
+        '--',
+        ...versionUpdateArgs,
+      ],
+      config.defaultOptions,
+    )
+  }
   Log.progressFinish('apply patches')
 }
 

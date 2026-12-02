@@ -9,27 +9,63 @@ repo."""
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
 import argparse
+import hashlib
 import json
 import os
 import subprocess
 import shutil
 import sys
+import urllib.error
+import urllib.parse
 import urllib.request
+
+REQUEST_TIMEOUT_S = 30
+IGNORED_CARGO_ADVISORIES = []
+IGNORED_NPM_ADVISORIES = []
 
 
 def get_remote_audit_config(
     url="https://raw.githubusercontent.com/brave/audit-config/main/config.json",
+    expected_sha256=None,
+    timeout=REQUEST_TIMEOUT_S,
 ):
-    return json.loads(urllib.request.urlopen(url).read().decode("utf-8"))
+    scheme = urllib.parse.urlsplit(url).scheme
+    if scheme != 'https':
+        raise ValueError(f'Audit config URL must use https: {url!r}')
+    with urllib.request.urlopen(url, timeout=timeout) as response:
+        payload = response.read()
+    if expected_sha256 is not None:
+        actual = hashlib.sha256(payload).hexdigest()
+        if actual.lower() != expected_sha256.lower():
+            raise ValueError(
+                f'Audit config SHA-256 mismatch: expected {expected_sha256}, '
+                f'got {actual}'
+            )
+    return json.loads(payload.decode("utf-8"))
 
 
-REMOTE_AUDIT_CONFIG = get_remote_audit_config()
-IGNORED_CARGO_ADVISORIES = [
-    e["advisory"] for e in REMOTE_AUDIT_CONFIG["ignore"]["cargo"]
-]
-IGNORED_NPM_ADVISORIES = [
-    e["advisory"] for e in REMOTE_AUDIT_CONFIG["ignore"]["npm"]
-]
+def load_audit_config(args):
+    """Populate ignored advisory lists from a local file or pinned remote URL."""
+    audit_config = None
+    if args.audit_config:
+        with open(args.audit_config, 'r', encoding='utf-8') as f:
+            audit_config = json.load(f)
+    elif args.remote_audit_config_url:
+        if not args.audit_config_sha256:
+            raise ValueError(
+                '--audit_config_sha256 is required when fetching '
+                '--remote_audit_config_url'
+            )
+        audit_config = get_remote_audit_config(
+            url=args.remote_audit_config_url,
+            expected_sha256=args.audit_config_sha256,
+        )
+    if not audit_config:
+        return [], []
+    ignore = audit_config.get("ignore", {})
+    cargo = [e["advisory"] for e in ignore.get("cargo", []) if "advisory" in e]
+    npm = [e["advisory"] for e in ignore.get("npm", []) if "advisory" in e]
+    return cargo, npm
 
 # Use all (sub)paths except these for npm audit.
 NPM_EXCLUDE_PATHS = [
@@ -49,6 +85,15 @@ CARGO_INCLUDE_PATHS = [
 def main():
     """Audit a specified path, or the whole project."""
 
+    args = parse_args()
+    try:
+        ignored_cargo, ignored_npm = load_audit_config(args)
+    except (urllib.error.URLError, TimeoutError, OSError, ValueError) as exc:
+        print(f'Failed to load audit config: {exc}', file=sys.stderr)
+        return 1
+    IGNORED_CARGO_ADVISORIES[:] = ignored_cargo
+    IGNORED_NPM_ADVISORIES[:] = ignored_npm
+
     if len(IGNORED_NPM_ADVISORIES) > 0:
         print(
             f"Ignoring NPM advisories "
@@ -60,7 +105,6 @@ def main():
             f"{', '.join(map(str, IGNORED_CARGO_ADVISORIES))}"
         )
 
-    args = parse_args()
     args.source_root = os.path.abspath(args.source_root)
     errors = 0
 
@@ -253,6 +297,19 @@ def parse_args():
         '--audit_dev_deps', action='store_true', help='Audit dev dependencies'
     )
     parser.add_argument('--output', help='Output file')
+    parser.add_argument(
+        '--audit_config',
+        help='Path to local JSON file containing ignored advisories',
+    )
+    parser.add_argument(
+        '--remote_audit_config_url',
+        help='HTTPS URL of JSON file containing ignored advisories '
+        '(requires --audit_config_sha256)',
+    )
+    parser.add_argument(
+        '--audit_config_sha256',
+        help='Expected SHA-256 hex digest for --remote_audit_config_url',
+    )
     return parser.parse_args()
 
 

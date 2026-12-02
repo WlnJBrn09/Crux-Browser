@@ -5,6 +5,7 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at http://mozilla.org/MPL/2.0/. */
 
+import sys
 import lxml.etree  # pylint: disable=import-error
 
 
@@ -62,11 +63,16 @@ def validate_tags_in_one_string(string_tag, textify_callback):
     except lxml.etree.XMLSyntaxError as e:
         errors = f'\n--------------------\n{string_text}\nERROR: {str(e)}\n'
         print(errors)
-        cont = input(
-            'Enter C to ignore and continue. Enter anything else to exit : '
-        )
-        if cont in ('C', 'c'):
-            return None
+        if sys.stdin is not None and sys.stdin.isatty():
+            try:
+                cont = input(
+                    'Enter C to ignore and continue. '
+                    'Enter anything else to exit : '
+                )
+            except EOFError:
+                return errors
+            if cont in ('C', 'c'):
+                return None
         return errors
     errors = validate_elements_tags(list(string_xml))
     if errors is not None:

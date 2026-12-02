@@ -359,15 +359,34 @@ fn rebranding_and_toolchain(ctx: &Ctx) -> Result<(), String> {
             .map_err(|e| format!("reading version.gni: {e}"))?;
         c.add(assert_in(&format!("crux_version = \"{version}\""), &text, "version.gni"));
     }
+
+    let pkgbuild_path = ctx.root.join("packaging/arch/PKGBUILD");
+    if pkgbuild_path.exists() {
+        let text = std::fs::read_to_string(&pkgbuild_path)
+            .map_err(|e| format!("reading PKGBUILD: {e}"))?;
+        let pkgver = text
+            .lines()
+            .find_map(|line| line.strip_prefix("pkgver="))
+            .unwrap_or_default()
+            .trim();
+        if pkgver != version {
+            c.add(Err(format!(
+                "packaging/arch/PKGBUILD pkgver ({pkgver}) != package.json ({version})"
+            )));
+        }
+    }
     c.finish()
 }
 
-fn git_grep(ctx: &Ctx, args: &[&str]) -> Vec<String> {
+fn git_grep(ctx: &Ctx, args: &[&str]) -> Result<Vec<String>, String> {
     let mut argv = vec!["grep", "-l"];
     argv.extend(args);
-    root::git(&ctx.root, &argv, true)
-        .map(|out| out.lines().filter(|l| !l.is_empty()).map(str::to_string).collect())
-        .unwrap_or_default()
+    let out = root::git_bytes_allow_codes(&ctx.root, &argv, &[0, 1])?;
+    Ok(String::from_utf8_lossy(&out)
+        .lines()
+        .filter(|l| !l.is_empty())
+        .map(str::to_string)
+        .collect())
 }
 
 fn rebrand_endpoints_licenses(ctx: &Ctx) -> Result<(), String> {
@@ -377,11 +396,11 @@ fn rebrand_endpoints_licenses(ctx: &Ctx) -> Result<(), String> {
     let fake = git_grep(ctx, &[
         "-E", r"crux\.browser", "--", "*.cc", "*.h", "*.mm", "*.gn", "*.gni",
         "*.ts", "*.tsx", "*.js", "*.json", "*.py", ":!tools/crux_tools/src/verify.rs",
-    ]);
+    ])?;
     if !fake.is_empty() {
         c.add(Err(format!("fake crux.browser endpoints: {fake:?}")));
     }
-    let renamed = git_grep(ctx, &["-E", r"Copyright .* The Crux Authors", "--", "*.cc", "*.h"]);
+    let renamed = git_grep(ctx, &["-E", r"Copyright .* The Crux Authors", "--", "*.cc", "*.h"])?;
     if !renamed.is_empty() {
         c.add(Err(format!("MPL notices must be kept: {renamed:?}")));
     }
@@ -548,6 +567,6 @@ pub fn run(args: &[String]) -> Result<(), String> {
         for f in &failures {
             eprintln!("{f}");
         }
-        Err("FAILED".into())
+        Err(String::new())
     }
 }

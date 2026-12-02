@@ -35,7 +35,7 @@ fn main() {
         other => Err(format!("unknown subcommand: {other}")),
     };
     if let Err(e) = result {
-        if cmd != "verify" && cmd != "rename-upstream" {
+        if !e.is_empty() {
             eprintln!("error: {e}");
         }
         std::process::exit(1);

@@ -25,6 +25,15 @@ import json
 from operator import add
 from string import printable
 from functools import reduce
+from xml.sax.saxutils import quoteattr
+
+
+def escape_cdata(text):
+    """Strip non-XML-1.0 control chars and escape any CDATA end sequence."""
+    valid = ''.join(
+        ch for ch in text if ch in printable and ch not in ('\x0b', '\x0c')
+    )
+    return valid.replace(']]>', ']]]]><![CDATA[>')
 
 
 def pick_iteration(test_case, iterations):
@@ -65,7 +74,10 @@ def transform(input_json):
             if '/' in test_fullname
             else '.'
         )
-        test_suite, test_case = test_fullname.rsplit(delim, maxsplit=1)
+        if delim in test_fullname:
+            test_suite, test_case = test_fullname.rsplit(delim, maxsplit=1)
+        else:
+            test_suite, test_case = '', test_fullname
         iteration = pick_iteration(test_case, iterations)
 
         output[test_suite]['test_count'] += 1
@@ -75,23 +87,18 @@ def transform(input_json):
             else 0
         )
         output[test_suite]['xml'] += (
-            f'<testcase name="{test_case}" time="{elapsed_time_ms / 100.0}">'
+            f'<testcase name={quoteattr(test_case)} '
+            f'time="{elapsed_time_ms / 100.0}">'
         )
         if iteration['status'] == 'SUCCESS':
             if iteration['output_snippet']:
-                sanitized_output = ''.join(
-                    filter(
-                        lambda x: x in printable, iteration['output_snippet']
-                    )
-                )
+                sanitized_output = escape_cdata(iteration['output_snippet'])
                 output[test_suite]['xml'] += (
                     f"<system-out><![CDATA[{sanitized_output}]]></system-out>"
                 )
         else:
             output[test_suite]['failure_count'] += 1
-            sanitized_output = ''.join(
-                filter(lambda x: x in printable, iteration['output_snippet'])
-            )
+            sanitized_output = escape_cdata(iteration['output_snippet'])
             output[test_suite]['xml'] += (
                 f'<failure message="failed"><![CDATA['
                 f'{sanitized_output}]]></failure>'
@@ -116,7 +123,7 @@ def main():
     )
     for test_suite, suite in output.items():
         print(
-            f'<testsuite name="{test_suite}" '
+            f'<testsuite name={quoteattr(test_suite)} '
             f'tests="{suite["test_count"]}" errors="0" failures='
             f'"{suite["failure_count"]}" '
             f'skip="0">{suite["xml"]}</testsuite>',

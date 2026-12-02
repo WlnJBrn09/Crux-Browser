@@ -13,6 +13,8 @@ import { Modal } from '../common/modal'
 
 import { style } from './top_site_edit_modal.style'
 
+const WEB_SCHEMES = new Set(['http:', 'https:'])
+
 function parseURL(url: string) {
   try {
     return new URL(url)
@@ -22,13 +24,19 @@ function parseURL(url: string) {
 }
 
 function maybeAddProtocol(url: string) {
-  if (!parseURL(url)) {
-    const httpsURL = `https://${url}`
-    if (parseURL(httpsURL)) {
+  const trimmed = url.trim()
+  const parsed = parseURL(trimmed)
+  if (parsed && WEB_SCHEMES.has(parsed.protocol)) {
+    return trimmed
+  }
+  if (!trimmed.includes('://')) {
+    const httpsURL = `https://${trimmed}`
+    const parsedHttps = parseURL(httpsURL)
+    if (parsedHttps && parsedHttps.hostname) {
       return httpsURL
     }
   }
-  return url
+  return trimmed
 }
 
 interface Props {
@@ -50,7 +58,10 @@ export function TopSiteEditModal(props: Props) {
   }, [props.isOpen, props.topSite])
 
   function isValidInput() {
-    return title && Boolean(parseURL(maybeAddProtocol(url)))
+    const parsed = parseURL(maybeAddProtocol(url))
+    return Boolean(
+      title && parsed && WEB_SCHEMES.has(parsed.protocol) && parsed.hostname,
+    )
   }
 
   function onSubmit() {

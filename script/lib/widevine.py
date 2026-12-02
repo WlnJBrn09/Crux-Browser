@@ -11,6 +11,7 @@ from shutil import which
 import argparse
 import os
 import sys
+import tempfile
 
 from lib.util import execute
 
@@ -55,28 +56,71 @@ def can_generate_sig_file():
     )
 
 
+def _extract_vpython_spec(script_path):
+    """Return any embedded [VPYTHON:BEGIN]...[VPYTHON:END] comment block."""
+    spec_lines = []
+    in_spec = False
+    try:
+        with open(script_path, 'r', encoding='utf-8') as f:
+            for line in f:
+                if '[VPYTHON:BEGIN]' in line:
+                    in_spec = True
+                if in_spec:
+                    spec_lines.append(line)
+                if '[VPYTHON:END]' in line:
+                    break
+    except OSError:
+        return ''
+    return ''.join(spec_lines)
+
+
 def generate_sig_file(input_file, output_file, flags):
     # signature_generator.py carries a vpython spec for its dependencies.
     # On Windows, depot_tools only provides vpython3.bat, which subprocess
     # cannot find by its bare name. which() resolves it via PATHEXT.
-    execute(
-        [
-            which('vpython3'),
-            SIGNATURE_GENERATOR_PY,
-            '--input_file',
-            input_file,
-            '--output_file',
-            output_file,
-            '--flags',
-            flags,
-            '--certificate',
-            SIGN_WIDEVINE_CERT,
-            '--private_key',
-            SIGN_WIDEVINE_KEY,
-            '--private_key_passphrase',
-            SIGN_WIDEVINE_PASSPHRASE,
-        ]
-    )
+    vpython3 = which('vpython3')
+    if not vpython3:
+        raise FileNotFoundError('vpython3 executable not found in PATH')
+
+    # Pass the passphrase via environment to a private wrapper so it never
+    # appears in /proc/<pid>/cmdline or subprocess logs.
+    vpython_spec = _extract_vpython_spec(SIGNATURE_GENERATOR_PY)
+    with tempfile.TemporaryDirectory(prefix='crux_widevine_') as tmpdir:
+        wrapper = os.path.join(tmpdir, 'run_signature_generator.py')
+        with open(wrapper, 'w', encoding='utf-8') as f:
+            if vpython_spec:
+                f.write(vpython_spec)
+                if not vpython_spec.endswith('\n'):
+                    f.write('\n')
+            f.write(
+                'import os, runpy, sys\n'
+                'script = sys.argv[1]\n'
+                'passphrase = os.environ.pop("CRUX_WIDEVINE_PASSPHRASE")\n'
+                'sys.argv = [script, *sys.argv[2:], '
+                '"--private_key_passphrase", passphrase]\n'
+                'runpy.run_path(script, run_name="__main__")\n'
+            )
+        os.chmod(wrapper, 0o700)
+        env = os.environ.copy()
+        env['CRUX_WIDEVINE_PASSPHRASE'] = SIGN_WIDEVINE_PASSPHRASE
+        execute(
+            [
+                vpython3,
+                wrapper,
+                SIGNATURE_GENERATOR_PY,
+                '--input_file',
+                input_file,
+                '--output_file',
+                output_file,
+                '--flags',
+                flags,
+                '--certificate',
+                SIGN_WIDEVINE_CERT,
+                '--private_key',
+                SIGN_WIDEVINE_KEY,
+            ],
+            env=env,
+        )
     assert exists(output_file)
 
 

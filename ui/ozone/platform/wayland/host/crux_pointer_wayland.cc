@@ -38,24 +38,17 @@ uint32_t NowMs() {
       (base::TimeTicks::Now() - base::TimeTicks()).InMilliseconds());
 }
 
-// Sum of bounds origins up the parent chain (UI DIP), as Ozone does when it
-// retargets pointer events between a toplevel and its popups.
-gfx::Point OriginInScreen(WaylandWindow* window) {
-  gfx::Point origin = window->GetBoundsInDIP().origin();
-  for (WaylandWindow* p = window->parent_window(); p; p = p->parent_window()) {
-    origin += p->GetBoundsInDIP().origin().OffsetFromOrigin();
-  }
-  return origin;
-}
-
 // Offset of `window`'s surface in `toplevel`'s surface space (Wayland DIP).
+// WaylandPopup::GetBoundsInDIP() is already in toplevel coordinates (even for
+// nested popups), so subtracting the toplevel's origin directly avoids
+// double-counting intermediate popup origins.
 gfx::Vector2dF OffsetInToplevel(WaylandWindow* window,
                                 WaylandWindow* toplevel) {
   if (window == toplevel) {
     return gfx::Vector2dF();
   }
   return gfx::ScaleVector2d(
-      OriginInScreen(window) - OriginInScreen(toplevel),
+      window->GetBoundsInDIP().origin() - toplevel->GetBoundsInDIP().origin(),
       toplevel->applied_state().ui_scale);
 }
 

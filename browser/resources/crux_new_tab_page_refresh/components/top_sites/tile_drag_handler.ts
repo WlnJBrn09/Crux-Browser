@@ -157,11 +157,12 @@ export function createTileDragHandler(options: DragHandlerOptions) {
       return
     }
 
+    const currentDrag = dragInfo
     dragInfo.scrollTimeout = setTimeout(() => {
-      if (!dragInfo) {
+      if (dragInfo !== currentDrag) {
         return
       }
-      dragInfo.scrollTimeout = 0
+      currentDrag.scrollTimeout = 0
       if (callbacks.onScroll) {
         callbacks.onScroll(dir)
       }
@@ -171,6 +172,10 @@ export function createTileDragHandler(options: DragHandlerOptions) {
   function finishDrag() {
     if (!dragInfo) {
       return
+    }
+    if (dragInfo.scrollTimeout) {
+      clearTimeout(dragInfo.scrollTimeout)
+      dragInfo.scrollTimeout = 0
     }
     dragInfo.dragFrom = -1
     dragInfo.dragTo = -1
