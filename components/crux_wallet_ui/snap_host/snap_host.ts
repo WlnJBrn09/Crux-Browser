@@ -5,7 +5,11 @@
 
 // Snap host running inside chrome-untrusted://snap-host/.
 // Receives snap source from the parent snaps container page via postMessage and
-// evaluates it with new Function().
+// evaluates it with new Function(). Snaps are user-installed code plugins, so
+// evaluation is the feature; the containment boundary is this frame itself:
+// chrome-untrusted origin, no Mojo bindings, no network (connect-src 'self'),
+// frame-ancestors limited to the wallet pages, and commands accepted only
+// from the parent snaps-container origin after isExecuteSnapCommand checks.
 
 import {
   ExecuteSnapPayload,

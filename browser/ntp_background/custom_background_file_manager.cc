@@ -100,6 +100,14 @@ void CustomBackgroundFileManager::MoveImage(
 void CustomBackgroundFileManager::RemoveImage(
     const base::FilePath& file_path,
     base::OnceCallback<void(bool /*result*/)> callback) {
+  // Deletion is the destructive sink for renderer-supplied wallpaper URLs:
+  // only ever delete plain files directly inside the custom background
+  // directory, whatever path a caller hands us.
+  if (file_path.empty() ||
+      !GetCustomBackgroundDirectory().IsParent(file_path)) {
+    std::move(callback).Run(false);
+    return;
+  }
   base::ThreadPool::PostTaskAndReplyWithResult(
       FROM_HERE, {base::MayBlock()},
       base::BindOnce(base::DeleteFile, file_path), std::move(callback));

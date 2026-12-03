@@ -11,6 +11,8 @@
 
 #include "base/functional/bind.h"
 #include "base/json/json_reader.h"
+#include "base/json/json_writer.h"
+#include "base/values.h"
 #include "base/strings/string_util.h"
 #include "crux/components/ai_chat/core/browser/ollama/ollama_model_fetcher.h"
 #include "net/http/http_request_headers.h"
@@ -19,7 +21,6 @@
 #include "services/network/public/cpp/shared_url_loader_factory.h"
 #include "services/network/public/cpp/simple_url_loader.h"
 #include "services/network/public/mojom/url_response_head.mojom.h"
-#include "third_party/abseil-cpp/absl/strings/str_format.h"
 
 namespace ai_chat {
 
@@ -171,7 +172,13 @@ void OllamaService::ShowModel(const std::string& model_name,
   auto loader = network::SimpleURLLoader::Create(std::move(request),
                                                  kOllamaModelDetailsAnnotation);
 
-  std::string body = absl::StrFormat("{\"model\":\"%s\"}", model_name);
+  // model_name comes verbatim from the Ollama server's /api/tags response;
+  // build the body with the JSON writer so quotes/backslashes in a model
+  // name cannot malleate the request object.
+  base::DictValue body_dict;
+  body_dict.Set("model", model_name);
+  std::string body =
+      base::WriteJson(base::Value(std::move(body_dict))).value_or("{}");
   loader->AttachStringForUpload(body, "application/json");
 
   auto* loader_ptr = loader.get();

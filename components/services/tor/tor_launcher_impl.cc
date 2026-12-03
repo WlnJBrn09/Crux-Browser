@@ -71,6 +71,17 @@ void TorLauncherImpl::Launch(mojom::TorConfigPtr config,
       std::move(callback).Run(false, -1);
     return;
   }
+  // config->install_dir / config->executable are mojo_base SafeBaseNames:
+  // each is a single path component (no separators, no `..`), and
+  // GetClientExecutablePath roots them under the Tor client component
+  // directory, so a caller cannot name an arbitrary binary. Refuse empty
+  // components anyway rather than launching whatever the join produces.
+  if (config->install_dir.path().empty() ||
+      config->executable.path().empty()) {
+    if (callback)
+      std::move(callback).Run(false, -1);
+    return;
+  }
   base::CommandLine args(
       GetClientExecutablePath(config->install_dir, config->executable));
   args.AppendArg("--ignore-missing-torrc");

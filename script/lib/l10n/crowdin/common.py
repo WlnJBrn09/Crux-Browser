@@ -10,6 +10,7 @@ import os
 import lxml.etree  # pylint: disable=import-error
 
 from lib.l10n.grd_utils import textify
+from lib.l10n.validation import safe_xml_parser
 
 # pylint: disable=import-error
 from lib.l10n.crowdin.api_v2_client_wrapper import CrowdinClientWrapper
@@ -76,7 +77,7 @@ def json_lang_to_crowdin_lang(lang):
 
 def get_strings_dict_from_xml_content(xml_content):
     """Obtains a dictionary mapping the string name to text from XML content"""
-    strings = lxml.etree.fromstring(xml_content).findall('string')
+    strings = lxml.etree.fromstring(xml_content, parser=safe_xml_parser()).findall('string')
     return {
         string_tag.get('name'): textify_from_crowdin(string_tag)
         for string_tag in strings

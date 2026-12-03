@@ -5,6 +5,7 @@
 
 #include "crux/browser/ui/webui/crux_sanitized_image_source.h"
 
+#include <cstdint>
 #include <memory>
 #include <string>
 #include <utility>
@@ -42,6 +43,10 @@ namespace {
 constexpr char kUrlKey[] = "url";
 constexpr char kTargetSizeKey[] = "target_size";
 constexpr char kChromeUICruxImageHost[] = "crux-image";
+// Requested thumbnails are small UI images. Capping the accepted target
+// size keeps renderer-supplied dimensions far from the int range that the
+// aspect-ratio math in EncodeImage operates on.
+constexpr unsigned int kMaxTargetDimension = 8192;
 
 std::map<std::string, std::string> ParseParams(std::string_view param_string) {
   url::Component query(0, param_string.size());
@@ -63,21 +68,27 @@ scoped_refptr<base::RefCountedMemory> EncodeImage(
     SkBitmap bitmap,
     const gfx::Size& target_size) {
   if (!target_size.IsEmpty() && bitmap.width() > 0 && bitmap.height() > 0) {
-    // Resize to the target size, keeping the aspect ratio:
-    auto target_width = target_size.width();
-    auto target_height = target_size.height();
-    auto width_with_ratio = target_height * bitmap.width() / bitmap.height();
+    // Resize to the target size, keeping the aspect ratio. The ratio math
+    // runs in int64_t and the results are only narrowed back to int after
+    // a range check, so large dimensions cannot cause signed overflow.
+    const int64_t bitmap_width = bitmap.width();
+    const int64_t bitmap_height = bitmap.height();
+    int64_t target_width = target_size.width();
+    int64_t target_height = target_size.height();
+    const int64_t width_with_ratio =
+        target_height * bitmap_width / bitmap_height;
     if (width_with_ratio > target_width) {
       target_width = width_with_ratio;
     } else {
-      target_height = target_width * bitmap.height() / bitmap.width();
+      target_height = target_width * bitmap_height / bitmap_width;
     }
 
     // Only resize if the target size is smaller than the original size:
-    if (target_width < bitmap.width() && target_height < bitmap.height()) {
-      bitmap = skia::ImageOperations::Resize(bitmap,
-                                             skia::ImageOperations::RESIZE_BEST,
-                                             target_width, target_height);
+    if (target_width < bitmap_width && target_height < bitmap_height &&
+        target_width > 0 && target_height > 0) {
+      bitmap = skia::ImageOperations::Resize(
+          bitmap, skia::ImageOperations::RESIZE_BEST,
+          static_cast<int>(target_width), static_cast<int>(target_height));
     }
   }
 
@@ -176,8 +187,11 @@ void CruxSanitizedImageSource::StartDataRequest(
       if (values.size() == 2) {
         unsigned int width, height;
         if (base::StringToUint(values[0], &width) &&
-            base::StringToUint(values[1], &height)) {
-          request_attributes.target_size = gfx::Size(width, height);
+            base::StringToUint(values[1], &height) && width >= 1 &&
+            height >= 1 && width <= kMaxTargetDimension &&
+            height <= kMaxTargetDimension) {
+          request_attributes.target_size =
+              gfx::Size(static_cast<int>(width), static_cast<int>(height));
         }
       }
     }

@@ -14,6 +14,7 @@ from lib.l10n.grd_string_replacements import (
     branding_replacements,
     fixup_replacements,
 )
+from lib.l10n.validation import safe_xml_parser
 
 # Directories whose strings are not part of any Crux build.
 EXCLUDED_PREFIXES = (
@@ -93,7 +94,7 @@ def _rebrand(text):
 
 def get_changed_message_names(grd_content):
     """Returns the names of translateable messages that branding changes."""
-    root = lxml.etree.fromstring(grd_content)
+    root = lxml.etree.fromstring(grd_content, parser=safe_xml_parser())
     names = []
     for message in root.iter('message'):
         if message.get('translateable') == 'false':

@@ -27,7 +27,44 @@
 #include "chrome/browser/ui/browser_window/public/global_browser_collection.h"
 #include "chrome/browser/ui/singleton_tabs.h"
 #include "content/public/browser/web_ui.h"
+#include "net/base/ip_address.h"
+#include "net/base/url_util.h"
 #include "ui/base/l10n/time_format.h"
+#include "url/gurl.h"
+
+namespace {
+
+// Whether a URL has an http(s) scheme and a non-empty host.
+bool HasWebScheme(const GURL& url) {
+  return url.is_valid() && url.SchemeIsHTTPOrHTTPS() && url.has_host();
+}
+
+// Whether a subscription URL may be fetched by the browser process. Custom
+// filter-list URLs are user-intended, but the string arrives over WebUI IPC
+// from a renderer, so the download must not become an SSRF primitive:
+// http(s) only, and no loopback / link-local / private IP literals or
+// local hostnames. (DNS names that resolve privately are handled by the
+// network stack's usual protections; the literal checks cover the cases
+// that can be decided without a lookup.)
+bool IsFetchableSubscriptionUrl(const GURL& url) {
+  if (!HasWebScheme(url)) {
+    return false;
+  }
+  const std::string_view host = url.host();
+  if (net::IsLocalHostname(host)) {
+    return false;
+  }
+  if (url.HostIsIPAddress()) {
+    const std::optional<net::IPAddress> ip =
+        net::IPAddress::FromIPLiteral(host);
+    if (!ip || !ip->IsPubliclyRoutable()) {
+      return false;
+    }
+  }
+  return true;
+}
+
+}  // namespace
 
 CruxAdBlockHandler::CruxAdBlockHandler() = default;
 
@@ -208,7 +245,7 @@ void CruxAdBlockHandler::AddSubscription(const base::ListValue& args) {
   std::string subscription_url_string = args[0].GetString();
   const GURL subscription_url = GURL(subscription_url_string);
 
-  if (!subscription_url.is_valid()) {
+  if (!IsFetchableSubscriptionUrl(subscription_url)) {
     return;
   }
 
@@ -229,7 +266,10 @@ void CruxAdBlockHandler::SetSubscriptionEnabled(const base::ListValue& args) {
   std::string subscription_url_string = args[0].GetString();
   bool enabled = args[1].GetBool();
   const GURL subscription_url = GURL(subscription_url_string);
-  if (!subscription_url.is_valid()) {
+  // Enabling a subscription triggers a download, so it needs the fetchable
+  // check; disabling one must stay possible for any stored web URL.
+  if (!HasWebScheme(subscription_url) ||
+      (enabled && !IsFetchableSubscriptionUrl(subscription_url))) {
     return;
   }
   g_crux_browser_process->ad_block_service()
@@ -249,7 +289,7 @@ void CruxAdBlockHandler::UpdateSubscription(const base::ListValue& args) {
   std::string subscription_url_string = args[0].GetString();
   const GURL subscription_url = GURL(subscription_url_string);
 
-  if (!subscription_url.is_valid()) {
+  if (!IsFetchableSubscriptionUrl(subscription_url)) {
     return;
   }
   g_crux_browser_process->ad_block_service()
@@ -266,7 +306,7 @@ void CruxAdBlockHandler::DeleteSubscription(const base::ListValue& args) {
 
   std::string subscription_url_string = args[0].GetString();
   const GURL subscription_url = GURL(subscription_url_string);
-  if (!subscription_url.is_valid()) {
+  if (!HasWebScheme(subscription_url)) {
     return;
   }
   g_crux_browser_process->ad_block_service()
@@ -284,7 +324,7 @@ void CruxAdBlockHandler::ViewSubscriptionSource(const base::ListValue& args) {
 
   std::string subscription_url_string = args[0].GetString();
   const GURL subscription_url = GURL(subscription_url_string);
-  if (!subscription_url.is_valid()) {
+  if (!HasWebScheme(subscription_url)) {
     return;
   }
 

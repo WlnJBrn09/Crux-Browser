@@ -9,6 +9,7 @@
 
 #include "base/feature_list.h"
 #include "base/functional/callback_helpers.h"
+#include "base/json/json_reader.h"
 #include "base/json/json_writer.h"
 #include "base/strings/strcat.h"
 #include "base/strings/utf_string_conversions.h"
@@ -42,6 +43,19 @@ std::string BuildRegisterToolScript(const web_mcp::WebMcpInjectionRule& rule) {
   const std::string description_literal =
       base::WriteJson(base::Value(rule.description)).value_or("\"\"");
 
+  // rule.input_schema is rule-supplied text that lands in a main-world
+  // script. It must never be embedded verbatim: parse it as a JSON object
+  // and re-serialize the parsed value, so schema text cannot break out of
+  // the registerTool literal into arbitrary page JavaScript. A schema that
+  // is not a JSON object gets the empty-object schema instead.
+  const std::optional<base::DictValue> schema_dict =
+      base::JSONReader::ReadDict(rule.input_schema,
+                                 base::JSON_PARSE_RFC);
+  const std::string schema_literal =
+      schema_dict ? base::WriteJson(base::Value(schema_dict->Clone()))
+                        .value_or("{\"type\":\"object\",\"properties\":{}}")
+                  : "{\"type\":\"object\",\"properties\":{}}";
+
   return base::StrCat({
       "(function () {",
       "  if (!document.modelContext || !document.modelContext.registerTool)",
@@ -55,7 +69,7 @@ std::string BuildRegisterToolScript(const web_mcp::WebMcpInjectionRule& rule) {
       description_literal,
       ",",
       "      inputSchema: ",
-      rule.input_schema,
+      schema_literal,
       ",",
       "      execute: async (input) => {",
       rule.execute_body,

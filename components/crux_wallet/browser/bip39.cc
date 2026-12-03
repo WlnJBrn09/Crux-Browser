@@ -19,6 +19,10 @@ namespace {
 inline constexpr uint32_t kMaxSupportedEntropySize = 32;
 
 // https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki#from-mnemonic-to-seed
+// The iteration count is fixed by BIP-0039 itself: every conforming wallet
+// derives the seed with exactly 2048 rounds. Raising it would derive a
+// different seed (different wallet) from the same mnemonic, so this must
+// not be "hardened" to modern password-KDF counts.
 inline constexpr uint32_t kPBKDF2Iterations = 2048;
 
 std::optional<std::string> GenerateMnemonicInternal(

@@ -403,13 +403,14 @@ class ToolchainBuilder:
 
         Each entry is stored as `(kind, relpath)` on `self._entries`, where
         `kind` is `'file'` or `'dir'`. Top-level keys other than `data:` and
-        per-entry keys other than `file:` / `dir:` are ignored. The upstream
-        YAML is trusted input and is loaded with `yaml.Loader`; Chromium pkg
-        defs may include Python-tagged values that `yaml.safe_load` would
-        refuse.
+        per-entry keys other than `file:` / `dir:` are ignored. The YAML is
+        fetched over the network, so it is loaded with `yaml.safe_load`:
+        only plain data (the `data:` list of `file:`/`dir:` strings read
+        below) is needed, and Python-tagged values must never construct
+        arbitrary objects on the build host.
         """
         text = self._fetch_pkg_def()
-        pkg = yaml.load(text, Loader=yaml.Loader) or {}
+        pkg = yaml.safe_load(text) or {}
         entries: list[tuple[str, str]] = []
         for entry in pkg.get('data') or []:
             if file_path := entry.get('file'):

@@ -19,6 +19,7 @@
 #include "chrome/test/base/testing_profile_manager.h"
 #include "content/public/test/browser_task_environment.h"
 #include "testing/gtest/include/gtest/gtest.h"
+#include "url/gurl.h"
 
 class CruxNTPCustomBackgroundServiceDelegateUnitTest : public testing::Test {
  public:
@@ -118,4 +119,35 @@ TEST_F(CruxNTPCustomBackgroundServiceDelegateUnitTest, MigrationFail) {
   // When failed, should be reset to default.
   EXPECT_TRUE(ntp_prefs.IsCruxType());
   EXPECT_TRUE(ntp_prefs.ShouldUseRandomValue());
+}
+
+TEST_F(CruxNTPCustomBackgroundServiceDelegateUnitTest,
+       WallpaperUrlResolvesInsideDirectory) {
+  base::FilePath path = service_delegate().GetCustomBackgroundImageLocalFilePath(
+      GURL("chrome://custom-wallpaper/photo.png"));
+  ASSERT_FALSE(path.empty());
+  EXPECT_TRUE(service_delegate()
+                  .file_manager_->GetCustomBackgroundDirectory()
+                  .IsParent(path));
+  EXPECT_EQ(FILE_PATH_LITERAL("photo.png"), path.BaseName().value());
+}
+
+TEST_F(CruxNTPCustomBackgroundServiceDelegateUnitTest,
+       WallpaperUrlTraversalRejected) {
+  // Percent-encoded separators survive GURL canonicalization and only
+  // become separators when the converter decodes the path; none of these
+  // may resolve to a filesystem path.
+  for (const char* url :
+       {"chrome://custom-wallpaper/..%2F..%2Fsecret.txt",
+        "chrome://custom-wallpaper/%2E%2E%2Fsecret.txt",
+        "chrome://custom-wallpaper/subdir%2Fphoto.png",
+        "chrome://custom-wallpaper/..",
+        "chrome://custom-wallpaper/",
+        "chrome://other-host/photo.png",
+        "https://custom-wallpaper/photo.png"}) {
+    EXPECT_TRUE(service_delegate()
+                    .GetCustomBackgroundImageLocalFilePath(GURL(url))
+                    .empty())
+        << url;
+  }
 }

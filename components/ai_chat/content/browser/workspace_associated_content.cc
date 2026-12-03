@@ -17,6 +17,7 @@
 #include "base/memory/ptr_util.h"
 #include "base/strings/escape.h"
 #include "base/strings/strcat.h"
+#include "base/strings/string_split.h"
 #include "base/time/time.h"
 #include "base/uuid.h"
 #include "crux/components/ai_chat/content/browser/content_tool.h"
@@ -132,6 +133,22 @@ std::optional<GURL> WorkspaceAssociatedContent::GetFileUrl(
   std::optional<std::string> uuid = ParseWorkspaceUrl(workspace_url);
   if (!uuid || file_path.empty()) {
     return std::nullopt;
+  }
+  // file_path is model/untrusted-frame controlled and is resolved by the
+  // viewer page against the user-granted workspace directory handle. Only
+  // relative paths without parent references may be forwarded, so the
+  // browser process never mints a viewer URL for a path outside the
+  // workspace (the page re-validates, this is the first gate).
+  if (file_path.starts_with('/') || file_path.starts_with('\\') ||
+      file_path.contains('\\') || file_path.contains('\0')) {
+    return std::nullopt;
+  }
+  for (std::string_view segment :
+       base::SplitStringPiece(file_path, "/", base::KEEP_WHITESPACE,
+                              base::SPLIT_WANT_ALL)) {
+    if (segment == "..") {
+      return std::nullopt;
+    }
   }
   // The page reads the fragment with URLSearchParams, so the path is escaped
   // as a parameter value.

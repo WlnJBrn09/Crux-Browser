@@ -10,7 +10,10 @@ import {
   SponsoredSite,
   sponsoredSiteLearnMoreURL,
 } from '../../state/top_sites_store'
-import { sanitizeExternalURL } from '../../lib/url_sanitizer'
+import {
+  sanitizeExternalURL,
+  sanitizeImageURL,
+} from '../../lib/url_sanitizer'
 import { formatString } from '$web-common/formatString'
 import { getString } from '../../lib/strings'
 import { Link } from '../common/link'
@@ -84,7 +87,7 @@ export function SponsoredSitesTile(props: Props) {
         onContextMenu={props.onContextMenu}
       >
         <span className='top-site-icon'>
-          <img src={sanitizeExternalURL(relativeImageUrl)} />
+          <img src={sanitizeImageURL(relativeImageUrl)} />
         </span>
         <span className='top-site-title'>{title}</span>
         {adDisclosure && (

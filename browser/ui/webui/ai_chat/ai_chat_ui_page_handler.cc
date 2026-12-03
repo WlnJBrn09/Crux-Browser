@@ -282,6 +282,10 @@ void AIChatUIPageHandler::ProcessImageFile(
     const std::vector<uint8_t>& file_data,
     const std::string& filename,
     ProcessImageFileCallback callback) {
+  if (file_data.size() > ai_chat::kMaxUploadedFileSize) {
+    std::move(callback).Run(nullptr);
+    return;
+  }
   ProcessImageData(
       &data_decoder_, file_data,
       base::BindOnce(
@@ -302,6 +306,10 @@ void AIChatUIPageHandler::ProcessImageFile(
 void AIChatUIPageHandler::ProcessTextFile(const std::vector<uint8_t>& file_data,
                                           const std::string& filename,
                                           ProcessTextFileCallback callback) {
+  if (file_data.size() > ai_chat::kMaxUploadedFileSize) {
+    std::move(callback).Run(nullptr);
+    return;
+  }
 #if !BUILDFLAG(IS_ANDROID)
   const auto extension = base::FilePath::FromUTF8Unsafe(filename).Extension();
   ExtractAndProcessFile(
@@ -317,6 +325,10 @@ void AIChatUIPageHandler::ProcessTextFile(const std::vector<uint8_t>& file_data,
 void AIChatUIPageHandler::ProcessPdfFile(const std::vector<uint8_t>& file_data,
                                          const std::string& filename,
                                          ProcessPdfFileCallback callback) {
+  if (file_data.size() > ai_chat::kMaxUploadedFileSize) {
+    std::move(callback).Run(nullptr);
+    return;
+  }
 #if BUILDFLAG(ENABLE_PDF)
   if (!printing::LooksLikePdf(file_data)) {
     std::move(callback).Run(nullptr);

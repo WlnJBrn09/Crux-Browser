@@ -15,17 +15,23 @@ namespace net {
 bool IsOnionHostnameResolutionBlocked(const ResolveContext* resolve_context,
                                       std::string_view hostname) {
 #if BUILDFLAG(ENABLE_TOR)
-  if (!resolve_context) {
+  if (!IsOnionHostname(hostname)) {
     return false;
+  }
+  // Fail closed: with no resolve/request context we cannot prove this
+  // lookup belongs to a Tor profile, and letting it through would leak the
+  // .onion name to the system resolver or DoH.
+  if (!resolve_context) {
+    return true;
   }
   const URLRequestContext* url_request_context =
       resolve_context->url_request_context();
-  return url_request_context &&
+  return !url_request_context ||
          url_request_context->tor_mode() ==
-             URLRequestContext::TorMode::kDisabled &&
-         IsOnionHostname(hostname);
+             URLRequestContext::TorMode::kDisabled;
 #else
-  return false;
+  // Without Tor there is no context that may resolve .onion names.
+  return IsOnionHostname(hostname);
 #endif  // BUILDFLAG(ENABLE_TOR)
 }
 

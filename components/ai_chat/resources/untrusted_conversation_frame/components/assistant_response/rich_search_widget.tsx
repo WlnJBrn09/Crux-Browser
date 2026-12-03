@@ -73,7 +73,12 @@ export default function RichSearchWidget(props: { jsonData: string }) {
           ) {
             return
           }
-          iframe.style.height = event.data.height + 'px'
+          // The framed widget is remote content: only accept a finite,
+          // bounded height instead of interpolating whatever it sends.
+          const height = Number(event.data.height)
+          if (Number.isFinite(height) && height >= 0 && height <= 10000) {
+            iframe.style.height = `${height}px`
+          }
         })
       }
     },
@@ -83,7 +88,13 @@ export default function RichSearchWidget(props: { jsonData: string }) {
   return (
     <iframe
       className={styles.richSearchWidget}
-      sandbox='allow-scripts allow-same-origin allow-forms allow-popups allow-popups-to-escape-sandbox'
+      // allow-same-origin is required so the widget's postMessage origin
+      // stays RICH_SEARCH_WIDGETS_ORIGIN (checked above) instead of an
+      // opaque origin; the frame is cross-origin to this page, so the
+      // same-origin policy still isolates it from the conversation DOM.
+      // Popups opened by the widget must stay sandboxed, so no
+      // allow-popups-to-escape-sandbox.
+      sandbox='allow-scripts allow-same-origin allow-forms allow-popups'
       src={`${RICH_SEARCH_WIDGETS_ORIGIN}/embed.html?aiChatHost=${encodeURIComponent(loadTimeData.getString('apiHost'))}`}
       ref={frameHandler}
     />

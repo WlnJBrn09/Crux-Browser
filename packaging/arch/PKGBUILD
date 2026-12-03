@@ -25,9 +25,13 @@ options=('!strip' '!debug' '!emptydirs')
 source=("$pkgname-$pkgver-linux-x64.tar.gz"
         'crux-browser.sh'
         'crux-browser.desktop')
-sha256sums=('SKIP'
-            'SKIP'
-            'SKIP')
+# Never SKIP: makepkg must verify every source, above all the tarball that
+# carries the setuid-root chrome-sandbox. stage-dist.sh regenerates these
+# sums from the files it just produced; the all-zero tarball digest below
+# is a fail-closed placeholder until it does.
+sha256sums=('0000000000000000000000000000000000000000000000000000000000000000'
+            '2ac90263a10f273b0b73250dc62706e2a2a9e4c96d0cbeae7ab7b2b767dda37e'
+            'e147933640c6fe1fd3dc2282c0df7a6f0b97f2406e9f0034f8a20183edd180c7')
 
 package() {
   local _dist="$srcdir/$pkgname-$pkgver-linux-x64"
@@ -36,7 +40,9 @@ package() {
   install -d "$pkgdir/opt/$pkgname"
   cp -a "$_dist/." "$pkgdir/opt/$pkgname/"
 
-  # The SUID sandbox must be root-owned with mode 4755.
+  # The SUID sandbox must be root-owned with mode 4755. This is Chromium's
+  # standard sandbox helper design; it is only reached after makepkg has
+  # verified the tarball against sha256sums above.
   if [[ -f "$pkgdir/opt/$pkgname/chrome-sandbox" ]]; then
     chmod 4755 "$pkgdir/opt/$pkgname/chrome-sandbox"
   fi

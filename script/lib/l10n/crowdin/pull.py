@@ -25,7 +25,7 @@ from lib.l10n.crowdin.common import (
     crowdin_name_from_filename,
     xtb_lang_to_crowdin_lang,
 )
-from lib.l10n.validation import validate_tags_in_one_string
+from lib.l10n.validation import safe_xml_parser, validate_tags_in_one_string
 
 # This module contains functionality specific to pulling down translations
 # from Crowdin.
@@ -145,7 +145,7 @@ def verify_crowdin_translation_file_content(content, file_ext):
     if file_ext == '.json':
         json.loads(content)
     elif file_ext == '.grd':
-        lxml.etree.fromstring(content)
+        lxml.etree.fromstring(content, parser=safe_xml_parser())
 
 
 def fixup_bad_ph_tags_from_raw_crowdin_string(xml_content):
@@ -195,7 +195,7 @@ def process_bad_ph_tags_for_one_string(val):
 
 def trim_ph_tags_in_xtb_file_content(xml_content):
     """Removes all children of <ph> tags including text inside ph tag"""
-    xml = lxml.etree.fromstring(xml_content)
+    xml = lxml.etree.fromstring(xml_content, parser=safe_xml_parser())
     phs = xml.findall('.//ph')
     for ph in phs:
         lxml.etree.strip_elements(ph, '*')
@@ -322,7 +322,8 @@ def create_xtb_format_translation_tag(fingerprint, string_value):
         # Parse inline XML markup (such as <ph name="..."/>) so lxml keeps
         # valid child elements while properly escaping text characters.
         string_tag = lxml.etree.fromstring(
-            f'<translation>{string_value}</translation>'
+            f'<translation>{string_value}</translation>',
+            parser=safe_xml_parser(),
         )
     except lxml.etree.XMLSyntaxError:
         string_tag = lxml.etree.Element('translation')
@@ -334,7 +335,7 @@ def create_xtb_format_translation_tag(fingerprint, string_value):
 
 def validate_tags_in_crowdin_strings(xml_content):
     """Validates that all child elements of all <string>s are allowed"""
-    xml = lxml.etree.fromstring(xml_content)
+    xml = lxml.etree.fromstring(xml_content, parser=safe_xml_parser())
     string_tags = xml.findall('.//string')
     # print(f'Validating HTML tags in {len(string_tags)} strings')
     errors = None

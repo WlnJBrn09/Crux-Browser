@@ -8,6 +8,7 @@
 #include <optional>
 #include <utility>
 
+#include "content/public/common/isolated_world_ids.h"
 #include "content/public/renderer/render_frame.h"
 #include "third_party/blink/public/common/associated_interfaces/associated_interface_registry.h"
 #include "third_party/blink/public/platform/web_string.h"
@@ -52,6 +53,17 @@ void ScriptInjectorRenderFrameObserver::RequestAsyncExecuteScript(
     blink::mojom::UserActivationOption user_activation,
     blink::mojom::PromiseResultOption await_promise,
     RequestAsyncExecuteScriptCallback callback) {
+  // The world id is browser-supplied over Mojo, but do not trust it
+  // blindly: only the main world (0) and the embedder isolated-world range
+  // are legitimate. Anything else is a confused or compromised caller.
+  if (world_id < content::ISOLATED_WORLD_ID_GLOBAL ||
+      world_id > content::ISOLATED_WORLD_ID_MAX) {
+    if (!callback.is_null()) {
+      std::move(callback).Run(base::Value());
+    }
+    return;
+  }
+
   blink::WebScriptSource web_script_source =
       blink::WebScriptSource(blink::WebString::FromUtf16(script));
 

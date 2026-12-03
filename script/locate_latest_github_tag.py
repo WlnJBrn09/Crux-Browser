@@ -1,6 +1,7 @@
 import os
 import re
 import sys
+from urllib.parse import urlsplit
 
 import requests
 
@@ -58,6 +59,16 @@ def get_github_tags(branch):
                 tags.append(item['name'])
         if r.links.get("next"):
             next_request = r.links["next"]["url"]
+            # The Link header is server-controlled; never forward the
+            # Authorization header to a different host or scheme.
+            parsed = urlsplit(next_request)
+            if parsed.scheme != 'https' or parsed.netloc != 'api.github.com':
+                print(
+                    f"Error: Refusing pagination URL outside "
+                    f"api.github.com: {next_request}",
+                    file=sys.stderr,
+                )
+                sys.exit(1)
             r = call_github_api(next_request, headers=headers)
         else:
             next_request = None

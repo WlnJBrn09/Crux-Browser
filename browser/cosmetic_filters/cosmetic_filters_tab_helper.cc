@@ -45,10 +45,20 @@ bool IsValidFilterText(std::string_view selector) {
     return false;
   }
 
+  // The filter text comes from a renderer. Element-picker selectors are
+  // short; cap the length so this interface cannot be used to stuff the
+  // user filter list with unbounded junk.
+  static constexpr size_t kMaxCosmeticFilterLength = 2048;
+  if (selector.size() > kMaxCosmeticFilterLength) {
+    return false;
+  }
+
   // The rules are parsed by adblock-rust via lines() method.
   // The method checks a newline byte (the 0xA byte) or CRLF (0xD, 0xA bytes).
   // https://doc.rust-lang.org/stable/std/io/trait.BufRead.html#method.lines
-  if (selector.contains('\n')) {
+  // Reject CR as well as LF so a single Mojo call can never smuggle in
+  // additional filter lines beyond the one host-pinned rule built below.
+  if (selector.contains('\n') || selector.contains('\r')) {
     return false;
   }
 

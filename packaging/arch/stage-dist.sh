@@ -21,7 +21,9 @@ done
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
 SRC="$(cd "$ROOT/.." && pwd)"
 OUT="$SRC/out/$BUILD_CONFIG"
-PKGVER="$(python3 -c "import json; print(json.load(open('$ROOT/package.json'))['version'])")"
+# Pass the path as argv data, never interpolated into Python source: a
+# checkout path containing a quote would otherwise inject code.
+PKGVER="$(python3 -c 'import json, sys; print(json.load(open(sys.argv[1]))["version"])' "$ROOT/package.json")"
 PKGBUILD_FILE="$ROOT/packaging/arch/PKGBUILD"
 if [[ -f "$PKGBUILD_FILE" ]]; then
   PKGBUILD_VER="$(sed -n 's/^pkgver=//p' "$PKGBUILD_FILE" | head -n1)"
@@ -73,3 +75,30 @@ cp -a "$SRC/LICENSE" "$STAGE/LICENSE.chromium" 2>/dev/null || true
 tar -czf "$TARBALL" -C "$ROOT/packaging/arch/dist" "$DIST_NAME"
 echo "Wrote $TARBALL ($(du -h "$TARBALL" | cut -f1))"
 sha256sum "$TARBALL"
+
+# Pin the sha256sums of every package source into the PKGBUILD so makepkg
+# verifies the payload (including the setuid chrome-sandbox and the
+# launcher) instead of installing an unverified tarball. Paths and digests
+# travel as argv, not interpolated source. pkgver is left alone: the check
+# above already requires it to match package.json.
+python3 - "$PKGBUILD_FILE" \
+  "$(sha256sum "$TARBALL" | cut -d' ' -f1)" \
+  "$(sha256sum "$ROOT/packaging/arch/crux-browser.sh" | cut -d' ' -f1)" \
+  "$(sha256sum "$ROOT/packaging/arch/crux-browser.desktop" | cut -d' ' -f1)" <<'PYEOF'
+import re
+import sys
+
+pkgbuild, tarball_sum, launcher_sum, desktop_sum = sys.argv[1:5]
+text = open(pkgbuild, encoding="utf-8").read()
+sums_block = (
+    f"sha256sums=('{tarball_sum}'\n"
+    f"            '{launcher_sum}'\n"
+    f"            '{desktop_sum}')"
+)
+text, n = re.subn(
+    r"sha256sums=\('[^']*'\n\s*'[^']*'\n\s*'[^']*'\)", sums_block, text, count=1
+)
+assert n == 1, "sha256sums block not found in PKGBUILD"
+open(pkgbuild, "w", encoding="utf-8", newline="\n").write(text)
+print("Updated PKGBUILD: sha256sums pinned")
+PYEOF

@@ -9,6 +9,24 @@ import sys
 import lxml.etree  # pylint: disable=import-error
 
 
+def safe_xml_parser():
+    """Return an lxml parser hardened against XXE / entity expansion.
+
+    Localization XML can come from Crowdin (translator-controlled), so
+    external entities must never resolve: no DTD loading, no network
+    access and no entity expansion. Every l10n parse site must use this
+    parser instead of lxml defaults (which resolve external entities on
+    lxml 4.9.x).
+    """
+    return lxml.etree.XMLParser(
+        resolve_entities=False,
+        load_dtd=False,
+        dtd_validation=False,
+        no_network=True,
+        huge_tree=False,
+    )
+
+
 # This module contains functionality to validate XML content of strings
 
 
@@ -58,7 +76,8 @@ def validate_tags_in_one_string(string_tag, textify_callback):
     # print(f'Validating: {string_text}')
     try:
         string_xml = lxml.etree.fromstring(
-            '<string>' + string_text + '</string>'
+            '<string>' + string_text + '</string>',
+            parser=safe_xml_parser(),
         )
     except lxml.etree.XMLSyntaxError as e:
         errors = f'\n--------------------\n{string_text}\nERROR: {str(e)}\n'
