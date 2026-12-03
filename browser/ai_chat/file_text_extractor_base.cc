@@ -30,6 +30,27 @@ constexpr base::TimeDelta kExtractionTimeout = base::Seconds(30);
 std::optional<base::FilePath> WriteBytesToTempFile(
     std::vector<uint8_t> file_bytes,
     base::FilePath::StringType extension) {
+  if (file_bytes.size() > kMaxUploadedFileSize) {
+    return std::nullopt;
+  }
+  // The extension originates from a renderer-supplied filename. Only a
+  // short alphanumeric suffix may reach AddExtension, so the temp path
+  // stays a single predictable file inside the temp directory.
+  base::FilePath::StringType safe_extension;
+  for (auto ch : extension) {
+    if ((ch >= 'a' && ch <= 'z') || (ch >= 'A' && ch <= 'Z') ||
+        (ch >= '0' && ch <= '9')) {
+      safe_extension.push_back(ch);
+    }
+    if (safe_extension.size() >= 16) {
+      break;
+    }
+  }
+  if (safe_extension.empty()) {
+    safe_extension = FILE_PATH_LITERAL("bin");
+  }
+  extension = safe_extension;
+
   base::FilePath temp_dir;
   if (!base::GetTempDir(&temp_dir)) {
     return std::nullopt;
@@ -79,6 +100,10 @@ void FileTextExtractorBase::ExtractText(
     const base::FilePath::StringType& extension,
     ExtractTextCallback callback) {
   CHECK(!callback_) << "ExtractText called while extraction in progress";
+  if (file_bytes.size() > kMaxUploadedFileSize) {
+    std::move(callback).Run(std::nullopt);
+    return;
+  }
   callback_ = std::move(callback);
   WriteTempFileAndLoad(browser_context, std::move(file_bytes), extension);
 }

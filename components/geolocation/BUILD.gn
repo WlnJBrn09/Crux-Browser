@@ -6,7 +6,12 @@
 import("//build/buildflag_header.gni")
 
 declare_args() {
-  crux_google_api_key = "AIzaSyAREPLACEWITHYOUROWNGOOGLEAPIKEY2Q"
+  # No API key is committed to the source tree, not even a placeholder that
+  # looks like one: a real key substituted here would ship inside every
+  # binary. Builders who operate a geolocation endpoint pass their key via
+  # untracked GN args (args.gn); with the default empty key the network
+  # geolocation request simply carries no credential.
+  crux_google_api_key = ""
   crux_google_api_endpoint = "https://location.brave.com/v1/geolocate?key="
 }
 

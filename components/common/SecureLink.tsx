@@ -52,5 +52,12 @@ export const linkClickHandler = (href: string | undefined) => (e: React.MouseEve
  */
 export default function SecureLink({ href, allowedSchemes, ...rest }: SecureLinkProps) {
   validateScheme(href, allowedSchemes ?? defaultAllowedSchemes)
-  return <a href={href} {...rest} />
+  // Pages opened in a new tab must not keep a window.opener handle back to
+  // this (often privileged) page: default rel to noopener/noreferrer when
+  // the caller didn't specify one.
+  const rel =
+    rest.target === '_blank' && rest.rel === undefined
+      ? 'noopener noreferrer'
+      : rest.rel
+  return <a href={href} {...rest} rel={rel} />
 }

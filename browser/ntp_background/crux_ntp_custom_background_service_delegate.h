@@ -33,6 +33,10 @@ class CruxNTPCustomBackgroundServiceDelegate
                            MigrationSuccess);
   FRIEND_TEST_ALL_PREFIXES(CruxNTPCustomBackgroundServiceDelegateUnitTest,
                            MigrationFail);
+  FRIEND_TEST_ALL_PREFIXES(CruxNTPCustomBackgroundServiceDelegateUnitTest,
+                           WallpaperUrlResolvesInsideDirectory);
+  FRIEND_TEST_ALL_PREFIXES(CruxNTPCustomBackgroundServiceDelegateUnitTest,
+                           WallpaperUrlTraversalRejected);
 
   bool ShouldMigrateCustomImagePref() const;
   void MigrateCustomImage(

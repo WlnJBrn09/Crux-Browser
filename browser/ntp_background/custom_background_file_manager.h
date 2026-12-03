@@ -83,15 +83,27 @@ class CustomBackgroundFileManager final {
         // GURL(webui data url) -> std::string(prefs value)
         // When GURL is given, its path is percent encoded pref name. So
         // decode it and create Converter with it.
-        DCHECK(value.SchemeIs("chrome") &&
-               value.host() == ntp_background_images::kCustomWallpaperHost)
-            << "Not a custom wallpaper URL";
+        // The URL can be renderer-supplied (Mojo / data source), so these
+        // are runtime checks, not DCHECKs: on failure value_ stays empty
+        // and To<base::FilePath>() yields an empty path. The decoded value
+        // must remain a plain file name: GURL canonicalization does not
+        // collapse %2F into a separator, so without this check a path such
+        // as `..%2F..%2Ftarget` would escape the wallpaper directory when
+        // appended to it.
+        if (!value.SchemeIs("chrome") ||
+            value.host() != ntp_background_images::kCustomWallpaperHost ||
+            value.path().size() <= 1) {
+          return;
+        }
 
         // remove leading slash
         const auto path = value.path().substr(1);
-        DCHECK(!path.empty()) << "URL path is empty " << value;
-        value_ = url::DecodeUrlEscapeSequences(
+        const std::string decoded = url::DecodeUrlEscapeSequences(
             path, url::DecodeUrlMode::kUtf8OrIsomorphic);
+        if (!IsPlainFileName(decoded)) {
+          return;
+        }
+        value_ = decoded;
       } else {
         // FilePath(local file path) -> std::string(prefs value)
         static_assert(std::is_same_v<FromT, base::FilePath>,
@@ -136,18 +148,39 @@ class CustomBackgroundFileManager final {
         // std::string(pref_value) -> base::FilePath(local file path)
         DCHECK(file_manager_) << "Converting to local file path requires "
                                  "CustomBackgroundFileManager";
-        base::FilePath file_path =
+        // Values reaching this point can originate from a renderer (via
+        // the GURL branch) or from prefs. Only plain file names may be
+        // turned into filesystem paths, and the result must stay inside
+        // the custom background directory.
+        if (!IsPlainFileName(value_)) {
+          return base::FilePath();
+        }
+        const base::FilePath dir =
             file_manager_->GetCustomBackgroundDirectory();
 #if defined(OS_WIN)
-        file_path = file_path.Append(base::SysUTF8ToWide(value_));
+        base::FilePath file_path =
+            dir.Append(base::SysUTF8ToWide(value_));
 #else
-        file_path = file_path.Append(value_);
+        base::FilePath file_path = dir.Append(value_);
 #endif
+        if (!dir.IsParent(file_path)) {
+          return base::FilePath();
+        }
         return file_path;
       }
     }
 
    private:
+    // A plain file name: non-empty, not `.`/`..`, and containing no path
+    // separators or NUL bytes, so it cannot traverse out of the custom
+    // background directory.
+    static bool IsPlainFileName(const std::string& name) {
+      return !name.empty() && name != "." && name != ".." &&
+             name.find('/') == std::string::npos &&
+             name.find('\\') == std::string::npos &&
+             name.find('\0') == std::string::npos;
+    }
+
     raw_ptr<CustomBackgroundFileManager> file_manager_ = nullptr;
     std::string value_;
   };

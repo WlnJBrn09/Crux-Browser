@@ -77,6 +77,10 @@ export async function createTrezorBridge(
   let element = document.createElement('iframe')
   element.id = crypto.randomUUID()
   element.style.display = 'none'
+  // Match the Ledger bridge: the hidden bridge frame gets script + its own
+  // (chrome-untrusted) origin only - no forms, popups, downloads or
+  // top-navigation while it handles signing commands.
+  element.setAttribute('sandbox', 'allow-scripts allow-same-origin')
   element.src = bridgeFrameUrl
 
   await new Promise<void>((resolve, reject) => {

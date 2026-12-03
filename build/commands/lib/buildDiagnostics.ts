@@ -6,7 +6,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import * as Log from './log.ts'
-import { execSync } from 'node:child_process'
+import { execSync, spawnSync } from 'node:child_process'
 
 const kReadFileTailLimitBytes = 128 * 1024
 
@@ -111,31 +111,50 @@ export function dumpProcessHangDiagnostics() {
 
     console.log(`--- Deep Dive into PIDs: ${pidsToProbe.join(', ')} ---`)
 
-    // Allow gathering ptrace information. CI currently doesn't restrict sudo.
+    // Relaxing kernel.yama.ptrace_scope weakens ptrace isolation for the
+    // whole host, so capture the previous value and always restore it,
+    // even when probing fails. On hosts where the sysctl cannot be read
+    // or written we skip strace instead of leaving the host downgraded.
+    let previousPtraceScope: string | null = null
     try {
+      previousPtraceScope = fs
+        .readFileSync('/proc/sys/kernel/yama/ptrace_scope', 'utf-8')
+        .trim()
       execSync('sudo sysctl -w kernel.yama.ptrace_scope=0', {
         encoding: 'utf-8',
         stdio: 'inherit',
       })
     } catch (e) {
       console.log(`Error setting ptrace_scope: ${e}`)
+      previousPtraceScope = null
     }
-    for (const pid of pidsToProbe) {
-      console.log(`\n>> Profiling PID: ${pid} <<`)
-      // Grab 2 seconds of strace to see if it's spinning or deadlocked
-      // We use timeout to ensure strace doesn't block our runner
-      let straceOut = ''
-      try {
-        straceOut = execSync(
-          `timeout 2 strace -f -y -tt -p ${pid} -s 256 2>&1`,
-          {
-            encoding: 'utf-8',
-          },
+    try {
+      for (const pid of pidsToProbe) {
+        console.log(`\n>> Profiling PID: ${pid} <<`)
+        // Grab 2 seconds of strace to see if it's spinning or deadlocked.
+        // argv-array spawn (no shell) with a numeric PID; spawnSync's
+        // timeout keeps strace from blocking the runner.
+        const result = spawnSync(
+          'strace',
+          ['-f', '-y', '-tt', '-p', pid, '-s', '256'],
+          { encoding: 'utf-8', timeout: 2000 },
         )
+        const straceOut = `${result.stdout || ''}\n${result.stderr || ''}`
         console.log(`Strace summary (2s):\n${straceOut}`)
-      } catch (e) {
-        straceOut = `${e.stdout || ''}\n${e.stderr || ''}`
-        console.log(`Strace summary (2s):\n${straceOut}`)
+      }
+    } finally {
+      if (
+        previousPtraceScope !== null
+        && /^[0-3]$/.test(previousPtraceScope)
+      ) {
+        try {
+          execSync(
+            `sudo sysctl -w kernel.yama.ptrace_scope=${previousPtraceScope}`,
+            { encoding: 'utf-8', stdio: 'inherit' },
+          )
+        } catch (e) {
+          console.log(`Error restoring ptrace_scope: ${e}`)
+        }
       }
     }
   } catch (e) {

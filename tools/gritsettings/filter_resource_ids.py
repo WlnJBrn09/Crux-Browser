@@ -11,6 +11,7 @@ upstream and free up space for Crux resources.
 '''
 
 import argparse
+import ast
 import re
 
 filter_values = ['ash', 'chromeos']
@@ -53,7 +54,13 @@ def filter_ids(in_file, out_file, srcdir):
       action in //tools/gritsettings/BUILD.gn will lose the comments and the
       pretty formatting from the input file.
     '''
-    ids_dict = eval(read_file(in_file))
+    # The .spec file is a data literal, never code: parse it with
+    # literal_eval so a crafted spec cannot execute on the build host.
+    ids_dict = ast.literal_eval(read_file(in_file))
+    if not isinstance(ids_dict, dict) or not all(
+        isinstance(key, str) for key in ids_dict
+    ):
+        raise ValueError(f'{in_file} is not a resource ids dict literal')
     # Update SRCDIR entry because the input to the "default_resource_ids"
     # action in //tools/gritsettings/BUILD.gn will now be the output of this
     # script ('//out/<BUILD_TYPE>/[TOOLCHAIN]/gen/tools/gritsettings/

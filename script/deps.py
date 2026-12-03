@@ -27,8 +27,10 @@ except ImportError:  # For Py3 compatibility
 def DownloadUrl(url, output_file):
     """Download url into output_file."""
     scheme = urlsplit(url).scheme
-    if scheme not in ('http', 'https'):
-        raise ValueError(f'Unsupported URL scheme: {scheme!r}')
+    if scheme != 'https':
+        raise ValueError(
+            f'Unsupported URL scheme: {scheme!r} (only https is allowed)'
+        )
     CHUNK_SIZE = 4096
     TOTAL_DOTS = 10
     num_retries = 3
@@ -108,13 +110,17 @@ def VerifySHA256(path, expected, url):
 def DownloadAndUnpack(url, output_dir, path_prefix=None, sha256=None):
     """Download an archive from url and extract into output_dir. If path_prefix
     is not None, only extract files whose paths within the archive start
-    with path_prefix."""
+    with path_prefix. A SHA-256 digest is mandatory: unverified archives
+    are never extracted."""
+    if sha256 is None:
+        raise ValueError(
+            f'Refusing to download {url} without an expected SHA-256 digest'
+        )
     with tempfile.NamedTemporaryFile(delete=False) as tmp_file:
         try:
             DownloadUrl(url, tmp_file)
             tmp_file.close()
-            if sha256 is not None:
-                VerifySHA256(tmp_file.name, sha256, url)
+            VerifySHA256(tmp_file.name, sha256, url)
             try:
                 os.unlink(output_dir)
             except OSError:
@@ -134,12 +140,14 @@ def DownloadAndUnpack(url, output_dir, path_prefix=None, sha256=None):
                         ]
                     for member in members:
                         validate_tar_member(member, output_dir)
-                    if hasattr(tarfile, 'data_filter'):
-                        t.extractall(
-                            path=output_dir, members=members, filter='data'
+                    if not hasattr(tarfile, 'data_filter'):
+                        raise RuntimeError(
+                            'Python tarfile lacks the data filter; '
+                            'refusing to extract'
                         )
-                    else:
-                        t.extractall(path=output_dir, members=members)
+                    t.extractall(
+                        path=output_dir, members=members, filter='data'
+                    )
         finally:
             os.unlink(tmp_file.name)
 

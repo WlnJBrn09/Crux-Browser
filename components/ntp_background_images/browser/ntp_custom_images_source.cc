@@ -46,8 +46,16 @@ void NTPCustomImagesSource::StartDataRequest(
     const content::WebContents::Getter& /*wc_getter*/,
     GotDataCallback callback) {
   DCHECK_CURRENTLY_ON(content::BrowserThread::UI);
-  GetImageFile(custom_background_service_->GetImageFilePath(url),
-               std::move(callback));
+  // An empty path means the URL did not name a plain file inside the
+  // custom background directory (see CustomBackgroundFileManager). Never
+  // read from an unconstrained filesystem path.
+  base::FilePath image_file_path =
+      custom_background_service_->GetImageFilePath(url);
+  if (image_file_path.empty()) {
+    std::move(callback).Run(nullptr);
+    return;
+  }
+  GetImageFile(image_file_path, std::move(callback));
 }
 
 std::string NTPCustomImagesSource::GetMimeType(const GURL& /*url*/) {

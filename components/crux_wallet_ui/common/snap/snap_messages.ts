@@ -60,6 +60,14 @@ export function isExecuteSnapResult(data: unknown): data is ExecuteSnapResult {
   )
 }
 
+// Snap ids are `npm:<package>` or `local:<url>`; anything else is not a
+// snap this host may execute.
+const SNAP_ID_PATTERN = /^(npm|local):[^\s]{1,252}$/
+// Upper bound on a snap bundle handed to new Function(); real snap bundles
+// are well under this, and an unbounded payload is a memory-exhaustion
+// vector against the host frame.
+const MAX_SNAP_SOURCE_LENGTH = 10 * 1024 * 1024
+
 export function isExecuteSnapCommand(
   data: unknown,
 ): data is ExecuteSnapCommand {
@@ -67,16 +75,24 @@ export function isExecuteSnapCommand(
     typeof data !== 'object'
     || data === null
     || (data as ExecuteSnapCommand).type !== SnapCommand.ExecuteSnap
-    || typeof (data as ExecuteSnapCommand).requestId !== 'number'
+    || !Number.isSafeInteger((data as ExecuteSnapCommand).requestId)
+    || (data as ExecuteSnapCommand).requestId < 0
   ) {
     return false
   }
   // Validate the command shape because sourceCode is passed to new Function().
+  // The host frame is chrome-untrusted with no Mojo or network access, but
+  // only well-formed commands for plausibly-installed snaps may reach eval.
   const payload = (data as { payload?: unknown }).payload
+  if (typeof payload !== 'object' || payload === null) {
+    return false
+  }
+  const { snapId, sourceCode } = payload as ExecuteSnapPayload
   return (
-    typeof payload === 'object'
-    && payload !== null
-    && typeof (payload as ExecuteSnapPayload).snapId === 'string'
-    && typeof (payload as ExecuteSnapPayload).sourceCode === 'string'
+    typeof snapId === 'string'
+    && SNAP_ID_PATTERN.test(snapId)
+    && typeof sourceCode === 'string'
+    && sourceCode.length > 0
+    && sourceCode.length <= MAX_SNAP_SOURCE_LENGTH
   )
 }

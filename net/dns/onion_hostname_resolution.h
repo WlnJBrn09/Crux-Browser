@@ -13,8 +13,10 @@ namespace net {
 class ResolveContext;
 
 // Returns whether a lookup of `hostname` for `resolve_context` must not reach
-// the system resolver or DoH: `hostname` is .onion and the context's
-// URLRequestContext::TorMode is kDisabled. Always false in builds without Tor.
+// the system resolver or DoH: `hostname` is .onion and the context is not
+// known to be a Tor context (URLRequestContext::TorMode is kDisabled, or the
+// context is unavailable - the check fails closed). In builds without Tor
+// every .onion lookup is blocked.
 bool IsOnionHostnameResolutionBlocked(const ResolveContext* resolve_context,
                                       std::string_view hostname);
 

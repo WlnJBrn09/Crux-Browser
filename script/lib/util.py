@@ -106,10 +106,11 @@ def extract_tarball(tarball_path, member, destination):
             else tarball.getmember(member)
         )
         validate_tar_member(tarinfo, destination)
-        if hasattr(tarfile, 'data_filter'):
-            tarball.extract(tarinfo, destination, filter='data')
-        else:
-            tarball.extract(tarinfo, destination)
+        if not hasattr(tarfile, 'data_filter'):
+            raise RuntimeError(
+                'Python tarfile lacks the data filter; refusing to extract'
+            )
+        tarball.extract(tarinfo, destination, filter='data')
 
 
 def get_lzma_exec():
@@ -136,20 +137,67 @@ def get_lzma_exec():
     return lzma_exec
 
 
+def validate_zip_member(member, destination):
+    """Raise ValueError if a zip member would write or link outside destination."""
+    dest_real = os.path.realpath(destination)
+    name = member.filename
+    if os.path.isabs(name) or name.startswith(('/', '\\')):
+        raise ValueError(f'Unsafe absolute zip member path: {name!r}')
+    target = os.path.realpath(os.path.join(dest_real, name))
+    if os.path.commonpath([dest_real, target]) != dest_real:
+        raise ValueError(f'Zip member escapes destination: {name!r}')
+    return target
+
+
+def _is_zip_symlink(member):
+    # Unix symlink entries store S_IFLNK in the high external_attr bits.
+    return (member.external_attr >> 16) & 0o170000 == 0o120000
+
+
 def extract_zip(zip_path, destination, path_prefix=None):
-    if sys.platform in ('darwin', 'linux'):
-        # Use the unzip command to properly handle symbolic links.
-        args = ['unzip', zip_path]
-        if path_prefix:
-            args.append(path_prefix + '*')
-        args.extend(['-d', destination])
-        execute(args)
-    else:
-        with zipfile.ZipFile(zip_path) as z:
-            members = None
-            if path_prefix is not None:
-                members = [m for m in z.namelist() if m.startswith(path_prefix)]
-            z.extractall(destination, members=members)
+    # Extract in Python (never via the `unzip` CLI) so every member is
+    # confined to `destination`: absolute paths, `..` escapes and links
+    # pointing outside are rejected before anything is written.
+    dest_real = os.path.realpath(destination)
+    os.makedirs(dest_real, exist_ok=True)
+    with zipfile.ZipFile(zip_path) as z:
+        members = z.infolist()
+        if path_prefix is not None:
+            members = [
+                m for m in members if m.filename.startswith(path_prefix)
+            ]
+        # Validate the whole archive before writing any member.
+        targets = {m.filename: validate_zip_member(m, dest_real)
+                   for m in members}
+        for member in members:
+            target = targets[member.filename]
+            if member.is_dir():
+                os.makedirs(target, exist_ok=True)
+                continue
+            os.makedirs(os.path.dirname(target), exist_ok=True)
+            if _is_zip_symlink(member):
+                link_target = z.read(member).decode('utf-8')
+                if os.path.isabs(link_target):
+                    raise ValueError(
+                        f'Unsafe absolute zip link target: {link_target!r}'
+                    )
+                resolved = os.path.realpath(
+                    os.path.join(os.path.dirname(target), link_target)
+                )
+                if os.path.commonpath([dest_real, resolved]) != dest_real:
+                    raise ValueError(
+                        f'Zip link escapes destination: '
+                        f'{member.filename!r} -> {link_target!r}'
+                    )
+                if os.path.lexists(target):
+                    os.remove(target)
+                os.symlink(link_target, target)
+                continue
+            with z.open(member) as src, open(target, 'wb') as dst:
+                shutil.copyfileobj(src, dst)
+            mode = (member.external_attr >> 16) & 0o777
+            if mode:
+                os.chmod(target, mode)
 
 
 def make_zip(zip_file_path, files, dirs):

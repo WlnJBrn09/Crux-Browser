@@ -23,7 +23,7 @@ from lib.l10n.grd_string_replacements import (
     language_branding_replacements,
     main_text_only_replacements,
 )
-from lib.l10n.validation import validate_tags_in_one_string
+from lib.l10n.validation import safe_xml_parser, validate_tags_in_one_string
 
 # Map of google_chrome_strings.grd resources ids to migrate to crux_strings.grd
 # The resources and all translations will be migrated to grd and xtb files.
@@ -169,7 +169,7 @@ def replace_strings_in_crux_strings_grd(source_xml_tree):
 def cruxify_grd_in_place(source_string_path):
     """Takes in a grd file and replaces all messages and comments with Crux
     wording"""
-    source_xml_tree = lxml.etree.parse(source_string_path)
+    source_xml_tree = lxml.etree.parse(source_string_path, parser=safe_xml_parser())
     print(f'Applying branding to {source_string_path}')
     cruxify_grd_tree(source_xml_tree, False)
     if os.path.basename(source_string_path) == 'crux_strings.grd':
@@ -190,7 +190,8 @@ def resolve_safe_grd_path(base_dir, rel_path, root_dir=None):
         raise ValueError(
             f'GRD path {rel_path!r} escapes allowed directory {boundary!r}'
         )
-    return joined
+    # Return the canonical path that was validated, not the unchecked join.
+    return resolved
 
 
 def _part_boundary_dir(grd_file_path):
@@ -310,7 +311,7 @@ def update_xtbs_locally(grd_file_path, crux_source_root, only_for_lang):
                 f'{chromium_xtb_file}'
             )
             continue
-        xml_tree = lxml.etree.parse(chromium_xtb_file)
+        xml_tree = lxml.etree.parse(chromium_xtb_file, parser=safe_xml_parser())
 
         for node in xml_tree.xpath('//translation'):
             generate_cruxified_node(
@@ -376,8 +377,8 @@ def combine_override_xtb_into_original(source_string_path, only_for_lang):
         override_xtb_full_path = resolve_safe_grd_path(
             override_base_path, override_xtb_path
         )
-        xtb_tree = lxml.etree.parse(xtb_full_path)
-        override_xtb_tree = lxml.etree.parse(override_xtb_full_path)
+        xtb_tree = lxml.etree.parse(xtb_full_path, parser=safe_xml_parser())
+        override_xtb_tree = lxml.etree.parse(override_xtb_full_path, parser=safe_xml_parser())
         translationbundle = xtb_tree.xpath('//translationbundle')[0]
         override_translations = override_xtb_tree.xpath('//translation')
         translations = xtb_tree.xpath('//translation')
@@ -416,7 +417,7 @@ def combine_override_xtb_into_original(source_string_path, only_for_lang):
 
 def get_xtb_files(grd_file_path):
     """Obtains all the XTB files from the specified GRD"""
-    all_xtb_file_tags = lxml.etree.parse(grd_file_path).findall(
+    all_xtb_file_tags = lxml.etree.parse(grd_file_path, parser=safe_xml_parser()).findall(
         './/translations/file'
     )
     xtb_files = []
@@ -547,7 +548,7 @@ def get_grd_strings(grd_file_path, validate_tags=True):
                 message_tag, method='xml', encoding='utf-8'
             )
             errors = validate_tags_in_one_string(
-                lxml.etree.fromstring(message_xml), textify
+                lxml.etree.fromstring(message_xml, parser=safe_xml_parser()), textify
             )
             assert errors is None, '\n' + errors
         message_desc = message_tag.get('desc') or ''
@@ -612,7 +613,7 @@ def remove_installer_strings(crux_grd_strings, installer_string):
 def add_extra_translations_from_crux_xtb(
     crux_strings_xtb_file, xml_tree, string_ids
 ):
-    crux_xtb_tree = lxml.etree.parse(crux_strings_xtb_file)
+    crux_xtb_tree = lxml.etree.parse(crux_strings_xtb_file, parser=safe_xml_parser())
     translationbundle = xml_tree.xpath('//translationbundle')[0]
     for string_id in string_ids:
         translation = crux_xtb_tree.xpath(
@@ -624,14 +625,14 @@ def add_extra_translations_from_crux_xtb(
 def get_grd_message_tags(grd_file_path):
     """Obtains all message tags of the specified GRD file"""
     output_elements = []
-    elements = lxml.etree.parse(grd_file_path).findall('.//message')
+    elements = lxml.etree.parse(grd_file_path, parser=safe_xml_parser()).findall('.//message')
     for element in elements:
         if element.tag == 'message':
             output_elements.append(element)
         else:
             assert False, f'Unexpected tag name {element.tag}'
 
-    elements = lxml.etree.parse(grd_file_path).findall('.//part')
+    elements = lxml.etree.parse(grd_file_path, parser=safe_xml_parser()).findall('.//part')
     part_boundary = _part_boundary_dir(grd_file_path)
     for element in elements:
         grd_base_path = os.path.dirname(grd_file_path)

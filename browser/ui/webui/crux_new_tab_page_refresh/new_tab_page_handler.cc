@@ -378,9 +378,18 @@ void NewTabPageHandler::OpenSearch(const std::string& query,
 void NewTabPageHandler::OpenURLFromSearch(const std::string& url,
                                           mojom::EventDetailsPtr details,
                                           OpenURLFromSearchCallback callback) {
-  OpenGURL(GURL(url),
-           ui::DispositionFromClick(false, details->alt_key, details->ctrl_key,
-                                    details->meta_key, details->shift_key));
+  // The renderer supplies this URL, but the navigation is browser-
+  // initiated. Only web URLs may be opened this way; without a scheme
+  // check a compromised NTP renderer could navigate tabs to file: or
+  // privileged internal pages. GetUrlFromSearchInput already restricts
+  // classified input to canonicalized URLs, which are http/https.
+  const GURL gurl(url);
+  if (gurl.is_valid() && gurl.SchemeIsHTTPOrHTTPS()) {
+    OpenGURL(gurl, ui::DispositionFromClick(false, details->alt_key,
+                                            details->ctrl_key,
+                                            details->meta_key,
+                                            details->shift_key));
+  }
   std::move(callback).Run();
 }
 

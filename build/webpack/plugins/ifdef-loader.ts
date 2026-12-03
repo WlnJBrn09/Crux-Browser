@@ -253,24 +253,223 @@ function applyIf(lines: string[], ifBlock: IfBlock, defs: OptionObject) {
   }
 }
 
+type Token =
+  | { kind: 'ident'; value: string }
+  | { kind: 'string'; value: string }
+  | { kind: 'number'; value: number }
+  | { kind: 'op'; value: string }
+  | { kind: 'lparen' }
+  | { kind: 'rparen' }
+
+const COMPARISON_OPS = ['===', '!==', '==', '!=', '>=', '<=', '>', '<']
+
+function tokenizeCondition(condition: string): Token[] {
+  const tokens: Token[] = []
+  let i = 0
+  while (i < condition.length) {
+    const ch = condition[i]!
+    if (ch === ' ' || ch === '\t') {
+      i++
+    } else if (ch === '(') {
+      tokens.push({ kind: 'lparen' })
+      i++
+    } else if (ch === ')') {
+      tokens.push({ kind: 'rparen' })
+      i++
+    } else if (ch === "'" || ch === '"') {
+      let value = ''
+      i++
+      while (i < condition.length && condition[i] !== ch) {
+        if (condition[i] === '\\' && i + 1 < condition.length) {
+          i++
+        }
+        value += condition[i]
+        i++
+      }
+      if (i >= condition.length) {
+        throw new Error('unterminated string literal')
+      }
+      i++
+      tokens.push({ kind: 'string', value })
+    } else if (/[0-9]/.test(ch)) {
+      let text = ''
+      while (i < condition.length && /[0-9.]/.test(condition[i]!)) {
+        text += condition[i]
+        i++
+      }
+      tokens.push({ kind: 'number', value: Number(text) })
+    } else if (/[A-Za-z_$]/.test(ch)) {
+      let text = ''
+      while (i < condition.length && /[A-Za-z0-9_$]/.test(condition[i]!)) {
+        text += condition[i]
+        i++
+      }
+      tokens.push({ kind: 'ident', value: text })
+    } else {
+      const op = [
+        '===',
+        '!==',
+        '&&',
+        '||',
+        '==',
+        '!=',
+        '>=',
+        '<=',
+        '>',
+        '<',
+        '!',
+      ].find((candidate) => condition.startsWith(candidate, i))
+      if (!op) {
+        throw new Error(`unexpected character '${ch}'`)
+      }
+      tokens.push({ kind: 'op', value: op })
+      i += op.length
+    }
+  }
+  return tokens
+}
+
+// Recursive-descent evaluator for if-expr conditions. Only identifiers
+// (looked up in `defs`), string/number/boolean literals, comparisons,
+// `!`/`not`, `&&`/`and`, `||`/`or` and parentheses are supported;
+// anything else (calls, property access, assignments) is a syntax
+// error. This replaces `new Function(...)`, which executed the
+// condition text as code on the build host.
+class ConditionEvaluator {
+  private pos = 0
+  private tokens: Token[]
+  private defs: OptionObject
+
+  constructor(tokens: Token[], defs: OptionObject) {
+    this.tokens = tokens
+    this.defs = defs
+  }
+
+  evaluate(): boolean {
+    const value = this.parseOr()
+    if (this.pos !== this.tokens.length) {
+      throw new Error('unexpected trailing tokens')
+    }
+    return Boolean(value)
+  }
+
+  private peek(): Token | undefined {
+    return this.tokens[this.pos]
+  }
+
+  private isOp(...values: string[]): boolean {
+    const token = this.peek()
+    return (
+      (token?.kind === 'op' && values.includes(token.value))
+      || (token?.kind === 'ident' && values.includes(token.value))
+    )
+  }
+
+  private parseOr(): unknown {
+    let value = this.parseAnd()
+    while (this.isOp('||', 'or')) {
+      this.pos++
+      const rhs = this.parseAnd()
+      value = Boolean(value) || Boolean(rhs)
+    }
+    return value
+  }
+
+  private parseAnd(): unknown {
+    let value = this.parseComparison()
+    while (this.isOp('&&', 'and')) {
+      this.pos++
+      const rhs = this.parseComparison()
+      value = Boolean(value) && Boolean(rhs)
+    }
+    return value
+  }
+
+  private parseComparison(): unknown {
+    const lhs = this.parseUnary()
+    const token = this.peek()
+    if (token?.kind !== 'op' || !COMPARISON_OPS.includes(token.value)) {
+      return lhs
+    }
+    this.pos++
+    const rhs = this.parseUnary()
+    switch (token.value) {
+      case '===':
+        return lhs === rhs
+      case '!==':
+        return lhs !== rhs
+      case '==':
+        return lhs == rhs // eslint-disable-line eqeqeq
+      case '!=':
+        return lhs != rhs // eslint-disable-line eqeqeq
+      case '>=':
+        return (lhs as number) >= (rhs as number)
+      case '<=':
+        return (lhs as number) <= (rhs as number)
+      case '>':
+        return (lhs as number) > (rhs as number)
+      default:
+        return (lhs as number) < (rhs as number)
+    }
+  }
+
+  private parseUnary(): unknown {
+    if (this.isOp('!', 'not')) {
+      this.pos++
+      return !this.parseUnary()
+    }
+    return this.parsePrimary()
+  }
+
+  private parsePrimary(): unknown {
+    const token = this.peek()
+    if (!token) {
+      throw new Error('unexpected end of condition')
+    }
+    this.pos++
+    switch (token.kind) {
+      case 'lparen': {
+        const value = this.parseOr()
+        if (this.peek()?.kind !== 'rparen') {
+          throw new Error('missing closing parenthesis')
+        }
+        this.pos++
+        return value
+      }
+      case 'string':
+      case 'number':
+        return token.value
+      case 'ident': {
+        if (token.value === 'true') return true
+        if (token.value === 'false') return false
+        if (token.value === 'null') return null
+        if (token.value === 'undefined') return undefined
+        if (!(token.value in this.defs)) {
+          throw new Error(`unknown identifier '${token.value}'`)
+        }
+        return this.defs[token.value]
+      }
+      default:
+        throw new Error('unexpected token')
+    }
+  }
+}
+
+
 /**
  * @return true if block has to be preserved
  */
 function evaluate(condition: string, defs: OptionObject): boolean {
-  const code = `return (${condition}) ? true : false;`
-  const args = Object.keys(defs)
-
-  let result: boolean
   try {
-    const f = new Function(...args, code)
-    result = f(...args.map((k) => defs[k]))
+    return new ConditionEvaluator(
+      tokenizeCondition(condition),
+      defs,
+    ).evaluate()
   } catch (error) {
     throw new Error(
       `error evaluation \u003Cif expr="..."> condition(${condition}): ${error}`,
     )
   }
-
-  return result
 }
 
 function blankCode(lines: string[], start: number, end: number) {

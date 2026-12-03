@@ -28,6 +28,7 @@ from lib.l10n.grd_utils import (
     textify,
     write_xml_file_from_tree,
 )
+from lib.l10n.validation import safe_xml_parser
 from lxml import etree  # pylint: disable=import-error
 
 CRUX_SOURCE_ROOT = os.path.abspath(os.path.dirname(os.path.dirname(__file__)))
@@ -55,7 +56,12 @@ def write_xtb_content(xtb_tree, source_string_path):
 
 
 def write_new_translations_to_xtb(xtb_path, messages):
-    parser = etree.XMLParser(remove_blank_text=True, resolve_entities=False)
+    parser = etree.XMLParser(
+        remove_blank_text=True,
+        resolve_entities=False,
+        load_dtd=False,
+        no_network=True,
+    )
     crux_xtb_xml_tree = etree.parse(xtb_path, parser)
     bundle_element = crux_xtb_xml_tree.xpath('//translationbundle')[0]
     for message in messages:
@@ -79,7 +85,7 @@ def migrate_google_chrome_xtb_translations_for_messages(message_ids):
         )
     )
     for google_xtb_path in google_chrome_xtb_files:
-        google_xtb_xml_tree = etree.parse(google_xtb_path)
+        google_xtb_xml_tree = etree.parse(google_xtb_path, parser=safe_xml_parser())
         # print(google_xtb_path, google_elem.text)
         lang = (
             os.path.basename(google_xtb_path)
@@ -125,7 +131,7 @@ def migrate_google_chrome_strings(
     google_chrome_string_path = os.path.join(
         SRC_SOURCE_ROOT, 'chrome/app/google_chrome_strings.grd'
     )
-    google_chrome_xml_tree = etree.parse(google_chrome_string_path)
+    google_chrome_xml_tree = etree.parse(google_chrome_string_path, parser=safe_xml_parser())
 
     message_ids = []
     for item in google_chrome_strings_map.keys():
@@ -151,7 +157,7 @@ def add_installer_strings_xtb_translations_for_messages(message_ids):
         )
     )
     for installer_xtb_path in installer_xtb_files:
-        installer_xtb_xml_tree = etree.parse(installer_xtb_path)
+        installer_xtb_xml_tree = etree.parse(installer_xtb_path, parser=safe_xml_parser())
         lang = (
             os.path.basename(installer_xtb_path)
             .replace('setup_resources_', '')
@@ -195,7 +201,7 @@ def add_installer_strings(crux_strings_xml_tree, installer_strings):
         CRUX_SOURCE_ROOT,
         'chromium_src/chrome/installer/setup/resources/setup_resources.grd',
     )
-    installer_strings_xml_tree = etree.parse(installer_strings_grd_path)
+    installer_strings_xml_tree = etree.parse(installer_strings_grd_path, parser=safe_xml_parser())
     message_ids = []
     messages_element = crux_strings_xml_tree.xpath('//messages')[0]
     if_element = etree.SubElement(messages_element, 'if')
@@ -285,7 +291,7 @@ def apply_origin_branding(source_string_path, xml_tree):
         xtb_full_path = resolve_safe_grd_path(grd_base_path, xtb_path)
         if not os.path.exists(xtb_full_path):
             continue
-        xtb_tree = etree.parse(xtb_full_path)
+        xtb_tree = etree.parse(xtb_full_path, parser=safe_xml_parser())
         modified = False
         for translation in xtb_tree.xpath('//translation'):
             old_fp = translation.attrib.get('id')
@@ -319,7 +325,7 @@ def generate_overrides_and_replace_strings(source_string_path):
     # pylint: disable=too-many-locals
     # Read the clean GRD and apply only branding replacements (e.g. Chrome ->
     # Crux).
-    original_xml_tree_with_branding_fixes = etree.parse(source_string_path)
+    original_xml_tree_with_branding_fixes = etree.parse(source_string_path, parser=safe_xml_parser())
     cruxify_grd_tree(original_xml_tree_with_branding_fixes, True)
     # Apply all replacements the the clean GRD.
     cruxify_grd_in_place(source_string_path)
@@ -328,7 +334,7 @@ def generate_overrides_and_replace_strings(source_string_path):
     # don't need to write branding-only replacements to the _override file
     # because we don't need to translate them - we apply branding replacements
     # to the XTB files when we do pull_l10n.
-    modified_xml_tree = etree.parse(source_string_path)
+    modified_xml_tree = etree.parse(source_string_path, parser=safe_xml_parser())
 
     original_messages = original_xml_tree_with_branding_fixes.xpath('//message')
     modified_messages = modified_xml_tree.xpath('//message')
@@ -448,7 +454,7 @@ def main():
 
     # If you modify the translateable attribute then also update
     # is_translateable_string function in crux/script/lib/l10n/grd_utils.py.
-    xml_tree = etree.parse(source_string_path)
+    xml_tree = etree.parse(source_string_path, parser=safe_xml_parser())
     if basename == 'crux_strings':
         if not migrate_google_chrome_strings(
             xml_tree, GOOGLE_CHROME_STRINGS_MIGRATION_MAP

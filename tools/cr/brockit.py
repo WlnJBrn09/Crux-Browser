@@ -387,6 +387,7 @@ import argparse
 from dataclasses import dataclass, field, replace
 from datetime import datetime
 import difflib
+import io
 import json
 import logging
 import os
@@ -707,6 +708,55 @@ class ApplyPatchesRecord:
                 repository.crux.run_git('add', patchfile.path)
 
 
+class _RestrictedUnpickler(pickle.Unpickler):
+    """Unpickler that only reconstructs continuation-file data classes.
+
+    The continuation file lives in the checkout, so a plain pickle.loads
+    would execute arbitrary code if the file were replaced. Only the
+    frozen dataclasses that make up a ContinuationFile (plus pathlib
+    paths and pickle's own newobj helpers) may be constructed.
+    """
+
+    _ALLOWED_GLOBALS = frozenset({
+        ('copyreg', '__newobj__'),
+        ('copyreg', '__newobj_ex__'),
+        ('copyreg', '_reconstructor'),
+        ('builtins', 'object'),
+        ('builtins', 'set'),
+        ('builtins', 'frozenset'),
+        ('pathlib', 'PosixPath'),
+        ('pathlib', 'WindowsPath'),
+        ('pathlib', 'Path'),
+        ('versioning', 'Version'),
+        ('repository', 'Repository'),
+        ('patchfile', 'Patchfile'),
+    })
+
+    def find_class(self, module, name):
+        if (module, name) in self._ALLOWED_GLOBALS:
+            return super().find_class(module, name)
+        # ContinuationFile/ApplyPatchesRecord live in this module, whose
+        # name is '__main__' when brockit runs as a script.
+        if name in ('ContinuationFile', 'ApplyPatchesRecord') and module in (
+            __name__,
+            '__main__',
+            'brockit',
+        ):
+            return globals()[name]
+        raise pickle.UnpicklingError(
+            f'Forbidden class in continuation file: {module}.{name}'
+        )
+
+
+def _load_continuation(data: bytes) -> ContinuationFile:
+    continuation = _RestrictedUnpickler(io.BytesIO(data)).load()
+    if not isinstance(continuation, ContinuationFile):
+        raise pickle.UnpicklingError(
+            'Continuation file does not hold a ContinuationFile'
+        )
+    return continuation
+
+
 @dataclass(frozen=True)
 class ContinuationFile:
     """A class to hold the continuation data for the upgrade process."""
@@ -766,7 +816,7 @@ class ContinuationFile:
                 )
             return None
 
-        continuation = pickle.loads(VERSION_UPGRADE_FILE.read_bytes())
+        continuation = _load_continuation(VERSION_UPGRADE_FILE.read_bytes())
 
         if (
             target_version is not None

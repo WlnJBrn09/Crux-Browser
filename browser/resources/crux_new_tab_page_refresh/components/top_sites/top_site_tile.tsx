@@ -9,8 +9,15 @@ import { TopSite } from '../../state/top_sites_store'
 import { faviconURL } from '../../lib/favicon_url'
 
 function sanitizeTileURL(url: string) {
+  // Only web URLs may become tile hrefs on this privileged page; without a
+  // scheme allowlist a javascript:/data: URL in TopSites state would run
+  // script in the NTP context when clicked.
   try {
-    return new URL(url).toString()
+    const parsed = new URL(url)
+    if (parsed.protocol !== 'http:' && parsed.protocol !== 'https:') {
+      return ''
+    }
+    return parsed.toString()
   } catch {
     return ''
   }

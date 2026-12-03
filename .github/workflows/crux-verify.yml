@@ -5,6 +5,9 @@ on:
   pull_request:
     branches: [main]
 
+permissions:
+  contents: read
+
 jobs:
   verify-crux-defaults:
     # Crux targets Arch Linux only; verify inside an Arch userland.
@@ -14,6 +17,8 @@ jobs:
       - name: Install tools
         run: pacman -Syu --noconfirm --needed git rust python diffutils
       - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
       - name: Mark workspace safe for git
         run: git config --global --add safe.directory '*'
       - name: Run crux-tools unit tests
@@ -32,6 +37,8 @@ jobs:
       - name: Install tools
         run: pacman -Syu --noconfirm --needed git desktop-file-utils
       - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
       - name: Shell syntax
         run: |
           bash -n packaging/arch/stage-dist.sh

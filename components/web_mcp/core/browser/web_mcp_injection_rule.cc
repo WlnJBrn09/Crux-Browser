@@ -10,6 +10,7 @@
 #include <string_view>
 #include <vector>
 
+#include "base/json/json_reader.h"
 #include "base/strings/pattern.h"
 #include "base/strings/strcat.h"
 #include "base/strings/string_split.h"
@@ -129,6 +130,12 @@ std::optional<WebMcpInjectionRule> WebMcpInjectionRule::ParseScript(
 
   if (rule.input_schema.empty()) {
     rule.input_schema = std::string(kDefaultInputSchema);
+  } else if (!base::JSONReader::ReadDict(rule.input_schema,
+                                         base::JSON_PARSE_RFC)) {
+    // The schema is later embedded in a main-world script (re-serialized
+    // from the parsed value there). A rule whose @schema is not a JSON
+    // object is malformed - reject it instead of guessing.
+    return std::nullopt;
   }
 
   // A usable rule needs a name, at least one URL pattern, and a body.

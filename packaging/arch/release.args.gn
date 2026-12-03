@@ -13,19 +13,29 @@ v8_enable_verify_heap=false
 is_component_build=false
 is_universal_binary=false
 target_cpu="x64"
-is_official_build=false
+# Official build is a security boundary, not a branding flag: on Linux x64
+# it is what enables CFI + indirect-call CFI (sanitizers.gni) and Mojo
+# message-ID scrambling (mojom.gni default). Do not ship a release with
+# is_official_build=false.
+is_official_build=true
 is_debug=false
-crux_channel="development"
+# "" is the stable channel (see crux_channel.gni); "development" must not
+# ship to users.
+crux_channel=""
 enable_hangout_services_extension=false
 enable_cdm_host_verification=false
+# Linux has no Chromium signing step in this packaging flow; the package
+# payload is integrity-checked via PKGBUILD sha256sums instead (see
+# stage-dist.sh, which regenerates them).
 skip_signing=true
 use_remoteexec=false
 use_libfuzzer=false
-enable_update_notifications=false
+enable_update_notifications=true
 import("//crux/build/args/blink_platform_defaults.gni")
 import("//crux/build/args/branding_defaults.gni")
 import("//crux/build/args/desktop_defaults.gni")
 chrome_pgo_phase=0
-enable_mojom_message_id_scrambling=false
+# enable_mojom_message_id_scrambling intentionally left at its default
+# (tracks is_official_build - see above).
 use_vaapi=true
 target_os="linux"

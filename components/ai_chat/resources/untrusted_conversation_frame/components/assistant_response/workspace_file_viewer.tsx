@@ -82,6 +82,10 @@ export default function WorkspaceFileViewer(props: Props) {
             src={viewerUrl}
             className={styles.iframe}
             title={filename}
+            // The viewer page needs scripts and its chrome-untrusted
+            // origin (File System handles restore from IndexedDB), but
+            // never forms, popups, downloads or top-navigation.
+            sandbox='allow-scripts allow-same-origin'
             // A conversation can show many files, each loading its own copy of
             // the workspace page, so only load the ones scrolled into view.
             loading='lazy'

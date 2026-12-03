@@ -18,6 +18,10 @@ def main():
     parser = argparse.ArgumentParser(description='Download swift-format')
     parser.add_argument('version')
     parser.add_argument('sha256hash')
+    parser.add_argument(
+        'zip_sha256hash',
+        help='Expected SHA-256 of the downloaded zip archive itself.',
+    )
     args = parser.parse_args()
 
     url = f'{DEPS_PACKAGES_URL}/swift-format/swift-format-{args.version}.zip'
@@ -26,7 +30,9 @@ def main():
     output_dir = wspath('//third_party/swift-toolchain/usr/bin')
     swift_format_bin = os.path.join(output_dir, 'swift-format')
     if get_swift_format_hash(swift_format_bin) != args.sha256hash:
-        deps.DownloadAndUnpack(url, output_dir)
+        # The archive digest is verified before extraction; the extracted
+        # binary digest is still checked below as a second layer.
+        deps.DownloadAndUnpack(url, output_dir, sha256=args.zip_sha256hash)
         actual_hash = get_swift_format_hash(swift_format_bin)
         if actual_hash != args.sha256hash:
             if os.path.exists(swift_format_bin):

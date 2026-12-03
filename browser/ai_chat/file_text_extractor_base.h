@@ -27,6 +27,12 @@ class WebContents;
 
 namespace ai_chat {
 
+// Upper bound on a renderer-supplied file accepted for upload processing
+// (image decode, PDF/text extraction). The bytes are buffered in the
+// browser process and copied several times, so an unbounded array<uint8>
+// from a compromised renderer would be a memory/disk exhaustion vector.
+inline constexpr size_t kMaxUploadedFileSize = 32 * 1024 * 1024;
+
 // Base class for extracting text from files by loading them in a hidden
 // background WebContents. The renderer acts as a natural sandbox for
 // processing untrusted file content.

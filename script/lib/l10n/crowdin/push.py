@@ -15,6 +15,7 @@ from lib.l10n.grd_utils import (
     resolve_safe_grd_path,
     textify,
 )
+from lib.l10n.validation import safe_xml_parser
 from lib.l10n.crowdin.common import (
     crowdin_name_from_filename,
     get_acceptable_json_lang_codes,
@@ -152,15 +153,23 @@ def upload_grd_translations_to_crowdin(
         if not get_crowdin_client_wrapper().is_supported_language(crowdin_lang):
             print(f'Skipping language {crowdin_lang} ({lang}).')
             continue
-        xtb_full_path = resolve_safe_grd_path(
-            source_base_path, path
-        ).replace('\\', '/')
+        xtb_rel_path = path
         if is_override:
-            xtb_full_path = xtb_full_path.replace('_override', '')
+            # Strip the override marker from the file name only, before
+            # containment validation. Rewriting the full path after
+            # validation could change its meaning (e.g. a directory named
+            # `_override` would alter `..` resolution).
+            dir_name, base_name = os.path.split(path)
+            xtb_rel_path = os.path.join(
+                dir_name, base_name.replace('_override', '')
+            )
+        xtb_full_path = resolve_safe_grd_path(
+            source_base_path, xtb_rel_path
+        ).replace('\\', '/')
         print(
             f'Processing language {crowdin_lang} ({lang}) from {xtb_full_path}'
         )
-        xtb_tree = lxml.etree.parse(xtb_full_path)
+        xtb_tree = lxml.etree.parse(xtb_full_path, parser=safe_xml_parser())
         xtb_strings = xtb_tree.xpath('//translation')
         for xtb_string in xtb_strings:
             string_fp = xtb_string.attrib['id']
@@ -217,16 +226,22 @@ def upload_translation_strings_xml_for_grd(
             )
 
             # Load XTB strings
-            xtb_full_path = resolve_safe_grd_path(
-                source_base_path, path
-            ).replace('\\', '/')
+            xtb_rel_path = path
             if is_override:
-                xtb_full_path = xtb_full_path.replace('_override', '')
+                # See upload_grd_translations: strip the marker from the
+                # file name only, before containment validation.
+                dir_name, base_name = os.path.split(path)
+                xtb_rel_path = os.path.join(
+                    dir_name, base_name.replace('_override', '')
+                )
+            xtb_full_path = resolve_safe_grd_path(
+                source_base_path, xtb_rel_path
+            ).replace('\\', '/')
             print(
                 f'Processing language {crowdin_lang} ({lang}) '
                 f'from {xtb_full_path}'
             )
-            xtb_tree = lxml.etree.parse(xtb_full_path)
+            xtb_tree = lxml.etree.parse(xtb_full_path, parser=safe_xml_parser())
             xtb_strings = xtb_tree.xpath('//translation')
             # print(f'Loaded {len(xtb_strings)} translations')
 
@@ -296,7 +311,7 @@ def process_source_string_value(string_value, string_desc):
     gets stripped out anyway when we download the translations. The only
     useful parts of the placeholders are the example values which we can
     extract here and add to the comment."""
-    value_xml = lxml.etree.fromstring('<string>' + string_value + '</string>')
+    value_xml = lxml.etree.fromstring('<string>' + string_value + '</string>', parser=safe_xml_parser())
     phs = value_xml.findall('.//ph')
     examples = []
     for ph in phs:
