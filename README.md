@@ -180,12 +180,14 @@ cargo run --release --quiet --manifest-path tools/crux_tools/Cargo.toml -- versi
 3. **CI:** `.github/workflows/crux-verify.yml` runs the verification suite and
    a packaging lint on pushes and pull requests.
 
-## Platform Scope (Arch Linux only)
+## Platform Scope (Linux only)
 
 The tree is pruned to what a Linux desktop build needs: macOS, Windows,
 Android and iOS code, installers, updaters and signing, Chromium patches for
 files only those platforms use, and the deb/rpm (Ubuntu/Fedora/openSUSE)
-installer branding are gone. Arch packaging lives in `packaging/arch`.
+installer branding are gone. Arch packaging lives in `packaging/arch`; the
+Debian/Ubuntu package (`packaging/debian`) is built from the same staged
+payload, and `packaging/smoke-test.sh` install-tests both in containers.
 Upstream keeps editing the removed files, so merges show modify/delete
 conflicts; resolve them by re-running (after a Linux build exists):
 

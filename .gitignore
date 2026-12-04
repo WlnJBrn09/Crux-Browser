@@ -135,3 +135,6 @@ agents/**/__pycache__/
 /packaging/arch/src/
 /packaging/arch/*.tar.gz
 /packaging/arch/*.pkg.tar.*
+/packaging/debian/build/
+/packaging/debian/*.deb
+/packaging/release/

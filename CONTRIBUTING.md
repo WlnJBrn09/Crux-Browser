@@ -6,7 +6,8 @@ parent `src/` directory by `pnpm run init`.
 
 ## Ground rules
 
-- **Arch Linux only.** macOS, Windows, Android, and iOS code is pruned from the
+- **Linux x64 only.** Crux ships as Arch and Debian/Ubuntu packages built from
+  one Linux build. macOS, Windows, Android, and iOS code is pruned from the
   tree. Don't reintroduce it; `crux-tools prune-platforms` re-applies the
   prune after an upstream merge.
 - **Never edit the Chromium tree (`../`) directly.** Every change to Chromium

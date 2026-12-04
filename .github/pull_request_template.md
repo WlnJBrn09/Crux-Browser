@@ -24,6 +24,6 @@
 
 ## Checklist
 
-- [ ] Arch Linux / Wayland only; no other platforms reintroduced
+- [ ] Linux only; no other platforms reintroduced
 - [ ] Chromium-tree changes are patches in `patches/`
 - [ ] `crux-tools rename-upstream check` passes
