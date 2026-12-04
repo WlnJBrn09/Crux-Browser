@@ -15,8 +15,6 @@ import type { PageVisibility } from '../page_visibility.js'
 // Merge our interface additions with upstream's interface
 declare module '../page_visibility.js' {
   export interface PageVisibility {
-    cruxSync?: boolean
-    cruxWallet?: boolean
     // <if expr="enable_containers">
     containers?: boolean
     // </if>
@@ -26,19 +24,14 @@ declare module '../page_visibility.js' {
     content?: boolean
     cruxMouse?: boolean
     getStarted?: boolean
-    leoAssistant?: boolean
-    leoPersonalization?: boolean
-    leoModels?: boolean
     newTab?: boolean
-    origin?: boolean
     playlist?: boolean
+    profiles?: boolean
     shields?: boolean
     socialBlocking?: boolean
     // <if expr="enable_speedreader">
     speedreader?: boolean
     // </if>
-    cruxTor?: boolean,
-    emailAliases?: boolean
   }
 }
 
@@ -55,8 +48,6 @@ function getPageVisibility () {
     // Hide appropriate crux sections as well as chromium ones
     return {
       ...chromiumPageVisibility,
-      cruxSync: false,
-      cruxWallet: false,
       // <if expr="enable_containers">
       containers: false,
       // </if>
@@ -66,19 +57,14 @@ function getPageVisibility () {
       content: false,
       cruxMouse: false,
       getStarted: false,
-      leoAssistant: false,
-      leoPersonalization: false,
-      leoModels: false,
       newTab: false,
-      origin: false,
       playlist: false,
+      profiles: false,
       shields: true,
       socialBlocking: true,
       // <if expr="enable_speedreader">
       speedreader: false,
       // </if>
-      cruxTor: false,
-      emailAliases: false,
     }
   }
   // We need to specify values for every attribute in pageVisibility instead of
@@ -100,21 +86,6 @@ function getPageVisibility () {
     appearance: alwaysTrueProxy,
     privacy: alwaysTrueProxy,
     // custom properties
-    cruxSync: !loadTimeData.getBoolean('isSyncDisabled'),
-    // <if expr="enable_crux_wallet">
-    cruxWallet: loadTimeData.getBoolean('isCruxWalletAllowed'),
-    // </if>
-    // <if expr="not enable_crux_wallet">
-    cruxWallet: false,
-    // </if>
-    // <if expr="enable_ai_chat">
-    leoAssistant: loadTimeData.getBoolean('isLeoAssistantAllowed'),
-    leoPersonalization: loadTimeData.getBoolean('isLeoAssistantAllowed'),
-    leoModels: loadTimeData.getBoolean('isLeoAssistantAllowed'),
-    // </if>
-    // <if expr="not enable_ai_chat">
-    leoAssistant: false,
-    // </if>
     // <if expr="enable_containers">
     containers: loadTimeData.getBoolean('isContainersEnabled'),
     // </if>
@@ -127,15 +98,6 @@ function getPageVisibility () {
     // <if expr="enable_speedreader">
     speedreader: loadTimeData.getBoolean('isSpeedreaderAllowed'),
     // </if>
-    // <if expr="enable_tor">
-    cruxTor: !loadTimeData.getBoolean('cruxTorDisabledByPolicy') ||
-              loadTimeData.getBoolean('shouldExposeElementsForTesting'),
-    // </if>
-    // <if expr="enable_email_aliases">
-    emailAliases: loadTimeData.getBoolean('isEmailAliasesEnabled'),
-    // </if>
-    origin: loadTimeData.getBoolean('isCruxOriginPurchased') &&
-            !loadTimeData.getBoolean('isCruxOriginBrandedBuild'),
   }
   // Proxy so we can respond to any other property
   return new Proxy(staticProps, {

@@ -4,8 +4,6 @@
 # You can obtain one at http://mozilla.org/MPL/2.0/.
 
 import("//crux/components/crux_ads/buildflags/buildflags.gni")
-import("//crux/components/crux_wallet/common/buildflags/buildflags.gni")
-import("//crux/components/email_aliases/buildflags/buildflags.gni")
 import("//crux/ui/webui/custom_profile_image/buildflags/buildflags.gni")
 
 source_set("unit_tests") {
@@ -16,7 +14,6 @@ source_set("unit_tests") {
       "crux_importer_observer_unittest.cc",
       "crux_search_engines_handler_unittest.cc",
       "crux_site_settings_handler_unittest.cc",
-      "crux_sync_handler_unittest.cc",
     ]
 
     deps = [
@@ -50,21 +47,6 @@ source_set("unit_tests") {
         "//testing/gmock",
       ]
     }
-
-    if (enable_crux_wallet) {
-      sources += [ "crux_wallet_handler_unittest.cc" ]
-
-      deps += [
-        "//crux/browser/crux_wallet",
-        "//crux/components/crux_wallet/browser",
-        "//crux/components/crux_wallet/browser:constants",
-        "//crux/components/crux_wallet/browser:pref_names",
-        "//crux/components/crux_wallet/browser:test_support",
-        "//crux/components/crux_wallet/browser:utils",
-        "//crux/components/crux_wallet/common:test_support",
-        "//components/user_prefs",
-      ]
-    }
   }
 }
 
@@ -89,15 +71,6 @@ source_set("browser_tests") {
 
     if (enable_crux_custom_profile_image_webui) {
       deps += [ "//crux/browser/ui/webui/custom_profile_image" ]
-    }
-
-    if (enable_email_aliases) {
-      sources += [ "email_aliases_link_browsertest.cc" ]
-      deps += [
-        "//crux/components/crux_account:features",
-        "//crux/components/email_aliases:features",
-        "//chrome/browser/ui:chrome_pages",
-      ]
     }
 
     data_deps = [ "//chrome:browser_tests_pak" ]

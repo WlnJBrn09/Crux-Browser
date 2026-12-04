@@ -14,9 +14,8 @@ build_webui("build") {
   ]
 
   # Settings is native on Android/iOS, so this WebUI also serves the account
-  # rows as a second page at `crux://account/settings`. On desktop the rows
-  # are compiled into the crux://settings bundle instead - see
-  # //crux/browser/resources/settings/sources.gni.
+  # rows as a second page at `crux://account/settings`. Desktop settings has no
+  # account rows: profiles there are local only.
   if (is_android || is_ios) {
     static_files += [ "crux_account_settings_page.html" ]
   }

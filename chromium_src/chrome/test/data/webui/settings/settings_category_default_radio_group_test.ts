@@ -31,11 +31,7 @@ suite('CruxSettingsCategoryDefaultRadioGroup', () => {
 
   const categories = [
     ContentSettingsTypes.AUTOPLAY,
-    ContentSettingsTypes.CRUX_OPEN_AI_CHAT,
-    ContentSettingsTypes.CARDANO,
-    ContentSettingsTypes.ETHEREUM,
     ContentSettingsTypes.GOOGLE_SIGN_IN,
-    ContentSettingsTypes.SOLANA,
   ]
 
   setup(async () => {

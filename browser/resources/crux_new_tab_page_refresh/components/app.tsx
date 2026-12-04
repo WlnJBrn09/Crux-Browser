@@ -17,7 +17,7 @@ import { getString, StringKey } from '../lib/strings'
 import { style } from './app.style'
 
 const SHORTCUTS: ReadonlyArray<{ keys: string; labelKey: StringKey }> = [
-  { keys: 'Ctrl+Space', labelKey: S.NEW_TAB_CRUX_SHORTCUT_COMMANDS },
+  { keys: 'Ctrl+Alt+Space', labelKey: S.NEW_TAB_CRUX_SHORTCUT_COMMANDS },
   { keys: 'Ctrl+L', labelKey: S.NEW_TAB_CRUX_SHORTCUT_URL },
   { keys: 'Ctrl+Alt+T', labelKey: S.NEW_TAB_CRUX_SHORTCUT_SPLIT },
   { keys: 'Ctrl+Alt+V', labelKey: S.NEW_TAB_CRUX_SHORTCUT_TABS },

@@ -38,105 +38,74 @@ suite('CruxSettingsMenu', () => {
     return menu.shadowRoot.querySelector<HTMLElement>(`a#${id}`)
   }
 
-  function getItemIds(): string[] {
-    return Array.from(menu.shadowRoot.querySelectorAll<HTMLElement>(
-                          '[role=menuitem]'))
-        .map((item) => item.id)
-  }
-
   setup(createMenu)
 
   teardown(() => {
     resetPageVisibilityForTesting()
   })
 
-  test('Crux items lead the menu in order', () => {
-    const ids = getItemIds()
-    assertEquals('getStarted', ids[0])
-    const cruxItems = [
-      'getStarted',
-      'origin',
-      'appearance',
-      'content',
-      'shields',
-      'privacy',
-      'cruxSync',
-      'search',
-      'extensions',
-    ]
-    // Wallet and Leo are only there when allowed, so ignore them here.
+  test('items are grouped in order', () => {
+    const entries = Array.from(menu.shadowRoot.querySelectorAll<HTMLElement>(
+                                   '.crux-menu-group, [role=menuitem]'))
+                        .map((item) => item.id)
     assertDeepEquals(
-        cruxItems,
-        ids.filter((id) => cruxItems.includes(id)))
-
-    // The optional items sit between Privacy and Sync.
-    for (const id of ['cruxWallet', 'leoAssistant']) {
-      if (ids.includes(id)) {
-        assertTrue(ids.indexOf('privacy') < ids.indexOf(id))
-        assertTrue(ids.indexOf(id) < ids.indexOf('cruxSync'))
-      }
-    }
+        [
+          'groupYou', 'getStarted', 'profiles', 'autofill',
+          'groupBrowsing', 'appearance', 'content', 'search', 'cruxMouse',
+          'extensions',
+          'groupPrivacy', 'shields', 'privacy',
+          'groupGeneral', 'downloads', 'languages', 'accessibility', 'system',
+          'reset',
+          'about-menu',
+        ],
+        entries)
   })
 
-  test('Get Started is the top level route', () => {
+  test('the Start page is the top level route', () => {
     assertEquals(routes.GET_STARTED, getTopLevelRoute())
   })
 
-  test('Autofill is listed with the advanced items', () => {
-    const ids = getItemIds()
-    assertEquals(ids.indexOf('languages') - 1, ids.indexOf('autofill'))
+  test('removed items stay gone', () => {
+    for (const id of ['performance', 'extensionsLink', 'people', 'ai',
+                      'defaultBrowser', 'onStartup', 'origin', 'cruxSync',
+                      'cruxWallet', 'leoAssistant']) {
+      assertEquals(null, getItem(id), id)
+    }
   })
 
-  test('Performance and the extensions link are removed', () => {
-    assertEquals(null, getItem('performance'))
-    assertEquals(null, getItem('extensionsLink'))
+  test('items point to their pages', () => {
+    const hrefs: {[id: string]: string} = {
+      getStarted: '/getStarted',
+      profiles: '/profiles',
+      autofill: '/autofill',
+      content: '/cruxContent',
+      shields: '/shields',
+      extensions: '/extensions',
+      system: '/system',
+    }
+    for (const [id, href] of Object.entries(hrefs)) {
+      assertEquals(href, getItem(id)!.getAttribute('href'), id)
+    }
   })
 
-  test('Crux items point to their pages', () => {
-    assertEquals('/getStarted', getItem('getStarted')!.getAttribute('href'))
-    assertEquals('/origin', getItem('origin')!.getAttribute('href'))
-    assertEquals('/cruxContent', getItem('content')!.getAttribute('href'))
-    assertEquals('/shields', getItem('shields')!.getAttribute('href'))
-    assertEquals('/cruxSync', getItem('cruxSync')!.getAttribute('href'))
-    assertEquals('/extensions', getItem('extensions')!.getAttribute('href'))
-  })
-
-  test('Crux items follow page visibility', async () => {
-    resetPageVisibilityForTesting({
-      getStarted: false,
-      origin: false,
-      content: false,
-      shields: false,
-      cruxSync: false,
-    })
+  test('items follow page visibility', async () => {
+    const ids = ['getStarted', 'profiles', 'content', 'shields']
+    resetPageVisibilityForTesting(
+        Object.fromEntries(ids.map((id) => [id, false])))
     await createMenu()
-    for (const id of ['getStarted', 'origin', 'content', 'shields',
-                      'cruxSync']) {
+    for (const id of ids) {
       assertTrue(getItem(id)!.hidden, `#${id} should be hidden`)
     }
+    assertTrue(menu.shadowRoot.querySelector<HTMLElement>('#groupYou')!.hidden)
 
-    resetPageVisibilityForTesting({
-      getStarted: true,
-      origin: true,
-      content: true,
-      shields: true,
-      cruxSync: true,
-    })
+    resetPageVisibilityForTesting(
+        Object.fromEntries(ids.map((id) => [id, true])))
     await createMenu()
-    for (const id of ['getStarted', 'origin', 'content', 'shields',
-                      'cruxSync']) {
+    for (const id of ids) {
       assertFalse(getItem(id)!.hidden, `#${id} should be shown`)
     }
-  })
-
-  test('Leo follows page visibility', async () => {
-    resetPageVisibilityForTesting({leoAssistant: false})
-    await createMenu()
-    assertTrue(getItem('leoAssistant')!.hidden)
-
-    resetPageVisibilityForTesting({leoAssistant: true})
-    await createMenu()
-    assertFalse(getItem('leoAssistant')!.hidden)
+    assertFalse(
+        menu.shadowRoot.querySelector<HTMLElement>('#groupYou')!.hidden)
   })
 
   test('About shows the product version', () => {

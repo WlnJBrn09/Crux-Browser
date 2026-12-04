@@ -22,11 +22,44 @@
   </message>
 
   <!-- Settings / Get started -->
-  <message name="IDS_SETTINGS_CRUX_GET_STARTED_TITLE" desc="The title for the Get Started section in settings">
-    Get started
+  <message name="IDS_SETTINGS_CRUX_START_PAGE_TITLE" desc="The title of the settings section, and its menu item, that holds the default browser, what opens at startup and the new tab page settings">
+    Startup
   </message>
-  <message name="IDS_SETTINGS_CRUX_CUSTOMIZE_CRUX_TITLE" desc="The title for the settings Get started page section that holds the general browser customization settings">
-    Customize Crux
+  <message name="IDS_SETTINGS_CRUX_PROFILES_TITLE" desc="The title of the settings section, and its menu item, for the browser's local profiles">
+    Profiles
+  </message>
+  <message name="IDS_SETTINGS_CRUX_PROFILES_DESCRIPTION" desc="Explains at the top of the Profiles settings section that profiles are local and are not tied to an online account">
+    Each profile keeps its own history, passwords, extensions and settings. Profiles are stored only on this device: there is no account and nothing is synced.
+  </message>
+  <message name="IDS_SETTINGS_CRUX_PROFILES_ADD" desc="Label of the row in the Profiles settings section that creates a new profile">
+    Add profile
+  </message>
+  <message name="IDS_SETTINGS_CRUX_PROFILES_ADD_SUB_LABEL" desc="Secondary label of the row in the Profiles settings section that creates a new profile">
+    Create another profile on this device
+  </message>
+  <message name="IDS_SETTINGS_CRUX_PROFILES_MANAGE" desc="Label of the row in the Profiles settings section that opens the profile picker">
+    Switch or manage profiles
+  </message>
+  <message name="IDS_SETTINGS_CRUX_PROFILES_MANAGE_SUB_LABEL" desc="Secondary label of the row in the Profiles settings section that opens the profile picker">
+    Open the profile picker
+  </message>
+  <message name="IDS_SETTINGS_CRUX_WALLET_TITLE" desc="The title of the settings section, and its menu item, for saved passwords, payment cards and addresses">
+    Wallet
+  </message>
+  <message name="IDS_SETTINGS_CRUX_WALLET_SUBTITLE" desc="Explains under the Wallet settings title that the saved passwords, payment cards and addresses stay on this device">
+    Passwords, payment cards and addresses are saved only on this device.
+  </message>
+  <message name="IDS_SETTINGS_CRUX_MENU_GROUP_YOU" desc="Heading of the settings menu group for the user's startup, profile and saved info settings">
+    You
+  </message>
+  <message name="IDS_SETTINGS_CRUX_MENU_GROUP_BROWSING" desc="Heading of the settings menu group for appearance, content, search and extensions settings">
+    Browsing
+  </message>
+  <message name="IDS_SETTINGS_CRUX_MENU_GROUP_PRIVACY" desc="Heading of the settings menu group for Shields and privacy settings">
+    Privacy
+  </message>
+  <message name="IDS_SETTINGS_CRUX_MENU_GROUP_GENERAL" desc="Heading of the settings menu group for downloads, languages, accessibility, system and reset settings">
+    General
   </message>
 
   <!-- Settings / Get started / Profile name and icon -->

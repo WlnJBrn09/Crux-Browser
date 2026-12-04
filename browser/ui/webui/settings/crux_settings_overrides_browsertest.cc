@@ -60,6 +60,7 @@ IN_PROC_BROWSER_TEST_F(CruxSettingsOverridesWebUITest, MemoryPage) {
   RunTest("settings/memory_page_test.js", "runMochaSuite('CruxMemoryPage')");
 }
 
-IN_PROC_BROWSER_TEST_F(CruxSettingsOverridesWebUITest, OriginPage) {
-  RunTest("settings/settings_main_test.js", "runMochaSuite('CruxOriginPage')");
+IN_PROC_BROWSER_TEST_F(CruxSettingsOverridesWebUITest, ProfilesPage) {
+  RunTest("settings/settings_main_test.js",
+          "runMochaSuite('CruxProfilesPage')");
 }

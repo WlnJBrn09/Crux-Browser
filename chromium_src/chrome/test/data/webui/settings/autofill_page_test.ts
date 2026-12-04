@@ -20,9 +20,6 @@ import {
   PrefService,
   PrefsBrowserProxy,
   resetRouterForTesting,
-  // <if expr="enable_email_aliases">
-  Router,
-  // </if>
 } from 'chrome://settings/settings.js'
 import {
   assertEquals,
@@ -42,7 +39,6 @@ import {TestPrefsBrowserProxy} from './test_prefs_browser_proxy.js'
 suite('CruxAutofillPage', () => {
   let autofillPage: SettingsAutofillPageElement
   let prefsBrowserProxy: TestPrefsBrowserProxy
-  let metricsBrowserProxy: TestMetricsBrowserProxy
 
   suiteSetup(async () => {
     prefsBrowserProxy = new TestPrefsBrowserProxy([
@@ -87,8 +83,7 @@ suite('CruxAutofillPage', () => {
     AutofillManagerImpl.setInstance(new TestAutofillManager())
     PasswordManagerImpl.setInstance(new TestPasswordManagerProxy())
     PaymentsManagerImpl.setInstance(new TestPaymentsManager())
-    metricsBrowserProxy = new TestMetricsBrowserProxy()
-    MetricsBrowserProxyImpl.setInstance(metricsBrowserProxy)
+    MetricsBrowserProxyImpl.setInstance(new TestMetricsBrowserProxy())
     await createPage()
   })
 
@@ -144,44 +139,12 @@ suite('CruxAutofillPage', () => {
          assertEquals(true, pref.value)
        })
 
-  test('the email aliases card is absent when the feature is off', async () => {
-    await createPage({isEmailAliasesEnabled: false})
-    assertEquals(null, autofillPage.shadowRoot.querySelector(
-                           '#emailAliasesCard'))
-  })
-
-  // <if expr="enable_email_aliases">
-  // The label is only registered when the feature is enabled.
-  const enabledOverrides = {
-    isEmailAliasesEnabled: true,
-    SETTINGS_EMAIL_ALIASES_LABEL: 'Email aliases',
-  }
-
-  test('the email aliases card precedes payment methods', async () => {
-    await createPage(enabledOverrides)
-    const card = query('#emailAliasesCard')
+  test('titles the page as a device-only Wallet', () => {
     assertEquals(
-        'Email aliases', (card as unknown as {cardTitle: string}).cardTitle)
-    assertEquals(query('#paymentManagerButton'), card.nextElementSibling)
-  })
-
-  test('clicking the email aliases card navigates and stays off the ' +
-       'upstream handler', async () => {
-    await createPage(enabledOverrides)
-    query('#emailAliasesCard').shadowRoot!
-        .querySelector<HTMLElement>('cr-link-row')!.click()
+        loadTimeData.getString('cruxWalletTitle'),
+        query('#autofillPageTitle').textContent!.trim())
     assertEquals(
-        Router.getInstance().getRoutes().EMAIL_ALIASES,
-        Router.getInstance().getCurrentRoute())
-    // The upstream handler only knows about the upstream categories.
-    assertEquals(0, metricsBrowserProxy.getCallCount('recordYourSavedInfoCategoryClick'))
+        query('#cruxWalletSubtitle'),
+        query('#autofillPageTitle').nextElementSibling)
   })
-
-  test('the email aliases card is the control for its view', async () => {
-    await createPage(enabledOverrides)
-    assertEquals(
-        query('#emailAliasesCard'),
-        autofillPage.getAssociatedControlFor('email-aliases'))
-  })
-  // </if>
 })

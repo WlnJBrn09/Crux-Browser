@@ -55,17 +55,14 @@ mangle((root) => {
   }
   autofillSettingsSection.setAttribute('style', 'display: none')
 
-  // Everything Crux adds becomes a row of the single category card.
-  // Email Aliases gets its own card, just before Payment methods. Its label is
-  // only registered when the feature is enabled, which `$i18n{}` can't handle.
-  query(root, '#paymentManagerButton').insertAdjacentHTML(
-      'beforebegin',
-      `\${this.isEmailAliasesEnabled_() ? html\`
-        <category-reference-card id="emailAliasesCard"
-            card-title="\${this.i18n('SETTINGS_EMAIL_ALIASES_LABEL')}"
-            @data-category-click="\${this.onEmailAliasesDataCategoryClick}">
-        </category-reference-card>
-      \` : ''}`)
+  // This page is the Wallet section: passwords, cards and addresses are kept
+  // only on this device, so say so instead of upstream's account wording.
+  const pageTitle = query(root, '#autofillPageTitle')
+  pageTitle.textContent = '$i18n{cruxWalletTitle}'
+  pageTitle.insertAdjacentHTML('afterend',
+      `<div id="cruxWalletSubtitle" class="secondary">
+        $i18n{cruxWalletSubtitle}
+      </div>`)
 
   // Crux supports autofill in private windows, so that toggle becomes the last
   // row of the card rather than sitting under a header of its own.

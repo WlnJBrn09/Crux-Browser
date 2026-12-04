@@ -11,7 +11,8 @@ class PrefService;
 
 namespace crux {
 
-void SetCruxAsDefaultPrivateSearchProvider(Profile& profile);
+// Sets the private window default to DuckDuckGo.
+void SetFallbackDefaultPrivateSearchProvider(Profile& profile);
 
 // Initialize default provider for private profile.
 void PrepareDefaultPrivateSearchProviderDataIfNeeded(Profile& profile);

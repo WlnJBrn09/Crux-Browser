@@ -281,65 +281,66 @@ TEST_F(CruxTemplateURLPrepopulateDataTest, ProvidersFromPrepopulated) {
   }
 }
 
-// Verifies default search provider for locale
+// Verifies default search provider for locale. New profiles default to
+// DuckDuckGo, except where a regional engine is expected.
 TEST_F(CruxTemplateURLPrepopulateDataTest,
        DefaultSearchProvidersForArgentina) {
-  CheckForCountry('A', 'R', PREPOPULATED_ENGINE_ID_CRUX);
+  CheckForCountry('A', 'R', PREPOPULATED_ENGINE_ID_DUCKDUCKGO);
 }
 
 TEST_F(CruxTemplateURLPrepopulateDataTest, DefaultSearchProvidersForIndia) {
-  CheckForCountry('I', 'N', PREPOPULATED_ENGINE_ID_CRUX);
+  CheckForCountry('I', 'N', PREPOPULATED_ENGINE_ID_DUCKDUCKGO);
 }
 
 TEST_F(CruxTemplateURLPrepopulateDataTest, DefaultSearchProvidersForBrazil) {
-  CheckForCountry('B', 'R', PREPOPULATED_ENGINE_ID_CRUX);
+  CheckForCountry('B', 'R', PREPOPULATED_ENGINE_ID_DUCKDUCKGO);
 }
 
 TEST_F(CruxTemplateURLPrepopulateDataTest, DefaultSearchProvidersForUSA) {
-  CheckForCountry('U', 'S', PREPOPULATED_ENGINE_ID_CRUX);
+  CheckForCountry('U', 'S', PREPOPULATED_ENGINE_ID_DUCKDUCKGO);
 }
 
 TEST_F(CruxTemplateURLPrepopulateDataTest, DefaultSearchProvidersForGermany) {
-  CheckForCountry('D', 'E', PREPOPULATED_ENGINE_ID_CRUX);
+  CheckForCountry('D', 'E', PREPOPULATED_ENGINE_ID_DUCKDUCKGO_DE);
 }
 
 TEST_F(CruxTemplateURLPrepopulateDataTest, DefaultSearchProvidersForFrance) {
-  CheckForCountry('F', 'R', PREPOPULATED_ENGINE_ID_CRUX);
+  CheckForCountry('F', 'R', PREPOPULATED_ENGINE_ID_DUCKDUCKGO);
 }
 
 TEST_F(CruxTemplateURLPrepopulateDataTest,
        DefaultSearchProvidersForGreatBritain) {
-  CheckForCountry('G', 'B', PREPOPULATED_ENGINE_ID_CRUX);
+  CheckForCountry('G', 'B', PREPOPULATED_ENGINE_ID_DUCKDUCKGO);
 }
 
 TEST_F(CruxTemplateURLPrepopulateDataTest, DefaultSearchProvidersForCanada) {
-  CheckForCountry('C', 'A', PREPOPULATED_ENGINE_ID_CRUX);
+  CheckForCountry('C', 'A', PREPOPULATED_ENGINE_ID_DUCKDUCKGO);
 }
 
 TEST_F(CruxTemplateURLPrepopulateDataTest,
        DefaultSearchProvidersForAustralia) {
-  CheckForCountry('A', 'U', PREPOPULATED_ENGINE_ID_CRUX);
+  CheckForCountry('A', 'U', PREPOPULATED_ENGINE_ID_DUCKDUCKGO_AU_NZ_IE);
 }
 
 TEST_F(CruxTemplateURLPrepopulateDataTest,
        DefaultSearchProvidersForNewZealand) {
-  CheckForCountry('N', 'Z', PREPOPULATED_ENGINE_ID_GOOGLE);
+  CheckForCountry('N', 'Z', PREPOPULATED_ENGINE_ID_DUCKDUCKGO_AU_NZ_IE);
 }
 
 TEST_F(CruxTemplateURLPrepopulateDataTest, DefaultSearchProvidersForIreland) {
-  CheckForCountry('I', 'E', PREPOPULATED_ENGINE_ID_GOOGLE);
+  CheckForCountry('I', 'E', PREPOPULATED_ENGINE_ID_DUCKDUCKGO_AU_NZ_IE);
 }
 
 TEST_F(CruxTemplateURLPrepopulateDataTest, DefaultSearchProvidersForAustria) {
-  CheckForCountry('A', 'T', PREPOPULATED_ENGINE_ID_CRUX);
+  CheckForCountry('A', 'T', PREPOPULATED_ENGINE_ID_DUCKDUCKGO);
 }
 
 TEST_F(CruxTemplateURLPrepopulateDataTest, DefaultSearchProvidersForSpain) {
-  CheckForCountry('E', 'S', PREPOPULATED_ENGINE_ID_CRUX);
+  CheckForCountry('E', 'S', PREPOPULATED_ENGINE_ID_DUCKDUCKGO);
 }
 
 TEST_F(CruxTemplateURLPrepopulateDataTest, DefaultSearchProvidersForMexico) {
-  CheckForCountry('M', 'X', PREPOPULATED_ENGINE_ID_CRUX);
+  CheckForCountry('M', 'X', PREPOPULATED_ENGINE_ID_DUCKDUCKGO);
 }
 
 TEST_F(CruxTemplateURLPrepopulateDataTest,
@@ -398,5 +399,10 @@ TEST_F(CruxTemplateURLPrepopulateDataTest,
 }
 
 TEST_F(CruxTemplateURLPrepopulateDataTest, DefaultSearchProvidersForItaly) {
-  CheckForCountry('I', 'T', PREPOPULATED_ENGINE_ID_CRUX);
+  CheckForCountry('I', 'T', PREPOPULATED_ENGINE_ID_DUCKDUCKGO);
+}
+
+TEST_F(CruxTemplateURLPrepopulateDataTest,
+       DefaultSearchProvidersForUnlistedCountry) {
+  CheckForCountry('N', 'L', PREPOPULATED_ENGINE_ID_DUCKDUCKGO);
 }

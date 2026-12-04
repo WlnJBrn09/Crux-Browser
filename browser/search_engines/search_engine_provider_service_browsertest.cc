@@ -81,14 +81,14 @@ TemplateURLData CreateTestSearchEngine() {
   return result;
 }
 
-std::string GetCruxSearchProviderSyncGUID(Profile* profile) {
+std::string GetDefaultPrivateSearchProviderSyncGUID(Profile* profile) {
   CHECK(profile);
   auto data = TemplateURLPrepopulateData::GetPrepopulatedEngine(
       *profile->GetPrefs(),
       regional_capabilities::RegionalCapabilitiesServiceFactory::GetForProfile(
           profile)
           ->GetRegionalPrepopulatedEngines(),
-      TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX);
+      TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_DUCKDUCKGO);
   DCHECK(data);
   return data->sync_guid;
 }
@@ -110,7 +110,7 @@ IN_PROC_BROWSER_TEST_F(SearchEngineProviderServiceTest,
   auto* service = TemplateURLServiceFactory::GetForProfile(profile);
   EXPECT_TRUE(VerifyTemplateURLServiceLoad(service));
 
-  EXPECT_EQ(GetCruxSearchProviderSyncGUID(profile),
+  EXPECT_EQ(GetDefaultPrivateSearchProviderSyncGUID(profile),
             profile->GetPrefs()->GetString(
                 prefs::kSyncedDefaultPrivateSearchProviderGUID));
 }
@@ -160,9 +160,9 @@ IN_PROC_BROWSER_TEST_F(SearchEngineProviderServiceTest,
       service->GetDefaultSearchProvider()->prepopulate_id();
   const int initial_private_provider_id =
       incognito_service->GetDefaultSearchProvider()->prepopulate_id();
-  // Check Crux Search is default provider for private window.
+  // Check DuckDuckGo is default provider for private window.
   EXPECT_EQ(static_cast<int>(
-                TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX),
+                TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_DUCKDUCKGO),
             initial_private_provider_id);
 
   // Check changing normal provider doesn't affect private provider.
@@ -204,7 +204,7 @@ IN_PROC_BROWSER_TEST_F(SearchEngineProviderServiceTest,
   // properly.
   profile->GetPrefs()->SetString(prefs::kSyncedDefaultPrivateSearchProviderGUID,
                                  "invalid_id");
-  EXPECT_EQ(GetCruxSearchProviderSyncGUID(profile),
+  EXPECT_EQ(GetDefaultPrivateSearchProviderSyncGUID(profile),
             profile->GetPrefs()->GetString(
                 prefs::kSyncedDefaultPrivateSearchProviderGUID));
   EXPECT_EQ(initial_private_provider_id,
@@ -470,11 +470,11 @@ IN_PROC_BROWSER_TEST_F(ExtensionBrowserTest,
   UnloadExtension(extension->id());
   EXPECT_EQ(default_provider, url_service->GetDefaultSearchProvider());
 
-  // Check Crux Search is back to as a default provider for private window
+  // Check DuckDuckGo is back to as a default provider for private window
   // after unloading extension.
   current_incognito_dse = incognito_url_service->GetDefaultSearchProvider();
   EXPECT_EQ(static_cast<int>(
-                TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX),
+                TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_DUCKDUCKGO),
             current_incognito_dse->prepopulate_id());
   EXPECT_EQ(TemplateURL::NORMAL, current_incognito_dse->type());
 }

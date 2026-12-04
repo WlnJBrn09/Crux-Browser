@@ -4,13 +4,10 @@
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
 import 'chrome://resources/cr_elements/cr_view_manager/cr_view_manager.js';
-import './crux_account_page.js';
 import './getting_started.js';
-import '../people_page/manage_profile.js';
 import '../settings_shared.css.js';
 
 import type { CrViewManagerElement } from 'chrome://resources/cr_elements/cr_view_manager/cr_view_manager.js';
-import { loadTimeData } from 'chrome://resources/js/load_time_data.js';
 import { PolymerElement } from 'chrome://resources/polymer/v3_0/polymer/polymer_bundled.min.js';
 
 import { routes } from '../route.js';
@@ -41,17 +38,6 @@ export class SettingsGettingStartedPageIndexElement extends
     return getTemplate();
   }
 
-  static get properties() {
-    return {
-      isCruxAccountEnabled_: {
-        type: Boolean,
-        value: () => loadTimeData.getBoolean('isCruxAccountEnabled'),
-      },
-    };
-  }
-
-  declare private isCruxAccountEnabled_: boolean;
-
   private showDefaultViews_() {
     this.$.viewManager.switchViews(
       ['parent', 'newTab'], 'no-animation', 'no-animation');
@@ -65,17 +51,7 @@ export class SettingsGettingStartedPageIndexElement extends
     queueMicrotask(() => {
       switch (newRoute) {
         case routes.GET_STARTED:
-        case routes.IMPORT_DATA:
-          this.showDefaultViews_();
-          break;
-        case routes.MANAGE_PROFILE:
-          this.$.viewManager.switchView(
-            'manageProfile', 'no-animation', 'no-animation');
-          break;
-        case routes.CRUX_ACCOUNT:
-          this.$.viewManager.switchView(
-            'cruxAccount', 'no-animation', 'no-animation');
-          break;
+        case routes.CRUX_NEW_TAB:
         case routes.BASIC:
           // Switch back to the default view in case they are part of search
           // results.

@@ -13,8 +13,8 @@ namespace crux_mouse {
 
 namespace {
 
-constexpr Modifiers kChord{.control = true, .alt = true, .shift = false};
-constexpr Modifiers kChordShift{.control = true, .alt = true, .shift = true};
+constexpr Modifiers kChord{.control = true, .alt = false, .shift = false};
+constexpr Modifiers kChordShift{.control = true, .alt = false, .shift = true};
 constexpr Modifiers kNone{};
 
 }  // namespace
@@ -171,12 +171,19 @@ TEST(CruxMouseKeysTest, ArrowsNeedChordAndActivation) {
   EXPECT_FALSE(m.moving());
 }
 
-TEST(CruxMouseKeysTest, CtrlSpaceAloneIsLeftForCommandPalette) {
+TEST(CruxMouseKeysTest, CtrlAltIsLeftForMovedShortcuts) {
+  // Ctrl+Alt+Space is the Command Palette and Ctrl+Alt+Arrows are the old
+  // Ctrl+Arrows: neither is the Crux Mouse chord.
   KeyStateMachine m;
-  const Modifiers ctrl_only{.control = true};
-  const KeyResult r = m.OnKeyPressed(Key::kSpace, ctrl_only, false, true);
+  const Modifiers ctrl_alt{.control = true, .alt = true};
+  const KeyResult r = m.OnKeyPressed(Key::kSpace, ctrl_alt, false, true);
   EXPECT_FALSE(r.consume);
   EXPECT_FALSE(r.press_left);
+  EXPECT_FALSE(m.OnKeyPressed(Key::kLeft, ctrl_alt, false, true).consume);
+  EXPECT_FALSE(m.moving());
+  EXPECT_FALSE(IsChord(ctrl_alt));
+  EXPECT_TRUE(IsChord(kChord));
+  EXPECT_TRUE(IsChord(kChordShift));
 }
 
 TEST(CruxMouseKeysTest, LeftClickPressAndRelease) {
@@ -205,8 +212,8 @@ TEST(CruxMouseKeysTest, RightClick) {
   EXPECT_TRUE(m.OnKeyReleased(Key::kSpace, kChordShift).consume);
 }
 
-TEST(CruxMouseKeysTest, DragDropsOnReleasingSpaceCtrlOrAlt) {
-  for (Key drop : {Key::kSpace, Key::kControl, Key::kAlt}) {
+TEST(CruxMouseKeysTest, DragDropsOnReleasingSpaceOrCtrl) {
+  for (Key drop : {Key::kSpace, Key::kControl}) {
     KeyStateMachine m;
     ASSERT_TRUE(m.OnKeyPressed(Key::kSpace, kChord, false, true).press_left);
     ASSERT_TRUE(m.OnKeyPressed(Key::kDown, kChord, false, true).consume);

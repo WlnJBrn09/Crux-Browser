@@ -64,16 +64,6 @@ export class SettingsCruxClearBrowsingDataOnExitPageElement
         type: Array,
         value: [],
       },
-
-      // <if expr="enable_ai_chat">
-      isLeoAssistantAndHistoryAllowed_: {
-        type: Boolean,
-        value() {
-          return loadTimeData.getBoolean('isLeoAssistantAllowed')
-            && loadTimeData.getBoolean('isLeoAssistantHistoryAllowed')
-        },
-      }
-      // </if>
     }
   }
 
@@ -81,9 +71,6 @@ export class SettingsCruxClearBrowsingDataOnExitPageElement
   declare private browsingDataTypeOptionsList_: BrowsingDataTypeOption[]
 
   declare private isChildAccount_: boolean
-  // <if expr="enable_ai_chat">
-  declare private isLeoAssistantAndHistoryAllowed_: boolean
-  // </if>
 
   override ready() {
     super.ready()
@@ -149,12 +136,6 @@ export class SettingsCruxClearBrowsingDataOnExitPageElement
         datatype === BrowsingDataType.DOWNLOADS)) {
       return false;
     }
-
-// <if expr="enable_ai_chat">
-    if (datatype === BrowsingDataType.CRUX_AI_CHAT) {
-      return this.isLeoAssistantAndHistoryAllowed_;
-    }
-// </if>
 
     return true;
   }

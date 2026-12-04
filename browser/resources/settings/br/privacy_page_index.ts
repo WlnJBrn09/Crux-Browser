@@ -9,37 +9,18 @@ import {
   html
 } from 'chrome://resources/crux/polymer_overriding.js'
 import { loadTimeData } from "../i18n_setup.js"
-import { pageVisibility } from './page_visibility.js'
 import '../site_settings/site_settings_autoplay.js'
-// <if expr="enable_crux_wallet">
-import '../site_settings/site_settings_cardano.js'
-import '../site_settings/site_settings_ethereum.js'
-import '../site_settings/site_settings_solana.js'
-// </if>
 import '../site_settings/site_settings_google.js'
 import '../site_settings/site_settings_shields.js'
-import '../site_settings/site_settings_crux_ai.js'
 import { ContentSettingsTypes } from '../site_settings/constants.js';
 
 RegisterPolymerPrototypeModification({
   'settings-privacy-page-index': (prototype) => {
     const oldGetDefaultViews = prototype.getDefaultViews_;
     prototype.getDefaultViews_ = function () {
-      const views = oldGetDefaultViews.call(this)
-        // Hide the privacy guide promo view.
+      // Hide the privacy guide promo view.
+      return oldGetDefaultViews.call(this)
         .filter((v: string) => v !== 'privacyGuidePromo');
-
-      // Add dataCollection view.
-      views.splice(1, 0, 'dataCollection');
-
-      // <if expr="enable_tor">
-      // Add tor view if it should be shown.
-      if (pageVisibility.cruxTor) {
-        views.splice(1, 0, 'tor');
-      }
-      // </if>
-
-      return views;
     }
 
   }
@@ -60,23 +41,6 @@ RegisterPolymerTemplateModifications({
     } else {
       throw new Error('[Settings] Missing privacyGuidePromoTemplate')
     }
-
-    // <if expr="enable_tor">
-    viewManager.appendChild(html`<template is="dom-if"
-        if="[[showPage_(pageVisibility_.cruxTor)]]">
-      <settings-crux-tor-subpage
-        id="tor"
-        slot="view"
-        in-search-mode="[[inSearchMode_]]">
-      </settings-crux-tor-subpage>
-    </template>`)
-    // </if>
-
-    viewManager.appendChild(html`<settings-crux-data-collection-subpage
-      id="dataCollection"
-      slot="view"
-      in-search-mode="[[inSearchMode_]]">
-    </settings-crux-data-collection-subpage>`)
 
     if (loadTimeData.getBoolean('isGoogleSignInFeatureEnabled')) {
       viewManager.appendChild(html`
@@ -121,72 +85,6 @@ RegisterPolymerTemplateModifications({
         </site-settings-autoplay-page>
       </template>
     `)
-
-    // <if expr="enable_ai_chat">
-    if (loadTimeData.getBoolean('isOpenAIChatFromCruxSearchEnabled')) {
-      viewManager.appendChild(html`
-        <template is="dom-if" if="[[renderView_(
-                  routes_.SITE_SETTINGS_CRUX_OPEN_AI_CHAT, currentRoute,
-                  inSearchMode)]]" update-when-false>
-          <site-settings-crux-ai-page
-            id=${ContentSettingsTypes.CRUX_OPEN_AI_CHAT}
-            route-path$="[[routes_.SITE_SETTINGS_CRUX_OPEN_AI_CHAT.path]]" 
-            data-parent-view-id="privacy"
-            slot="view"
-            in-search-mode="[[inSearchMode_]]">
-          </site-settings-crux-ai-page>
-        </template>
-      `)
-    }
-    // </if>
-
-    // <if expr="enable_crux_wallet">
-    if (loadTimeData.getBoolean('isCruxWalletAllowed')) {
-      viewManager.appendChild(html`
-        <template is="dom-if" if="[[renderView_(
-            routes_.SITE_SETTINGS_ETHEREUM, currentRoute,
-            inSearchMode)]]" update-when-false>
-          <site-settings-ethereum-page
-              id="${ContentSettingsTypes.ETHEREUM}"
-              route-path$="[[routes_.SITE_SETTINGS_ETHEREUM.path]]"
-              data-parent-view-id="privacy"
-              slot="view"
-              in-search-mode="[[inSearchMode_]]">
-          </site-settings-ethereum-page>
-        </template>
-      `)
-
-      viewManager.appendChild(html`
-        <template is="dom-if" if="[[renderView_(
-            routes_.SITE_SETTINGS_SOLANA, currentRoute,
-            inSearchMode)]]" update-when-false>
-          <site-settings-solana-page
-              id="${ContentSettingsTypes.SOLANA}"
-              route-path$="[[routes_.SITE_SETTINGS_SOLANA.path]]"
-              data-parent-view-id="privacy"
-              slot="view"
-              in-search-mode="[[inSearchMode_]]">
-          </site-settings-solana-page>
-        </template>
-      `)
-
-      if (loadTimeData.getBoolean('isCardanoDappSupportFeatureEnabled')) {
-        viewManager.appendChild(html`
-          <template is="dom-if" if="[[renderView_(
-              routes_.SITE_SETTINGS_CARDANO, currentRoute,
-              inSearchMode)]]" update-when-false>
-            <site-settings-cardano-page
-                id="${ContentSettingsTypes.CARDANO}"
-                route-path$="[[routes_.SITE_SETTINGS_CARDANO.path]]"
-                data-parent-view-id="privacy"
-                slot="view"
-                in-search-mode="[[inSearchMode_]]">
-            </site-settings-cardano-page>
-          </template>
-        `)
-      }
-    }
-    // </if>
 
     // Move the safety hub to the end of the page
     const safetyHubTemplate = templateContent.querySelector(

@@ -24,6 +24,7 @@
 #include "components/keyed_service/content/browser_context_dependency_manager.h"
 #include "components/regional_capabilities/regional_capabilities_prefs.h"
 #include "components/regional_capabilities/regional_capabilities_service.h"
+#include "components/search_engines/search_engines_pref_names.h"
 #include "components/search_engines/template_url_prepopulate_data.h"
 #include "content/public/test/browser_test.h"
 #include "extensions/buildflags/buildflags.h"
@@ -52,8 +53,13 @@ class SearchEngineProviderP3ATest : public InProcessBrowserTest {
   static void OverrideCountryID(const std::string& country_id,
                                 content::BrowserContext* context) {
     auto id = country_codes::CountryId(country_id);
-    Profile::FromBrowserContext(context)->GetPrefs()->SetInteger(
-        regional_capabilities::prefs::kCountryIDAtInstall, id.Serialize());
+    auto* pref_service = Profile::FromBrowserContext(context)->GetPrefs();
+    pref_service->SetInteger(regional_capabilities::prefs::kCountryIDAtInstall,
+                             id.Serialize());
+    // These tests switch away from and back to the upstream engine, so pin
+    // the data version whose US default is that engine. New profiles now
+    // default to DuckDuckGo.
+    pref_service->SetInteger(prefs::kCruxDefaultSearchVersion, 35);
   }
 
  protected:

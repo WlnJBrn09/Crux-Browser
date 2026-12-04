@@ -19,12 +19,14 @@ TEST(VariationsCommandLineUtils, DefaultVariationsServerUrl) {
   base::CommandLine command_line(base::CommandLine::NO_PROGRAM);
   AppendCruxCommandLineOptions(command_line);
 
-  EXPECT_EQ(command_line.GetSwitchValueASCII(
-                variations::switches::kVariationsServerURL),
-            BUILDFLAG(CRUX_VARIATIONS_SERVER_URL));
-  EXPECT_EQ(command_line.GetSwitchValueASCII(
-                variations::switches::kVariationsInsecureServerURL),
-            BUILDFLAG(CRUX_VARIATIONS_SERVER_URL));
+  // With no server configured, no URL is set, so the seed is never fetched.
+  const std::string server_url = BUILDFLAG(CRUX_VARIATIONS_SERVER_URL);
+  EXPECT_EQ(!server_url.empty(), command_line.HasSwitch(
+                                     variations::switches::kVariationsServerURL));
+  EXPECT_EQ(server_url, command_line.GetSwitchValueASCII(
+                            variations::switches::kVariationsServerURL));
+  EXPECT_EQ(server_url, command_line.GetSwitchValueASCII(
+                            variations::switches::kVariationsInsecureServerURL));
   EXPECT_FALSE(command_line.HasSwitch(
       variations::switches::kAcceptEmptySeedSignatureForTesting));
   EXPECT_FALSE(command_line.HasSwitch(

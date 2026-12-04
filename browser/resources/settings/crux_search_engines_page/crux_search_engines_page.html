@@ -68,15 +68,3 @@
       sub-label="$i18n{searchSuggestDesc}">
   </settings-toggle-button>
 </template>
-<if expr="enable_web_discovery">
-  <template is="dom-if" if="[[!isPrefManaged_(
-      webDiscoveryEnabledPref_)]]" restamp>
-    <settings-toggle-button id="webDiscoveryEnabledExtension"
-        class="cr-row"
-        pref-key="crux.web_discovery_enabled"
-        label="$i18n{cruxWebDiscoveryLabel}"
-        sub-label="$i18n{cruxWebDiscoverySubLabel}"
-        learn-more-url="$i18n{webDiscoveryLearnMoreURL}">
-    </settings-toggle-button>
-  </template>
-</if>

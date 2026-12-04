@@ -38,13 +38,25 @@ constexpr auto kTargetCountriesForEnableSearchSuggestionsByDefault =
                                               "MX", "US"});
 }
 
-void SetCruxAsDefaultPrivateSearchProvider(Profile& profile) {
+void SetFallbackDefaultPrivateSearchProvider(Profile& profile) {
   auto& prefs = *profile.GetPrefs();
   auto* prepopulate_data_resolver =
       TemplateURLPrepopulateData::ResolverFactory::GetForProfile(&profile);
-  const auto template_url_data =
-      prepopulate_data_resolver->GetPrepopulatedEngine(
-          TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX);
+  // DuckDuckGo, in the regional variant the country's list holds. Every list
+  // has one; the upstream engine is only a last resort.
+  using TemplateURLPrepopulateData::CruxPrepopulatedEngineID;
+  std::unique_ptr<TemplateURLData> template_url_data;
+  for (CruxPrepopulatedEngineID id : {
+           TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_DUCKDUCKGO,
+           TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_DUCKDUCKGO_DE,
+           TemplateURLPrepopulateData::
+               PREPOPULATED_ENGINE_ID_DUCKDUCKGO_AU_NZ_IE,
+           TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX}) {
+    template_url_data = prepopulate_data_resolver->GetPrepopulatedEngine(id);
+    if (template_url_data) {
+      break;
+    }
+  }
   DCHECK(template_url_data);
   prefs.SetString(prefs::kSyncedDefaultPrivateSearchProviderGUID,
                   template_url_data->sync_guid);
@@ -62,8 +74,7 @@ void UpdateDefaultPrivateSearchProviderData(Profile& profile) {
 
   if (private_provider_guid.empty()) {
     // This can happen while resetting whole settings.
-    // In this case, set crux as a default search provider.
-    SetCruxAsDefaultPrivateSearchProvider(profile);
+    SetFallbackDefaultPrivateSearchProvider(profile);
     return;
   }
 
@@ -77,8 +88,8 @@ void UpdateDefaultPrivateSearchProviderData(Profile& profile) {
 
   // When user delete current private search provder from provider list in
   // settings page, |private_provider_guid| will not be existed in the list. Use
-  // Crux.
-  SetCruxAsDefaultPrivateSearchProvider(profile);
+  // the fallback.
+  SetFallbackDefaultPrivateSearchProvider(profile);
 }
 
 void PrepareDefaultPrivateSearchProviderDataIfNeeded(Profile& profile) {
@@ -95,9 +106,9 @@ void PrepareDefaultPrivateSearchProviderDataIfNeeded(Profile& profile) {
   const std::string private_provider_guid =
       prefs.GetString(prefs::kSyncedDefaultPrivateSearchProviderGUID);
 
-  // Set Crux as a private window's initial search provider.
+  // Set the private window's initial search provider.
   if (private_provider_guid.empty()) {
-    SetCruxAsDefaultPrivateSearchProvider(profile);
+    SetFallbackDefaultPrivateSearchProvider(profile);
     return;
   }
 
@@ -111,8 +122,8 @@ void PrepareDefaultPrivateSearchProviderDataIfNeeded(Profile& profile) {
     } else {
       // This could happen with update default provider list when crux is not
       // updated for longtime. So it doesn't have any chance to cache url data.
-      // Set Crux as default private search provider.
-      SetCruxAsDefaultPrivateSearchProvider(profile);
+      // Fall back to the default private search provider.
+      SetFallbackDefaultPrivateSearchProvider(profile);
     }
     return;
   }

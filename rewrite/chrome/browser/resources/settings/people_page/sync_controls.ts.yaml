@@ -5,17 +5,6 @@
 
 substitutions:
   - description: |-
-      Notify sync of the page visit from Crux's sync setup route.
-
-      Crux hosts these controls under CRUX_SYNC_SETUP, not SYNC_ADVANCED.
-    regex:
-      re_pattern:
-        '(override connectedCallback\(\) \{.*?currentRoute ===
-        routes\.)SYNC_ADVANCED'
-      re_flags: [DOTALL]
-      replace: '\1CRUX_SYNC_SETUP'
-
-  - description: |-
       Let toggles follow "Sync everything" when there is no sync status.
 
       Crux's sync page doesn't hand these controls a sync status, so the

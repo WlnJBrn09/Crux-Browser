@@ -43,6 +43,10 @@ void AppendCruxCommandLineOptions(base::CommandLine& command_line) {
         variations::switches::kDisableVariationsSeedFetchThrottling);
   }
 
+  if (variations_server_url.empty()) {
+    return;
+  }
+
   if (!command_line.HasSwitch(variations::switches::kVariationsServerURL)) {
     command_line.AppendSwitchASCII(variations::switches::kVariationsServerURL,
                                    variations_server_url);

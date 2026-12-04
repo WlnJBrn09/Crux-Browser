@@ -27,8 +27,8 @@ constexpr AcceleratorMapping kCruxAcceleratorMap[] = {
     {ui::VKEY_V, ui::EF_PLATFORM_ACCELERATOR | ui::EF_ALT_DOWN,
      IDC_TOGGLE_VERTICAL_TABS_EXPANDED},
 #if BUILDFLAG(ENABLE_COMMANDER)
-    // Ctrl+Space — Command Palette
-    {ui::VKEY_SPACE, ui::EF_CONTROL_DOWN, IDC_COMMANDER},
+    // Ctrl+Alt+Space — Command Palette (Ctrl+Space belongs to Crux Mouse)
+    {ui::VKEY_SPACE, ui::EF_CONTROL_DOWN | ui::EF_ALT_DOWN, IDC_COMMANDER},
 #endif
 };
 

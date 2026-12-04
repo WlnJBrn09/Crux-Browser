@@ -7,7 +7,9 @@
 
 namespace crux_sync::features {
 
-BASE_FEATURE(kCruxSync, base::FEATURE_ENABLED_BY_DEFAULT);
+// Profiles are local only, so sync is off: no sync chain can be set up and
+// nothing contacts a sync server.
+BASE_FEATURE(kCruxSync, base::FEATURE_DISABLED_BY_DEFAULT);
 BASE_FEATURE(kCruxSyncDefaultPasswords,
              base::FEATURE_ENABLED_BY_DEFAULT);
 

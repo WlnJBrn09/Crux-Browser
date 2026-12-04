@@ -26,7 +26,7 @@ namespace TemplateURLPrepopulateData {
 // For more info, see:
 // ComputeMergeEnginesRequirements in components/search_engines/util.cc;
 
-inline constexpr int kCruxCurrentDataVersion = 35;
+inline constexpr int kCruxCurrentDataVersion = 36;
 
 // DO NOT CHANGE THIS ONE. Used for backfilling kCruxDefaultSearchVersion.
 inline constexpr int kCruxFirstTrackedDataVersion = 6;

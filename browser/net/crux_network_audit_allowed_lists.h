@@ -54,9 +54,6 @@ inline constexpr auto kAllowedUrlPrefixes = std::to_array<std::string_view>({
     // crux sync v2 dev
     "https://sync-v2.brave.software/v2",
 
-    // crux A/B testing
-    "https://variations.brave.com/seed",
-
     // Crux News (production)
     "https://brave-today-cdn.brave.com/",
 

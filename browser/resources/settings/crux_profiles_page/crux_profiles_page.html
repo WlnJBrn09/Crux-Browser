@@ -1,0 +1,24 @@
+<style include="settings-shared">
+  #localNote {
+    color: var(--leo-color-text-secondary);
+  }
+
+  cr-link-row {
+    border-top: var(--cr-separator-line);
+  }
+</style>
+<settings-section id="profiles" page-title="$i18n{cruxProfilesTitle}">
+  <div id="localNote" class="cr-row first cr-padded-text">
+    $i18n{cruxProfilesDescription}
+  </div>
+  <settings-people-page page-visibility="[[pageVisibility]]">
+  </settings-people-page>
+  <cr-link-row id="addProfile" label="$i18n{cruxProfilesAdd}"
+      sub-label="$i18n{cruxProfilesAddSubLabel}" on-click="onAddProfileClick_"
+      external>
+  </cr-link-row>
+  <cr-link-row id="switchProfile" label="$i18n{cruxProfilesManage}"
+      sub-label="$i18n{cruxProfilesManageSubLabel}"
+      on-click="onManageProfilesClick_" external>
+  </cr-link-row>
+</settings-section>
