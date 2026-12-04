@@ -154,14 +154,14 @@ Crux uses a dual-version convention managed by
 - `../chrome/VERSION.chromium` holds the upstream Chromium version
   (`159.0.8154.18`).
 - `../chrome/VERSION` holds `MAJOR=159` (Chromium milestone) plus the Crux
-  product version from `package.json` (`1.102.28`) in
-  `MINOR=1 / BUILD=102 / PATCH=28`.
+  product version from `package.json` (`0.1.0`) in
+  `MINOR=0 / BUILD=1 / PATCH=0`.
 - `build/version.gni` is generated from both files and exposes
-  `crux_version = "1.102.28"` and `chrome_version_string = "159.0.8154.18"`.
+  `crux_version = "0.1.0"` and `chrome_version_string = "159.0.8154.18"`.
 
 To resync versions after bumping `package.json`:
 ```bash
-cargo run --release --quiet --manifest-path tools/crux_tools/Cargo.toml -- version update --crux-version 1.102.28 ../chrome/VERSION
+cargo run --release --quiet --manifest-path tools/crux_tools/Cargo.toml -- version update --crux-version 0.1.0 ../chrome/VERSION
 cargo run --release --quiet --manifest-path tools/crux_tools/Cargo.toml -- version gen ../chrome/VERSION
 ```
 

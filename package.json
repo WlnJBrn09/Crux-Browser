@@ -1,6 +1,6 @@
 {
   "name": "crux-core",
-  "version": "1.102.28",
+  "version": "0.1.0",
   "description": "Debloated, keyboard-first, distraction-free Chromium browser for Arch Linux / Wayland",
   "main": "index.js",
   "type": "module",

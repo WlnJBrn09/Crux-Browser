@@ -7,7 +7,7 @@
 #   (cd packaging/arch && makepkg -si)
 
 pkgname=crux-browser
-pkgver=1.102.28
+pkgver=0.1.0
 pkgrel=1
 pkgdesc="Debloated, keyboard-first Chromium browser without crypto, ads, AI, or telemetry"
 arch=('x86_64')
