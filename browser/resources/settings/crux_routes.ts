@@ -15,26 +15,17 @@ export default function addCruxRoutes(r: Partial<SettingsRoutes>) {
   }
   if (pageVisibility.getStarted) {
     r.GET_STARTED = r.BASIC.createSection('/getStarted', 'getStarted')
-
-    // Bring back people's /manageProfile (now in getStarted)
-    if (!r.MANAGE_PROFILE) {
-      r.MANAGE_PROFILE = r.GET_STARTED.createChild('/manageProfile')
-      r.MANAGE_PROFILE.section = 'getStarted'
-    }
-    // We re-section people page into getStarted section (see people_page Crux
-    // override), so we need to adjust the route accordingly in order for the
-    // direct navigation to crux://settings/importData to work.
-    if (!r.IMPORT_DATA) {
-      r.IMPORT_DATA = r.GET_STARTED.createChild('/importData')
-      r.IMPORT_DATA.isNavigableDialog = true
-      r.IMPORT_DATA.section = 'getStarted'
-    }
-    if (loadTimeData.getBoolean('isCruxAccountEnabled')) {
-      r.CRUX_ACCOUNT = r.GET_STARTED.createChild('/cruxAccount')
-    }
+    // The new tab page settings are a view of the Start page.
+    r.CRUX_NEW_TAB = r.GET_STARTED.createChild('/newTab')
   }
-  if (pageVisibility.origin) {
-    r.ORIGIN = r.BASIC.createSection('/origin', 'origin')
+  // Profiles are local to this device; there is no account or sync.
+  if (pageVisibility.profiles) {
+    r.PROFILES = r.BASIC.createSection('/profiles', 'profiles')
+    r.MANAGE_PROFILE = r.PROFILES.createChild('/manageProfile')
+    // Direct navigation to crux://settings/importData opens the dialog over
+    // the Profiles page.
+    r.IMPORT_DATA = r.PROFILES.createChild('/importData')
+    r.IMPORT_DATA.isNavigableDialog = true
   }
   r.SHIELDS = r.BASIC.createSection('/shields', 'shields')
   r.SHIELDS_ADBLOCK = r.SHIELDS.createChild('/shields/filters')
@@ -49,28 +40,8 @@ export default function addCruxRoutes(r: Partial<SettingsRoutes>) {
 
   r.EXTENSIONS = r.BASIC.createSection('/extensions', 'extensions')
   r.EXTENSIONS_V2 = r.EXTENSIONS.createChild('/extensions/v2')
-  if (pageVisibility.cruxSync) {
-    r.CRUX_SYNC = r.BASIC.createSection('/cruxSync', 'cruxSync')
-    r.CRUX_SYNC_SETUP = r.CRUX_SYNC.createChild('/cruxSync/setup')
-  }
-  if (pageVisibility.cruxWallet) {
-    r.CRUX_WEB3 = r.BASIC.createSection('/web3', 'web3')
-
-    r.CRUX_WALLET_NETWORKS = r.CRUX_WEB3.createChild('/wallet/networks')
-  }
-  r.CRUX_NEW_TAB = r.BASIC.createSection('/newTab', 'newTab')
   r.CRUX_MOUSE = r.BASIC.createSection('/cruxMouse', 'cruxMouse')
 
-  if (pageVisibility.leoAssistant) {
-    r.CRUX_LEO_ASSISTANT =
-      r.BASIC.createSection('/leo-ai', 'leoAssistant')
-
-    r.CRUX_LEO_CUSTOMIZATION = r.CRUX_LEO_ASSISTANT
-      .createChild('/leo-ai/customization')
-
-    r.CRUX_LEO_ADD_MODEL = r.CRUX_LEO_ASSISTANT
-      .createChild('/leo-ai/add-model')
-  }
   if (pageVisibility.content) {
     r.CRUX_CONTENT = r.BASIC.createSection('/cruxContent', 'content')
 
@@ -94,26 +65,6 @@ export default function addCruxRoutes(r: Partial<SettingsRoutes>) {
       r.SITE_SETTINGS_GOOGLE_SIGN_IN =
         r.SITE_SETTINGS.createChild('googleSignIn')
     }
-    // <if expr="enable_ai_chat">
-    const isOpenAIChatFromCruxSearchEnabled =
-      loadTimeData.getBoolean('isOpenAIChatFromCruxSearchEnabled')
-    if (isOpenAIChatFromCruxSearchEnabled) {
-      r.SITE_SETTINGS_CRUX_OPEN_AI_CHAT =
-        r.SITE_SETTINGS.createChild('cruxOpenAIChat')
-    }
-    // </if>
-    // <if expr="enable_crux_wallet">
-    const isCardanoDappSupportFeatureEnabled =
-      loadTimeData.getBoolean('isCardanoDappSupportFeatureEnabled')
-    const isCruxWalletAllowed = loadTimeData.getBoolean('isCruxWalletAllowed')
-    if (isCruxWalletAllowed) {
-      r.SITE_SETTINGS_ETHEREUM = r.SITE_SETTINGS.createChild('ethereum')
-      r.SITE_SETTINGS_SOLANA = r.SITE_SETTINGS.createChild('solana')
-      if (isCardanoDappSupportFeatureEnabled) {
-        r.SITE_SETTINGS_CARDANO = r.SITE_SETTINGS.createChild('cardano')
-      }
-    }
-    // </if>
     r.SITE_SETTINGS_SHIELDS_STATUS = r.SITE_SETTINGS.createChild('cruxShields')
     if (r.SITE_SETTINGS_ADS) {
       delete r.SITE_SETTINGS_ADS
@@ -138,11 +89,6 @@ export default function addCruxRoutes(r: Partial<SettingsRoutes>) {
     console.error(
       '[Settings] Could not move autofill route to advanced route', r)
   }
-  // <if expr="enable_email_aliases">
-  if (loadTimeData.getBoolean('isEmailAliasesEnabled') && r.AUTOFILL) {
-    r.EMAIL_ALIASES = r.AUTOFILL.createChild('/email-aliases')
-  }
-  // </if>
   // Delete performance menu - system menu includes it instead.
   if (r.PERFORMANCE) {
     delete r.PERFORMANCE

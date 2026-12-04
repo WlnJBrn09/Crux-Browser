@@ -3,6 +3,6 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
-import("//crux/components/crux_origin/buildflags/buildflags.gni")
-
-enable_email_aliases = !is_ios && !is_crux_origin_branded
+# Email aliases needs an account on the upstream servers. Crux profiles are
+# local only, so the feature is compiled out.
+enable_email_aliases = false

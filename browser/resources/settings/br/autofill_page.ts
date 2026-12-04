@@ -7,40 +7,6 @@ import { injectStyle } from '//resources/crux/lit_overriding.js'
 import { css } from '//resources/lit/v3_0/lit.rollup.js'
 import { CategoryReferenceCardElement } from '../autofill_page/category_reference_card.js'
 import { SettingsAutofillPageElement } from '../autofill_page/autofill_page.js'
-import { SettingsAutofillPageIndexElement } from '../autofill_page/autofill_page_index.js'
-
-// <if expr="enable_email_aliases">
-import '../email_aliases_page/email_aliases_page.js'
-import { loadTimeData } from '../i18n_setup.js'
-import { routes } from '../route.js'
-import { Router } from '../router.js'
-import type { Route } from '../router.js'
-// </if>
-
-// Used by the lit_manglers for the Email Aliases card and view.
-declare module '../autofill_page/autofill_page.js' {
-  interface SettingsAutofillPageElement {
-    isEmailAliasesEnabled_(): boolean
-    onEmailAliasesDataCategoryClick(e: Event): void
-  }
-}
-declare module '../autofill_page/autofill_page_index.js' {
-  interface SettingsAutofillPageIndexElement {
-    isEmailAliasesEnabled_(): boolean
-  }
-}
-
-function isEmailAliasesEnabled() {
-  let enabled = false
-  // <if expr="enable_email_aliases">
-  enabled = loadTimeData.getBoolean('isEmailAliasesEnabled')
-  // </if>
-  return enabled
-}
-SettingsAutofillPageElement.prototype.isEmailAliasesEnabled_ =
-  isEmailAliasesEnabled
-SettingsAutofillPageIndexElement.prototype.isEmailAliasesEnabled_ =
-  isEmailAliasesEnabled
 
 // Each entry should act purely as a link, as it did before the "Your saved
 // info" redesign, so drop the chip grid and the separator above it.
@@ -66,6 +32,10 @@ injectStyle(SettingsAutofillPageElement, css`
     padding-bottom: var(--leo-spacing-xl) !important;
     margin-bottom: 0 !important;
     letter-spacing: 0 !important;
+  }
+
+  #cruxWalletSubtitle {
+    margin-bottom: var(--leo-spacing-xl);
   }
 
   /* Carry the card chrome here instead of on each child, so the whole
@@ -96,43 +66,3 @@ injectStyle(SettingsAutofillPageElement, css`
     border-top: var(--cr-separator-line);
   }
 `)
-
-// <if expr="enable_email_aliases">
-SettingsAutofillPageElement.prototype.onEmailAliasesDataCategoryClick = function (
-  e: Event
-) {
-  // The card container handles `data-category-click` for every card it holds
-  // and only knows about the upstream category ids, so this one must not reach
-  // it.
-  e.stopPropagation()
-  Router.getInstance().navigateTo(routes.EMAIL_ALIASES,
-    /* dynamicParams =*/ undefined, /* removeSearch =*/ true)
-}
-
-// Point the search result bubble for the Email Aliases view at its card.
-const originalGetAssociatedControlFor =
-  SettingsAutofillPageElement.prototype.getAssociatedControlFor
-SettingsAutofillPageElement.prototype.getAssociatedControlFor = function (
-  childViewId: string
-): HTMLElement {
-  return childViewId === 'email-aliases'
-    ? this.shadowRoot.querySelector<HTMLElement>('#emailAliasesCard')!
-    : originalGetAssociatedControlFor.call(this, childViewId)
-}
-
-const originalCurrentRouteChanged =
-  SettingsAutofillPageIndexElement.prototype.currentRouteChanged
-SettingsAutofillPageIndexElement.prototype.currentRouteChanged = function (
-  newRoute: Route,
-  oldRoute?: Route
-) {
-  originalCurrentRouteChanged.call(this, newRoute, oldRoute)
-  if (newRoute === routes.EMAIL_ALIASES) {
-    // Upstream switches views in a microtask, so queue ours behind it.
-    queueMicrotask(() => {
-      this.$.viewManager.switchView('email-aliases', 'no-animation',
-                                    'no-animation')
-    })
-  }
-}
-// </if>

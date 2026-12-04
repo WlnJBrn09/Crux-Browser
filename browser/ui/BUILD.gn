@@ -242,8 +242,6 @@ source_set("ui") {
         "views/toolbar/wallet_button_notification_source.h",
         "wallet_bubble_manager_delegate_impl.cc",
         "wallet_bubble_manager_delegate_impl.h",
-        "webui/settings/crux_wallet_handler.cc",
-        "webui/settings/crux_wallet_handler.h",
       ]
 
       deps += [
@@ -307,10 +305,6 @@ source_set("ui") {
     ]
 
     if (!is_android) {
-      sources += [
-        "webui/settings/crux_settings_leo_assistant_handler.cc",
-        "webui/settings/crux_settings_leo_assistant_handler.h",
-      ]
       deps += [
         "//crux/browser/ai_chat",
         "//crux/browser/ai_chat/ollama",
@@ -471,14 +465,14 @@ source_set("ui") {
       "webui/settings/crux_importer_observer.h",
       "webui/settings/crux_privacy_handler.cc",
       "webui/settings/crux_privacy_handler.h",
+      "webui/settings/crux_profiles_handler.cc",
+      "webui/settings/crux_profiles_handler.h",
       "webui/settings/crux_search_engines_handler.cc",
       "webui/settings/crux_search_engines_handler.h",
       "webui/settings/crux_settings_localized_strings_provider.cc",
       "webui/settings/crux_settings_localized_strings_provider.h",
       "webui/settings/crux_site_settings_handler.cc",
       "webui/settings/crux_site_settings_handler.h",
-      "webui/settings/crux_sync_handler.cc",
-      "webui/settings/crux_sync_handler.h",
       "webui/settings/default_crux_shields_handler.cc",
       "webui/settings/default_crux_shields_handler.h",
       "webui/side_panel/reading_list/crux_reading_list_page_handler.cc",
@@ -525,7 +519,6 @@ source_set("ui") {
       "//crux/browser/ui/webui/crux_new_tab_page_refresh",
       "//crux/browser/ui/webui/crux_shields",
       "//crux/browser/ui/webui/crux_welcome_page",
-      "//crux/browser/ui/webui/settings/crux_account",
       "//crux/browser/url_sanitizer",
       "//crux/browser/webcompat_reporter",
       "//crux/browser/workspaces",
@@ -659,19 +652,12 @@ source_set("ui") {
     }
 
     if (enable_tor) {
-      sources += [
-        "webui/settings/crux_tor_handler.cc",
-        "webui/settings/crux_tor_handler.h",
-      ]
-
       deps += [ "//crux/browser/tor" ]
     }
     if (enable_extensions) {
       sources += [
         "webui/settings/crux_extensions_manifest_v2_handler.cc",
         "webui/settings/crux_extensions_manifest_v2_handler.h",
-        "webui/settings/crux_tor_snowflake_extension_handler.cc",
-        "webui/settings/crux_tor_snowflake_extension_handler.h",
       ]
 
       deps += [

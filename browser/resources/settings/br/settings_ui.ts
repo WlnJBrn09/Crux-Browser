@@ -10,22 +10,6 @@ import 'chrome://resources/crux/leo.bundle.js'
 
 import {SettingsUiElement} from '../settings_ui/settings_ui.js'
 import {setGlobalScrollTarget, resetGlobalScrollTargetForTesting} from '../global_scroll_target_mixin.js';
-import * as CruxOriginMojom from '../crux_origin_settings.mojom-webui.js';
-
-// Expose CruxOriginHandler to window object for devtools console access
-function initializeCruxOriginHandler() {
-  const handler = CruxOriginMojom.CruxOriginSettingsHandler.getRemote();
-  (window as unknown as {
-    CruxOriginHandler: CruxOriginMojom.CruxOriginSettingsHandlerRemote
-  }).CruxOriginHandler = handler;
-}
-
-// Initialize when DOM is ready
-if (document.readyState === 'loading') {
-  document.addEventListener('DOMContentLoaded', initializeCruxOriginHandler);
-} else {
-  initializeCruxOriginHandler();
-}
 
 // TODO: move throttle utility to a chrome://resources module
 function throttle (callback: () => void, maxWaitTime: number = 30) {

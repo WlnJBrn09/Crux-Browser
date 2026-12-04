@@ -6,11 +6,6 @@
 import { mangle } from 'lit_mangler'
 
 mangle((root) => {
-  const viewManager = root.getElementById('viewManager')
-  if (!viewManager) {
-    throw new Error(`[Settings] Autofill page index: couldn't find #viewManager`)
-  }
-
   // crux_routes.ts deletes the identity docs and travel autofill routes so
   // they can't be navigated to (we don't support those Autofill AI data
   // types). Remove their views too, since this element unconditionally reads
@@ -23,12 +18,4 @@ mangle((root) => {
     }
     view.remove()
   }
-
-  viewManager.insertAdjacentHTML(
-      'beforeend',
-      `\${this.isEmailAliasesEnabled_() ? html\`
-        <settings-email-aliases-page slot="view" id="email-aliases"
-            data-parent-view-id="parent">
-        </settings-email-aliases-page>
-      \` : ''}`)
 })

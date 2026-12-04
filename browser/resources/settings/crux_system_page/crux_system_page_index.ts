@@ -20,12 +20,7 @@ import { SearchableViewContainerMixin } from '../settings_page/searchable_view_c
 import { WebUiListenerMixin } from '/shared/settings/web_ui_listener_mixin.js'
 
 import { getTemplate } from './crux_system_page_index.html.js';
-import * as CruxOriginMojom from '../crux_origin_settings.mojom-webui.js'
 
-// <if expr="enable_crux_vpn_wireguard">
-import '../crux_system_page/crux_vpn_page.js'
-// </if>
-import '../crux_origin_page/crux_origin_onboarding.js'
 import '../shortcuts_page/shortcuts_page.js'
 
 export interface SettingsCruxSystemPageIndexElement {
@@ -68,34 +63,11 @@ export class SettingsCruxSystemPageIndexElement extends
         type: Boolean,
         value: () => loadTimeData.getBoolean('areShortcutsSupported'),
       },
-      // <if expr="enable_crux_vpn_wireguard">
-      showVPNPage_: {
-        type: Boolean,
-        value: () => loadTimeData.getBoolean('isCruxVPNEnabled')
-          // <if expr="is_macosx">
-          && loadTimeData.getBoolean('isCruxVPNWireguardEnabledOnMac')
-        // </if>
-      },
-      // </if>
-      showOriginOnboarding_: {
-        type: Boolean,
-        value: () => loadTimeData.getBoolean('isCruxOriginFeatureEnabled') &&
-                     !loadTimeData.getBoolean('isCruxOriginBrandedBuild'),
-      },
     };
   }
 
   declare private showBatterySettings_: boolean;
   declare private showShortcutsPage_: boolean;
-  declare private showOriginOnboarding_: boolean;
-
-  // <if expr="enable_crux_vpn_wireguard">
-  declare private showVPNPage_: boolean;
-  // </if>
-
-  private cruxOriginHandler_:
-      CruxOriginMojom.CruxOriginSettingsHandlerRemote | null = null
-  private boundOnVisibilityChange_: (() => void) | null = null
 
   constructor() {
     super();
@@ -108,47 +80,6 @@ export class SettingsCruxSystemPageIndexElement extends
     // 'battery'.
     if (!initialHasBattery) {
       performanceBrowserProxy.getDeviceHasBattery().then(this.hasBatteryChanged_)
-    }
-
-    // If Origin onboarding is enabled, check if the user has already purchased
-    // and hide it if so.
-    if (this.showOriginOnboarding_) {
-      this.cruxOriginHandler_ =
-          CruxOriginMojom.CruxOriginSettingsHandler.getRemote()
-      this.checkOriginPurchaseState_()
-
-      // Re-check when tab becomes visible (user may return from account page)
-      this.boundOnVisibilityChange_ = this.onVisibilityChange_.bind(this)
-      document.addEventListener('visibilitychange',
-          this.boundOnVisibilityChange_)
-    }
-  }
-
-  override disconnectedCallback() {
-    super.disconnectedCallback()
-    if (this.boundOnVisibilityChange_) {
-      document.removeEventListener('visibilitychange',
-          this.boundOnVisibilityChange_)
-      this.boundOnVisibilityChange_ = null
-    }
-  }
-
-  private onVisibilityChange_() {
-    if (document.visibilityState === 'visible' &&
-        this.showOriginOnboarding_) {
-      this.checkOriginPurchaseState_()
-    }
-  }
-
-  private async checkOriginPurchaseState_() {
-    if (!this.cruxOriginHandler_) {
-      return
-    }
-    const {isPurchased} =
-        await this.cruxOriginHandler_.refreshPurchaseState()
-    if (isPurchased && this.showOriginOnboarding_) {
-      this.showOriginOnboarding_ = false
-      this.showDefaultViews_()
     }
   }
 
@@ -166,21 +97,10 @@ export class SettingsCruxSystemPageIndexElement extends
   }
 
   private showDefaultViews_() {
-    const views = ['system']
-    // <if expr="enable_crux_vpn_wireguard">
-    if (this.showVPNPage_) {
-      views.push('vpn')
-    }
-    // </if>
-
-    views.push('memory')
+    const views = ['system', 'memory']
 
     if (this.showBatterySettings_) {
       views.push('battery')
-    }
-
-    if (this.showOriginOnboarding_) {
-      views.push('origin-onboarding')
     }
 
     queueMicrotask(() => {

@@ -23,8 +23,6 @@ injectStyle(SettingsMenuElement, css`
   }
   .cr-nav-menu-item {
     min-height: 20px !important;
-    border-end-end-radius: 0px !important;
-    border-start-end-radius: 0px !important;
     box-sizing: content-box !important;
     overflow: visible !important;
 
@@ -34,15 +32,16 @@ injectStyle(SettingsMenuElement, css`
   }
 
   .cr-nav-menu-item:hover {
-    background: transparent !important;
-    --iron-icon-fill-color: var(--leo-color-icon-interactive);
+    background: color-mix(in srgb, currentColor 5%, transparent) !important;
   }
 
+  /* The selected page gets a neutral pill, the same monochrome language as
+     the new tab page, rather than a brand colour. */
   .cr-nav-menu-item[selected] {
-    --iron-icon-fill-color: var(--leo-color-icon-interactive);
+    --iron-icon-fill-color: var(--leo-color-text-primary);
 
-    color: var(--leo-color-text-interactive) !important;
-    background: transparent !important;
+    color: var(--leo-color-text-primary) !important;
+    background: color-mix(in srgb, currentColor 8%, transparent) !important;
   }
 
   .cr-nav-menu-item:focus {
@@ -66,13 +65,28 @@ injectStyle(SettingsMenuElement, css`
 
   a[href] {
     font-weight: 500 !important;
-    margin: 0 20px 22px 0 !important;
-    margin-inline-start: 0 !important;
-    margin-inline-end: 0 !important;
-    padding-bottom: 0 !important;
-    padding-top: 0 !important;
-    padding-inline-start: 0 !important;
+    margin: 0 0 2px 0 !important;
+    padding: 8px 10px !important;
+    border-radius: var(--leo-radius-m) !important;
     position: relative !important;
+    --cr-selectable-focus_-_outline: var(--crux-focus-outline) !important;
+  }
+
+  /* Group headings: small, muted and monospace, so the menu reads as a
+     directory rather than a flat list. */
+  .crux-menu-group {
+    font-family: var(--leo-typography-font-family-mono, ui-monospace,
+        monospace);
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--leo-color-text-tertiary);
+    padding: 0 10px;
+    margin: 20px 0 6px;
+  }
+
+  .crux-menu-group:first-child {
+    margin-top: 0;
   }
 
   a[href]:focus-visible {
@@ -81,72 +95,16 @@ injectStyle(SettingsMenuElement, css`
     border-radius: 6px !important;
   }
 
-  a[href].selected {
-    color: #DB2F04;
-  }
-
-  a:hover, cr-icon:hover {
-    color: var(--leo-color-icon-interactive) !important;
+  a:hover {
+    color: var(--leo-color-text-primary) !important;
   }
 
   cr-icon, leo-icon {
-    margin-inline-end: 16px !important;
+    margin-inline-end: 12px !important;
     width: 20px;
     height: 20px;
   }
 
-  a[href].selected::before {
-    content: "";
-    position: absolute;
-    top: 50%;
-    left: calc(-1 * var(--crux-settings-menu-padding));
-    transform: translateY(-50%);
-    display: block;
-    height: 28px;
-    width: 4px;
-    background: var(--leo-color-text-interactive);
-    border-radius: 0px 2px 2px 0px;
-  }
-
-  @media (prefers-color-scheme: dark) {
-    a[href].selected {
-      color: #FB5930;
-    }
-
-    a:hover, cr-icon:hover {
-      --iron-icon-fill-color: var(--leo-color-icon-interactive) !important;
-      color: var(--leo-color-icon-interactive) !important;
-    }
-  }
-
-  a[href],
-  #advancedButton {
-    --cr-selectable-focus_-_outline: var(--crux-focus-outline) !important;
-  }
-
-  #advancedButton {
-    padding: 0 !important;
-    margin-top: 30px !important;
-    line-height: 1.25 !important;
-    border: none !important;
-  }
-
-  #advancedButton > cr-icon {
-    margin-inline-end: 0 !important;
-  }
-
-  #settingsHeader,
-  #advancedButton {
-    align-items: center !important;
-    font-weight: normal !important;
-    font-size: larger !important;
-    color: var(--settings-nav-item-color) !important;
-    margin-bottom: 20px !important;
-  }
-
-  #autofill {
-    margin-top: 20px !important;
-  }
 
   #about-menu {
     display: flex;
@@ -154,7 +112,7 @@ injectStyle(SettingsMenuElement, css`
     align-items: flex-start;
     justify-content: flex-start;
     color: var(--leo-color-text-tertiary) !important;
-    margin: 16px 0 0 0 !important;
+    margin: 20px 0 0 0 !important;
     text-decoration: none !important;
   }
   .crux-about-graphic {

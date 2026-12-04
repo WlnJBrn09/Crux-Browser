@@ -63,6 +63,7 @@ if (!is_ios) {
     deps = [
       "//base",
       "//base/test:test_support",
+      "//crux/components/crux_sync:features",
       "//crux/components/crux_sync:network_time_helper",
       "//crux/components/crux_sync:prefs",
       "//crux/components/crux_sync/test:test_support",

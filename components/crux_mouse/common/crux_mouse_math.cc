@@ -158,6 +158,10 @@ bool* KeyStateMachine::ArrowFlag(Key key) {
   }
 }
 
+bool IsChord(const Modifiers& modifiers) {
+  return modifiers.control && !modifiers.alt;
+}
+
 void KeyStateMachine::ClearArrows() {
   up_ = down_ = left_ = right_ = false;
 }
@@ -177,7 +181,7 @@ KeyResult KeyStateMachine::OnKeyPressed(Key key,
     return result;
   }
 
-  const bool chord = modifiers.control && modifiers.alt;
+  const bool chord = IsChord(modifiers);
   if (bool* arrow = ArrowFlag(key)) {
     if (!active || !chord) {
       return result;
@@ -227,9 +231,9 @@ KeyResult KeyStateMachine::OnKeyReleased(Key key, const Modifiers& modifiers) {
     }
     return result;
   }
-  if (key == Key::kControl || key == Key::kAlt) {
-    // Releasing either chord modifier ends the gesture immediately. The
-    // modifier release itself is never consumed.
+  if (key == Key::kControl) {
+    // Releasing Ctrl ends the gesture immediately. The modifier release itself
+    // is never consumed.
     ClearArrows();
     if (left_held_) {
       left_held_ = false;

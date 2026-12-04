@@ -7,6 +7,8 @@
 
 #include "base/command_line.h"
 #include "base/test/run_until.h"
+#include "base/test/scoped_feature_list.h"
+#include "crux/components/crux_sync/features.h"
 #include "crux/components/crux_sync/test/test_sync_code.h"
 #include "crux/components/sync/service/crux_sync_service_impl.h"
 #include "chrome/browser/profiles/profile.h"
@@ -33,6 +35,11 @@
 // `MergeFullSyncData` matters here and why no unit test covers it.
 class CruxSyncSmokeBrowserTest : public PlatformBrowserTest {
  public:
+  // Sync is off by default; this covers the engine in case it is turned on.
+  CruxSyncSmokeBrowserTest() {
+    feature_list_.InitAndEnableFeature(crux_sync::features::kCruxSync);
+  }
+
   void SetUp() override {
     // Reserves the port so `SetUpCommandLine()` can point --sync-url at it,
     // without accepting connections yet.
@@ -82,6 +89,7 @@ class CruxSyncSmokeBrowserTest : public PlatformBrowserTest {
   std::unique_ptr<fake_server::EmbeddedFakeServerAdapter>
       embedded_fake_server_adapter_;
   net::test_server::EmbeddedTestServerHandle embedded_test_server_handle_;
+  base::test::ScopedFeatureList feature_list_;
 };
 
 IN_PROC_BROWSER_TEST_F(CruxSyncSmokeBrowserTest, EnableSync) {

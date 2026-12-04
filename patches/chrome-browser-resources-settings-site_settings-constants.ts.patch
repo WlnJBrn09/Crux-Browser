@@ -1,12 +1,12 @@
 diff --git a/chrome/browser/resources/settings/site_settings/constants.ts b/chrome/browser/resources/settings/site_settings/constants.ts
-index 6c50c6c1f0c1457419580a62037e12c8d80a11db..327dedb7b291d3106938732f0365eaa4e34f46d4 100644
+index 6c50c6c1f0c1457419580a62037e12c8d80a11db..e7562b34c64ec72c4d4a6a75f97ab681f3f21f63 100644
 --- a/chrome/browser/resources/settings/site_settings/constants.ts
 +++ b/chrome/browser/resources/settings/site_settings/constants.ts
 @@ -67,6 +67,7 @@ export enum ContentSettingsTypes {
    PDF_DOCUMENTS = 'pdfDocuments',
    SITE_DATA = 'site-data',
    OFFER_WRITING_HELP = 'offer-writing-help',
-+  AUTOPLAY = 'autoplay', ETHEREUM = 'ethereum', SOLANA = 'solana', CARDANO = 'cardano', CRUX_SHIELDS = 'cruxShields', GOOGLE_SIGN_IN = 'googleSignIn',  CRUX_OPEN_AI_CHAT = 'cruxOpenAIChat'
++  AUTOPLAY = 'autoplay', CRUX_SHIELDS = 'cruxShields', GOOGLE_SIGN_IN = 'googleSignIn'
  }
  
  /**

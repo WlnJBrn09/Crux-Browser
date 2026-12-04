@@ -4,9 +4,8 @@
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
 declare_args() {
-  crux_variations_server_url = "https://variations.brave.com/seed"
-}
-
-if (is_official_build) {
-  assert(crux_variations_server_url != "")
+  # Empty by default: Crux ships its feature defaults in the binary and
+  # doesn't fetch a remote seed. With no server URL, the variations service
+  # never fetches.
+  crux_variations_server_url = ""
 }

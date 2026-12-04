@@ -17,9 +17,6 @@ import { PrefService } from '/shared/settings/prefs2/pref_service.js'
 import {
   SettingsClearBrowsingDataDialogElement as
       SettingsClearBrowsingDataDialogElementChromium,
-  // <if expr="enable_ai_chat">
-  getDataTypePrefName,
-  // </if>
 } from './clear_browsing_data_dialog-chromium.js'
 
 // Registers <settings-crux-clear-browsing-data-on-exit-page>, which the
@@ -36,13 +33,6 @@ import {
   CruxClearBrowsingDataDialogBrowserProxyImpl
 } from '../crux_clear_browsing_data_dialog/crux_clear_browsing_data_dialog_proxy.js'
 import { loadTimeData } from '../i18n_setup.js'
-
-// <if expr="enable_ai_chat">
-import { BrowsingDataType } from './clear_browsing_data_browser_proxy.js'
-import type {
-  BrowsingDataTypeOption
-} from './clear_browsing_data_dialog-chromium.js'
-// </if>
 
 // Declaration-merge the Crux-only members onto the upstream class type. The
 // lit_mangler-injected template needs them (it is typed with
@@ -72,38 +62,6 @@ declare module './clear_browsing_data_dialog-chromium.js' {
     onClearCruxAdsDataClick_(e: Event): Promise<void>
   }
 }
-
-// <if expr="enable_ai_chat">
-// Leo history is listed by ALL_BROWSING_DATATYPES_LIST, but has no browsing
-// data counter behind it, so it needs a static sub-label -- and it must not be
-// offered at all when Leo, or its history, is unavailable. Returns |options|
-// itself when there is nothing to change, so Lit sees no property change.
-function withLeoAssistantOption(options: BrowsingDataTypeOption[]) {
-  const prefKey = getDataTypePrefName(BrowsingDataType.CRUX_AI_CHAT)
-
-  for (const [index, option] of options.entries()) {
-    if (option.prefKey !== prefKey) {
-      continue
-    }
-
-    if (!loadTimeData.getBoolean('isLeoAssistantAllowed')
-        || !loadTimeData.getBoolean('isLeoAssistantHistoryAllowed')) {
-      return options.toSpliced(index, 1)
-    }
-
-    if (option.subLabel === undefined) {
-      return options.toSpliced(index, 1, {
-        ...option,
-        subLabel: loadTimeData.getString('aiChatClearHistoryDataSubLabel'),
-      })
-    }
-
-    break
-  }
-
-  return options
-}
-// </if>
 
 const TAB_INDEX_DELETE_NOW = 0
 const TAB_INDEX_ON_EXIT = 1
@@ -183,11 +141,6 @@ class SettingsClearBrowsingDataDialogElement extends
       ]
       this.moreBrowsingDataTypeOptionsList_ = []
     }
-
-    // <if expr="enable_ai_chat">
-    this.expandedBrowsingDataTypeOptionsList_ =
-        withLeoAssistantOption(this.expandedBrowsingDataTypeOptionsList_)
-    // </if>
   }
 
   override firstUpdated(changedProperties: PropertyValues<this>) {

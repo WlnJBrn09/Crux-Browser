@@ -725,30 +725,10 @@ void CruxContentBrowserClient::RegisterTrustedWebUIInterfaceBrokers(
   }
 #endif  // BUILDFLAG(ENABLE_TRAFFIC_CONTROL)
 #if !BUILDFLAG(IS_ANDROID)
-#if BUILDFLAG(ENABLE_AI_CHAT)
-  registry.ForWebUI<CruxSettingsUI>()
-      .Add<ai_chat::mojom::AIChatSettingsHelper>()
-      .Add<ai_chat::mojom::CustomizationSettingsHandler>()
-      .Add<ai_chat::mojom::OllamaService>();
-#endif  // BUILDFLAG(ENABLE_AI_CHAT)
   if (base::FeatureList::IsEnabled(commands::features::kCruxCommands)) {
     registry.ForWebUI<CruxSettingsUI>()
         .Add<commands::mojom::CommandsService>();
   }
-#if BUILDFLAG(ENABLE_EMAIL_ALIASES)
-  if (email_aliases::features::IsEmailAliasesEnabled()) {
-    registry.ForWebUI<CruxSettingsUI>()
-        .Add<email_aliases::mojom::EmailAliasesService>()
-        .Add<email_aliases::mojom::EmailAliasesMetrics>();
-  }
-#endif
-  if (crux_account::features::IsCruxAccountEnabled()) {
-    registry.ForWebUI<CruxSettingsUI>()
-        .Add<crux_account::mojom::Authentication>()
-        .Add<crux_account::mojom::DialogOpener>();
-  }
-  registry.ForWebUI<CruxSettingsUI>()
-      .Add<crux_origin::mojom::CruxOriginSettingsHandler>();
 #endif  // !BUILDFLAG(IS_ANDROID)
   // End of CruxSettingsUI interfaces
 

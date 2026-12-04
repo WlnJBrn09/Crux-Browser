@@ -129,6 +129,7 @@ constexpr TemplateURLPrepopulateData::CruxPrepopulatedEngineID
         TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_NAVER,
         TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_DAUM,
         TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_GOOGLE,
+        TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_DUCKDUCKGO,
 };
 // LINT.ThenChange(//crux/components/search_engines/crux_prepopulated_engines.h:kCruxCurrentDataVersion)
 
@@ -697,7 +698,53 @@ TemplateURLPrepopulateData::CruxPrepopulatedEngineID GetDefaultSearchEngine(
       {country_codes::CountryId("UZ"),
        TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_YANDEX},
   });
+
+  // DuckDuckGo everywhere (with its regional variants), except where a
+  // regional engine is what people there expect.
+  const TemplateURLPrepopulateData::CruxPrepopulatedEngineID default_v36 =
+      TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_DUCKDUCKGO;
+  static constexpr auto kContentV36 = base::MakeFixedFlatMap<
+      country_codes::CountryId,
+      TemplateURLPrepopulateData::CruxPrepopulatedEngineID>({
+      {country_codes::CountryId("AM"),
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_YANDEX},
+      {country_codes::CountryId("AU"),
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_DUCKDUCKGO_AU_NZ_IE},
+      {country_codes::CountryId("AZ"),
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_YANDEX},
+      {country_codes::CountryId("BY"),
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_YANDEX},
+      {country_codes::CountryId("DE"),
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_DUCKDUCKGO_DE},
+      {country_codes::CountryId("IE"),
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_DUCKDUCKGO_AU_NZ_IE},
+      {country_codes::CountryId("JP"),
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_YAHOO_JP},
+      {country_codes::CountryId("KG"),
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_YANDEX},
+      {country_codes::CountryId("KR"),
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_NAVER},
+      {country_codes::CountryId("KZ"),
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_YANDEX},
+      {country_codes::CountryId("MD"),
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_YANDEX},
+      {country_codes::CountryId("NZ"),
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_DUCKDUCKGO_AU_NZ_IE},
+      {country_codes::CountryId("RU"),
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_YANDEX},
+      {country_codes::CountryId("TJ"),
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_YANDEX},
+      {country_codes::CountryId("TM"),
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_YANDEX},
+      {country_codes::CountryId("UZ"),
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_YANDEX},
+  });
   // LINT.ThenChange(//crux/components/search_engines/crux_prepopulated_engines.h:kCruxCurrentDataVersion)
+
+  if (version > 35) {
+    const auto* v36 = base::FindOrNull(kContentV36, country_id);
+    return v36 ? *v36 : default_v36;
+  }
 
   const TemplateURLPrepopulateData::CruxPrepopulatedEngineID* content;
 

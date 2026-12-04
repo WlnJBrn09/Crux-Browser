@@ -217,8 +217,9 @@ const PrepopulatedEngine crux_yandex =
 // LINT.ThenChange(//crux/components/search_engines/crux_prepopulated_engines.h:kCruxCurrentDataVersion)
 
 // LINT.IfChange
+// Named by its host: it is run by another party, not by Crux.
 const PrepopulatedEngine crux_search = MakeCruxPrepopulatedEngine(
-    u"Crux",
+    u"search.brave.com",
     u":br",
     "https://cdn.search.brave.com/serp/favicon.ico",
     "IDR_SEARCH_ENGINE_CRUX",

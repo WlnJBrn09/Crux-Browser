@@ -43,7 +43,7 @@ constexpr int kMaxUnconfirmedTicks = 8;
 // Our virtual-pointer button events must come back within this window.
 constexpr base::TimeDelta kPendingButtonTimeout = base::Milliseconds(500);
 // Ctrl/Alt/Shift are stripped from mouse events caused by Crux Mouse, so a
-// Ctrl+Alt+Space click is a plain click (not Ctrl+click = "open in new tab").
+// Ctrl+Space click is a plain click (not Ctrl+click = "open in new tab").
 constexpr base::TimeDelta kModifierStripTime = base::Milliseconds(400);
 constexpr int kStrippedModifiers = ui::EF_CONTROL_DOWN | ui::EF_ALT_DOWN |
                                    ui::EF_SHIFT_DOWN | ui::EF_ALTGR_DOWN;
@@ -132,7 +132,7 @@ bool Near(const gfx::PointF& a, const gfx::PointF& b) {
 CruxMouseController::CruxMouseController() {
   // Accessibility priority: Views menus register kSystem Env handlers when
   // they open (and same-priority handlers run newest first), so anything
-  // lower would let an open menu eat Ctrl+Alt+Arrows/Space.
+  // lower would let an open menu eat Ctrl+Arrows/Space.
   aura::Env::GetInstance()->AddPreTargetHandler(
       this, ui::EventTarget::Priority::kAccessibility);
 }
@@ -182,9 +182,16 @@ void CruxMouseController::OnKeyEvent(ui::KeyEvent* event) {
   const Modifiers modifiers{.control = event->IsControlDown(),
                             .alt = event->IsAltDown(),
                             .shift = event->IsShiftDown()};
-  const bool chord = modifiers.control && modifiers.alt;
+  const bool chord = IsChord(modifiers);
   if (!chord) {
     OnChordLost();
+  }
+  if (IsArrow(key) && modifiers.control && modifiers.alt) {
+    // Ctrl+Arrows belong to Crux Mouse, so what they did before (word jumps
+    // and selection, paragraph moves, tab reordering) moves to
+    // Ctrl+Alt+Arrows: hand those on as Ctrl+Arrows.
+    event->SetFlags(event->flags() & ~ui::EF_ALT_DOWN);
+    return;
   }
 
   VLOG(1) << "key " << event->GetName() << " code=" << event->key_code()
@@ -263,7 +270,7 @@ void CruxMouseController::OnKeyEvent(ui::KeyEvent* event) {
 
 void CruxMouseController::OnMouseEvent(ui::MouseEvent* event) {
   // Aura's synthesized moves carry no modifier state, so only real pointer
-  // events can tell that Ctrl/Alt were let go.
+  // events can tell that Ctrl was let go (or Alt pressed).
   const bool real_pointer_event =
       !dispatching_fallback_ && !(event->flags() & ui::EF_IS_SYNTHESIZED) &&
       (event->type() == ui::EventType::kMouseMoved ||
@@ -271,8 +278,8 @@ void CruxMouseController::OnMouseEvent(ui::MouseEvent* event) {
        event->type() == ui::EventType::kMousePressed ||
        event->type() == ui::EventType::kMouseReleased);
   if (real_pointer_event &&
-      (event->flags() & (ui::EF_CONTROL_DOWN | ui::EF_ALT_DOWN)) !=
-          (ui::EF_CONTROL_DOWN | ui::EF_ALT_DOWN)) {
+      !IsChord({.control = event->IsControlDown(),
+                .alt = event->IsAltDown()})) {
     OnChordLost();
   }
   const base::TimeTicks now = base::TimeTicks::Now();
@@ -479,7 +486,7 @@ void CruxMouseController::OnChordLost() {
   }
   VLOG(1) << "chord lost: drop";
   ui::CruxPointerState state;
-  Apply(keys_.OnKeyReleased(Key::kAlt, Modifiers()), state);
+  Apply(keys_.OnKeyReleased(Key::kControl, Modifiers()), state);
   UpdateTimer();
 }
 

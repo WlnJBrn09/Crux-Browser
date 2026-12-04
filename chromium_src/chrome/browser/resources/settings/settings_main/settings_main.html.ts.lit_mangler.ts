@@ -38,25 +38,17 @@ mangle(
 
 mangle((root) => {
   const switcher = getById(root, 'switcher')
-  // Web3 and Leo are hidden by `pageVisibility` when disallowed.
   // eslint-disable-next-line no-unsanitized/method
   switcher.insertAdjacentHTML('beforeend',
     view('getStarted', 'getStarted', 'GET_STARTED',
          'settings-getting-started-page-index')
-    // Origin has no view manager of its own (unlike the other page indexes,
-    // which set this class on theirs), so the host has to be centered/capped.
-    + view('origin', 'origin', 'ORIGIN', 'settings-crux-origin-page',
-           'cr-centered-card-container')
+    + view('profiles', 'profiles', 'PROFILES',
+           'settings-crux-profiles-page-index')
     + view('content', 'content', 'CRUX_CONTENT',
            'settings-crux-content-page-index')
     + view('shields', 'shields', 'SHIELDS', 'settings-shields-page-index')
     + view('cruxMouse', 'cruxMouse', 'CRUX_MOUSE', 'settings-crux-mouse-page',
-           'cr-centered-card-container')
-    + view('web3', 'cruxWallet', 'CRUX_WEB3', 'settings-wallet-page-index')
-    + view('leoAssistant', 'leoAssistant', 'CRUX_LEO_ASSISTANT',
-           'settings-crux-leo-assistant-page-index')
-    + view('cruxSync', 'cruxSync', 'CRUX_SYNC',
-           'settings-crux-sync-page-index'))
+           'cr-centered-card-container'))
 
   // Extensions has no route of its own to wait for, so it always renders.
   switcher.insertAdjacentHTML('beforeend',

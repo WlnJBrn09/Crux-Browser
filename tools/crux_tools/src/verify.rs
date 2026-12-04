@@ -237,7 +237,7 @@ fn keyboard_power_and_zen(ctx: &Ctx) -> Result<(), String> {
     c.add(assert_in("kNewTabPageShowBackgroundImage, false", &ntp_prefs, "ntp prefs"));
 
     let ntp_app = ctx.read("browser/resources/crux_new_tab_page_refresh/components/app.tsx")?;
-    for needle in ["zen-canvas", "shortcut-bar", "Ctrl+Space"] {
+    for needle in ["zen-canvas", "shortcut-bar", "Ctrl+Alt+Space"] {
         c.add(assert_in(needle, &ntp_app, "ntp app"));
     }
     for needle in ["LazyNewsFeed", "WidgetStack"] {

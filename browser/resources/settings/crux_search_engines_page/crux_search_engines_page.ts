@@ -54,8 +54,6 @@ class CruxSearchEnginesPage extends CruxSearchEnginesPageBase {
 
       // The default search provider pref, used to detect enforcement.
       defaultSearchProviderPref_: Object,
-
-      webDiscoveryEnabledPref_: Object,
     }
   }
 
@@ -65,8 +63,6 @@ class CruxSearchEnginesPage extends CruxSearchEnginesPageBase {
   private declare confirmationToastLabel_: string
   private declare defaultSearchProviderPref_:
     chrome.settingsPrivate.PrefObject|undefined
-  private declare webDiscoveryEnabledPref_:
-    chrome.settingsPrivate.PrefObject<boolean>|undefined
 
   browserProxy_ = CruxSearchEnginesPageBrowserProxyImpl.getInstance()
 
@@ -76,7 +72,6 @@ class CruxSearchEnginesPage extends CruxSearchEnginesPageBase {
     this.mirrorPrefs({
       'default_search_provider_data.template_url_data':
         'defaultSearchProviderPref_',
-      'crux.web_discovery_enabled': 'webDiscoveryEnabledPref_',
     })
   }
 
@@ -128,10 +123,6 @@ class CruxSearchEnginesPage extends CruxSearchEnginesPageBase {
   private isPrefManaged_(pref: chrome.settingsPrivate.PrefObject|undefined) {
     return !!pref &&
         pref.enforcement === chrome.settingsPrivate.Enforcement.ENFORCED
-  }
-
-  private isWebDiscoveryNativeEnabled_() {
-    return loadTimeData.getBoolean('isWebDiscoveryNativeEnabled');
   }
 
   private computeDefaultPrivateSearchEngine_() {

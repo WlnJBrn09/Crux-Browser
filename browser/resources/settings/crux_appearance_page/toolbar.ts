@@ -13,10 +13,6 @@ import { getTemplate } from './toolbar.html.js'
 import {Route, RouteObserverMixin, Router} from '../router.js';
 import {routes} from '../route.js';
 
-// <if expr="enable_crux_wallet">
-import { CruxWalletBrowserProxy, CruxWalletBrowserProxyImpl } from '../crux_wallet_page/crux_wallet_browser_proxy.js';
-// </if>
-
 
 import '../settings_shared.css.js'
 import '../settings_vars.css.js'
@@ -119,19 +115,6 @@ class SettingsCruxAppearanceToolbarElement extends SettingsCruxAppearanceToolbar
     return homepageValue || this.i18n('customWebAddress');
   }
 
-  private isCruxRewardsSupported_() {
-    return loadTimeData.getBoolean('isCruxRewardsSupported')
-  }
-
-  private showCruxVPNOption_() {
-    return loadTimeData.getBoolean('isCruxVPNEnabled')
-  }
-
-  // <if expr="enable_ai_chat">
-  private showLeoAssistant_() {
-    return loadTimeData.getBoolean('isLeoAssistantAllowed')
-  }
-  // </if>
 
   private showCommandsInOmnibox_() {
     return loadTimeData.getBoolean('showCommandsInOmnibox')

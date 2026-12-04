@@ -19,14 +19,4 @@
     id="newTab"
     in-search-mode="[[inSearchMode_]]">
   </settings-crux-new-tab-page>
-
-  <settings-manage-profile slot="view" id="manageProfile"
-      data-parent-view-id="parent">
-  </settings-manage-profile>
-
-  <template is="dom-if" if="[[isCruxAccountEnabled_]]">
-    <settings-crux-account-page slot="view" id="cruxAccount"
-        data-parent-view-id="parent">
-    </settings-crux-account-page>
-  </template>
 </cr-view-manager>

@@ -61,10 +61,6 @@ generate_grd("build_grd") {
   grd_prefix = "crux_settings"
   out_grd = "$target_gen_dir/${grd_prefix}_resources.grd"
   input_files = [
-    "crux_sync_page/device_computer.svg",
-    "crux_sync_page/device_mobile.svg",
-    "crux_sync_page/qr_scanning.svg",
-    "crux_sync_page/start_icon.svg",
     "images/cookies_banner.svg",
     "images/cookies_banner_dark.svg",
     "images/permissions_banner.svg",
@@ -78,13 +74,6 @@ generate_grd("build_grd") {
   grdp_files = []
 
   deps = [ ":preprocess" ]
-
-  if (enable_email_aliases) {
-    grdp_files +=
-        [ "$root_gen_dir/crux/web-ui-email_aliases/email_aliases.grdp" ]
-
-    deps += [ "//crux/components/email_aliases/resources:email_aliases_ui" ]
-  }
 
   if (!is_android) {
     grdp_files += [ "$root_gen_dir/crux/web-ui-commands/commands.grdp" ]
@@ -127,19 +116,4 @@ preprocess_if_expr("preprocess") {
 
   in_files = crux_settings_local_ts_files + crux_settings_local_html_files +
              crux_settings_local_css_files
-}
-
-# The Crux Account rows are shared with the Crux Account WebUI, so they live
-# in //crux/components/crux_account/resources. build_webui() only accepts
-# ts_files/css_files relative to its own in_folder, so preprocess them out of
-# their own directory into the same preprocessed/ folder the rest of the
-# Settings sources land in, and list them (by their flat names) in
-# crux_account_settings_{ts,css}_files so Chromium's build_webui() picks them
-# up while skipping the preprocessing they have already had here.
-preprocess_if_expr("preprocess_crux_account") {
-  in_folder = "//crux/components/crux_account/resources"
-  out_folder =
-      "$root_gen_dir/chrome/browser/resources/settings/$preprocess_folder"
-
-  in_files = crux_account_settings_ts_files + crux_account_settings_css_files
 }

@@ -96,7 +96,7 @@ immediately.
   sponsored backgrounds). All UI text goes through GRDP localization
   (`crux_settings_strings.grdp` and `crux_new_tab_page_strings.grdp`).
 - **Keyboard Accelerators:**
-  - `Ctrl+Space` — Command Palette (`IDC_COMMANDER`)
+  - `Ctrl+Alt+Space` — Command Palette (`IDC_COMMANDER`)
   - `Ctrl+L` — Focus URL bar
   - `Ctrl+Alt+T` — Split View (`IDC_NEW_SPLIT_TAB`)
   - `Ctrl+Alt+V` — Toggle Vertical Tab Rail (`IDC_TOGGLE_VERTICAL_TABS_EXPANDED`)
@@ -109,10 +109,15 @@ Spec: [`CRUXMOUSE.md`](CRUXMOUSE.md). Settings: `crux://settings/cruxMouse`.
 
 | Keys | Action |
 | --- | --- |
-| `Ctrl+Alt+Arrows` | Move the real cursor (diagonals normalized, accelerates while held) |
-| `Ctrl+Alt+Space` | Left press/release; double-tap double-clicks |
-| `Ctrl+Alt+Shift+Space` | Right-click |
-| `Ctrl+Alt+Space` + arrows | Drag; releasing `Space`, `Ctrl` or `Alt`, `Esc`, focus loss or the pointer leaving drops at once |
+| `Ctrl+Arrows` | Move the real cursor (diagonals normalized, accelerates while held) |
+| `Ctrl+Space` | Left press/release; double-tap double-clicks |
+| `Ctrl+Shift+Space` | Right-click |
+| `Ctrl+Space` + arrows | Drag; releasing `Space` or `Ctrl`, pressing `Alt` or `Esc`, focus loss or the pointer leaving drops at once |
+
+Moved aside for Crux Mouse: what `Ctrl+Arrows` did before (word jumps, and
+word selection with `Shift`, in text; paragraph moves; tab reordering) is on
+`Ctrl+Alt+Arrows`, which Crux Mouse hands on as `Ctrl+Arrows`. The Command
+Palette moved from `Ctrl+Space` to `Ctrl+Alt+Space`.
 
 Holding plain `Up`/`Down` on a page ramps the scroll step from
 `crux.scroll.arrow_base_speed` to `crux.scroll.arrow_max_speed`; text fields,

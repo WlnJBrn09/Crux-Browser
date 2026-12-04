@@ -109,6 +109,10 @@ struct Modifiers {
   bool shift = false;
 };
 
+// The Crux Mouse chord is Ctrl without Alt. Ctrl+Alt+Arrows are handed on as
+// plain Ctrl+Arrows (word jumps, tab reordering), so Alt is never part of it.
+bool IsChord(const Modifiers& modifiers);
+
 // What the controller must do in response to an input.
 struct KeyResult {
   // Stop the key event from reaching web content, accelerators and widgets.

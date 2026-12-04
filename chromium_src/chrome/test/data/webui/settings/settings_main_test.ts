@@ -5,209 +5,61 @@
 
 import './settings_main_test-chromium.js'
 
-import {loadTimeData} from 'chrome://settings/settings.js'
-import {
-  assertDeepEquals,
-  assertEquals,
-  assertFalse,
-  assertTrue,
-} from 'chrome://webui-test/chai_assert.js'
+import {routes} from 'chrome://settings/settings.js'
+import {assertDeepEquals, assertEquals, assertTrue} from 'chrome://webui-test/chai_assert.js'
 import {microtasksFinished} from 'chrome://webui-test/test_util.js'
 
-// The parts of the Crux Origin elements the tests reach into.
-interface OriginHandler {
-  refreshPurchaseState(): Promise<{isPurchased: boolean}>
-  getNeedsRestart(): Promise<{needsRestart: boolean}>
-  getPolicyValue(key: string): Promise<{value: boolean|null}>
-  setPolicyValue(key: string, value: boolean): Promise<{success: boolean}>
-}
+// The Profiles page is Crux's own element, so nothing upstream exercises it.
+suite('CruxProfilesPage', () => {
+  let page: HTMLElement
+  let sent: string[]
+  const originalSend = chrome.send
 
-interface OriginToggle extends HTMLElement {
-  policyKey: string
-  inverted: boolean
-  checked: boolean
-  cruxOriginHandler_: OriginHandler
-  loadPolicyValue_(): Promise<void>
-}
-
-interface OriginPage extends HTMLElement {
-  cruxOriginHandler_: OriginHandler
-  updateComplete: Promise<boolean>
-  onResetToDefaultsClick_(): Promise<void>
-}
-
-class TestOriginHandler implements OriginHandler {
-  isPurchased = true
-  needsRestart = false
-  policyValues = new Map<string, boolean>()
-  setCalls: Array<{key: string, value: boolean}> = []
-
-  refreshPurchaseState() {
-    return Promise.resolve({isPurchased: this.isPurchased})
-  }
-
-  getNeedsRestart() {
-    return Promise.resolve({needsRestart: this.needsRestart})
-  }
-
-  getPolicyValue(key: string) {
-    return Promise.resolve({value: this.policyValues.get(key) ?? null})
-  }
-
-  setPolicyValue(key: string, value: boolean) {
-    this.setCalls.push({key, value})
-    this.policyValues.set(key, value)
-    return Promise.resolve({success: true})
-  }
-}
-
-// The Crux Origin page is Crux's own Lit element, so nothing upstream
-// exercises it.
-suite('CruxOriginPage', () => {
-  let page: OriginPage
-  let handler: TestOriginHandler
-
-  async function createPage() {
+  setup(async () => {
+    sent = []
+    chrome.send = (message: string, args?: unknown[]) => {
+      if (message === 'openProfilePicker' || message === 'addProfile') {
+        sent.push(message)
+        return
+      }
+      originalSend(message, args)
+    }
     document.body.replaceChildren()
-    page = document.createElement('settings-crux-origin-page') as unknown as
-        OriginPage
-    // The element binds the real handler when it is constructed.
-    page.cruxOriginHandler_ = handler
+    page = document.createElement('settings-crux-profiles-page')
     document.body.appendChild(page)
-    await settled()
-  }
-
-  // Let the handler's promises resolve and the page render.
-  async function settled() {
     await microtasksFinished()
-    await page.updateComplete
-    await microtasksFinished()
+  })
+
+  teardown(() => {
+    chrome.send = originalSend
+  })
+
+  function query(selector: string): HTMLElement {
+    const element = page.shadowRoot!.querySelector<HTMLElement>(selector)
+    assertTrue(!!element, `couldn't find ${selector}`)
+    return element
   }
 
-  function getToggles(): OriginToggle[] {
-    return Array.from(page.shadowRoot!.querySelectorAll<OriginToggle>(
-        'origin-toggle-button'))
-  }
-
-  function getToggle(id: string): OriginToggle {
-    const toggle = page.shadowRoot!.querySelector<OriginToggle>(`#${id}`)
-    assertTrue(!!toggle, `couldn't find #${id}`)
-    return toggle
-  }
-
-  setup(() => {
-    handler = new TestOriginHandler()
-    // Branded builds are always purchased, without asking the handler.
-    loadTimeData.overrideValues({isCruxOriginBrandedBuild: true})
+  test('the profile rows open the profile picker', () => {
+    query('#addProfile').click()
+    query('#switchProfile').click()
+    assertDeepEquals(['addProfile', 'openProfilePicker'], sent)
   })
 
-  test('the toggles are bound to their policies', async () => {
-    await createPage()
-
-    const p3a = getToggle('toggleP3AButton')
-    assertEquals('CruxP3AEnabled', p3a.policyKey)
-    assertFalse(p3a.inverted)
-
-    const stats = getToggle('toggleStatsReportingButton')
-    assertEquals('CruxStatsPingEnabled', stats.policyKey)
-    assertFalse(stats.inverted)
-
-    // <if expr="enable_crux_rewards">
-    // The policy disables Rewards, so the toggle is inverted.
-    const rewards = getToggle('toggleRewardsButton')
-    assertEquals('CruxRewardsDisabled', rewards.policyKey)
-    assertTrue(rewards.inverted)
-    // </if>
-
-    // <if expr="enable_ai_chat">
-    assertEquals('CruxAIChatEnabled', getToggle('toggleLeoAiButton').policyKey)
-    // </if>
-  })
-
-  test('every toggle names a policy', async () => {
-    await createPage()
-    const toggles = getToggles()
-    assertTrue(toggles.length > 0)
-    for (const toggle of toggles) {
-      assertTrue(!!toggle.policyKey, `#${toggle.id} has no policy`)
+  test('the people page only offers local rows', () => {
+    const people = query('settings-people-page').shadowRoot!
+    assertTrue(!!people.querySelector('#edit-profile'))
+    assertTrue(!!people.querySelector('#importDataDialogTrigger'))
+    for (const id of ['sync-setup', 'google-services', 'account-subpage-row',
+                      'manage-google-account']) {
+      assertEquals(null, people.querySelector(`#${id}`), id)
     }
   })
 
-  test('the onboarding is shown instead when not purchased', async () => {
-    loadTimeData.overrideValues({isCruxOriginBrandedBuild: false})
-    handler.isPurchased = false
-    await createPage()
-
-    assertTrue(
-        !!page.shadowRoot!.querySelector('settings-crux-origin-onboarding'))
-    assertEquals(0, getToggles().length)
-  })
-
-  test('the toggles are shown once purchased', async () => {
-    loadTimeData.overrideValues({isCruxOriginBrandedBuild: false})
-    handler.isPurchased = true
-    await createPage()
-
-    assertEquals(
-        null,
-        page.shadowRoot!.querySelector('settings-crux-origin-onboarding'))
-    assertTrue(getToggles().length > 0)
-  })
-
-  test('the restart notice is only shown when a restart is needed',
-       async () => {
-         await createPage()
-         assertEquals(null, page.shadowRoot!.querySelector('#needsRestart'))
-
-         handler.needsRestart = true
-         await createPage()
-         assertTrue(!!page.shadowRoot!.querySelector('#needsRestart'))
-         assertTrue(!!page.shadowRoot!.querySelector('#restartButton'))
-       })
-
-  test('reset to defaults turns off the enabled toggles', async () => {
-    await createPage()
-
-    // Reload the toggles from the test handler, so their state is known.
-    // Non-inverted policies are on when true, inverted ones when false.
-    handler.policyValues.set('CruxP3AEnabled', true)
-    handler.policyValues.set('CruxStatsPingEnabled', false)
-    // <if expr="enable_crux_rewards">
-    handler.policyValues.set('CruxRewardsDisabled', false)
-    // </if>
-    for (const toggle of getToggles()) {
-      toggle.cruxOriginHandler_ = handler
-      await toggle.loadPolicyValue_()
-    }
-    await settled()
-    assertTrue(getToggle('toggleP3AButton').checked)
-    assertFalse(getToggle('toggleStatsReportingButton').checked)
-
-    handler.setCalls = []
-    await page.onResetToDefaultsClick_()
-
-    // Enabled toggles are turned off, accounting for inversion.
-    const expected = [{key: 'CruxP3AEnabled', value: false}]
-    // <if expr="enable_crux_rewards">
-    expected.push({key: 'CruxRewardsDisabled', value: true})
-    // </if>
-    for (const call of expected) {
-      assertTrue(
-          handler.setCalls.some(
-              (c) => c.key === call.key && c.value === call.value),
-          `expected ${JSON.stringify(call)}`)
-    }
-
-    // Toggles that were already off are left alone.
-    assertFalse(
-        handler.setCalls.some((c) => c.key === 'CruxStatsPingEnabled'))
-
-    // Nothing is turned on.
-    const inverted = new Set(
-        getToggles().filter((t) => t.inverted).map((t) => t.policyKey))
-    for (const call of handler.setCalls) {
-      assertEquals(inverted.has(call.key), call.value, call.key)
-    }
-    assertDeepEquals(false, handler.policyValues.get('CruxP3AEnabled'))
+  test('profile routes live under Profiles', () => {
+    assertEquals(routes.PROFILES, routes.MANAGE_PROFILE.parent)
+    assertEquals(routes.PROFILES, routes.IMPORT_DATA.parent)
+    // The new tab settings are a view of the Start page.
+    assertEquals(routes.GET_STARTED, routes.CRUX_NEW_TAB.parent)
   })
 })

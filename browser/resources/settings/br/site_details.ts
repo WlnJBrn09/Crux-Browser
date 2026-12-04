@@ -81,75 +81,7 @@ RegisterPolymerTemplateModifications({
         }
         curChild++
       }
-      // <if expr="enable_ai_chat">
-      // AI Chat feature
-      const isOpenAIChatFromCruxSearchEnabled =
-        loadTimeData.getBoolean('isOpenAIChatFromCruxSearchEnabled')
-      if (isOpenAIChatFromCruxSearchEnabled) {
-        insertBefore(firstPermissionItem, html`<site-details-permission
-             category="[[contentSettingsTypesEnum_.CRUX_OPEN_AI_CHAT]]"
-             icon="user">
-           </site-details-permission>`)
-        const cruxAIChatSettings = templateContent.querySelector(
-          `div.list-frame > site-details-permission:nth-child(${curChild})`)
-        if (!cruxAIChatSettings) {
-          console.error('[Settings] Couldn\'t find Crux AI chat settings')
-        } else {
-          cruxAIChatSettings.setAttribute(
-            'label', loadTimeData.getString('siteSettingsCruxOpenAIChat'))
-        }
-        curChild++
-      }
-      // </if>
 
-      // <if expr="enable_crux_wallet">
-      const isCardanoDappSupportFeatureEnabled =
-          loadTimeData.getBoolean('isCardanoDappSupportFeatureEnabled')
-      const isCruxWalletAllowed =
-          loadTimeData.getBoolean('isCruxWalletAllowed')
-      if (isCruxWalletAllowed) {
-        insertBefore(firstPermissionItem, html`<site-details-permission
-             category="[[contentSettingsTypesEnum_.ETHEREUM]]"
-             icon="ethereum-on">
-           </site-details-permission>`)
-        const ethereumSettings = templateContent.querySelector(
-          `div.list-frame > site-details-permission:nth-child(${curChild})`)
-        if (!ethereumSettings) {
-          console.error('[Settings] Couldn\'t find Ethereum settings')
-        } else {
-          ethereumSettings.setAttribute(
-            'label', loadTimeData.getString('siteSettingsEthereum'))
-        }
-        curChild++
-        insertBefore(firstPermissionItem, html`<site-details-permission
-             category="[[contentSettingsTypesEnum_.SOLANA]]"
-             icon="solana-on">
-           </site-details-permission>`)
-        const solanaSettings = templateContent.querySelector(
-          `div.list-frame > site-details-permission:nth-child(${curChild})`)
-        if (!solanaSettings) {
-          console.error('[Settings] Couldn\'t find Solana settings')
-        } else {
-          solanaSettings.setAttribute(
-            'label', loadTimeData.getString('siteSettingsSolana'))
-        }
-        if (isCardanoDappSupportFeatureEnabled) {
-          curChild++
-          insertBefore(firstPermissionItem, html`<site-details-permission
-               category="[[contentSettingsTypesEnum_.CARDANO]]"
-               icon="cardano-on">
-             </site-details-permission>`)
-          const cardanoSettings = templateContent.querySelector(
-            `div.list-frame > site-details-permission:nth-child(${curChild})`)
-          if (!cardanoSettings) {
-            console.error('[Settings] Couldn\'t find Cardano settings')
-          } else {
-            cardanoSettings.setAttribute(
-              'label', loadTimeData.getString('siteSettingsCardano'))
-          }
-        }
-      }
-      // </if>
 
       const adPersonalization =
         templateContent.querySelector('#adPersonalization')

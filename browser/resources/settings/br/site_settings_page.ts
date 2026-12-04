@@ -126,63 +126,6 @@ RegisterPolymerComponentReplacement(
               lists.permissionsAdvanced.splice(currentIndex, 0,
                 googleSignInItem)
             }
-            // <if expr="enable_ai_chat">
-            const isOpenAIChatFromCruxSearchEnabled =
-              loadTimeData.getBoolean('isOpenAIChatFromCruxSearchEnabled')
-            if (isOpenAIChatFromCruxSearchEnabled) {
-              currentIndex++
-              const AIChatItem = {
-                route: routes.SITE_SETTINGS_CRUX_OPEN_AI_CHAT,
-                id: ContentSettingsTypes.CRUX_OPEN_AI_CHAT,
-                label: 'siteSettingsCruxOpenAIChat',
-                icon: 'leo-chat',
-                enabledLabel: 'siteSettingsCruxOpenAIChatAsk',
-                disabledLabel: 'siteSettingsCruxOpenAIChatBlock'
-              }
-              lists.permissionsAdvanced.splice(currentIndex, 0,
-                AIChatItem)
-            }
-            // </if>
-            // <if expr="enable_crux_wallet">
-            const isCardanoDappSupportFeatureEnabled =
-              loadTimeData.getBoolean('isCardanoDappSupportFeatureEnabled')
-            const isCruxWalletAllowed =
-              loadTimeData.getBoolean('isCruxWalletAllowed')
-            if (isCruxWalletAllowed) {
-              currentIndex++
-              const ethereumItem = {
-                route: routes.SITE_SETTINGS_ETHEREUM,
-                id: ContentSettingsTypes.ETHEREUM,
-                label: 'siteSettingsEthereum',
-                icon: 'ethereum-on',
-                enabledLabel: 'siteSettingsEthereumAsk',
-                disabledLabel: 'siteSettingsEthereumBlock'
-              }
-              lists.permissionsAdvanced.splice(currentIndex, 0, ethereumItem)
-              currentIndex++
-              const solanaItem = {
-                route: routes.SITE_SETTINGS_SOLANA,
-                id: ContentSettingsTypes.SOLANA,
-                label: 'siteSettingsSolana',
-                icon: 'solana-on',
-                enabledLabel: 'siteSettingsSolanaAsk',
-                disabledLabel: 'siteSettingsSolanaBlock'
-              }
-              lists.permissionsAdvanced.splice(currentIndex, 0, solanaItem)
-              if (isCardanoDappSupportFeatureEnabled) {
-                currentIndex++
-                const cardanoItem = {
-                  route: routes.SITE_SETTINGS_CARDANO,
-                  id: ContentSettingsTypes.CARDANO,
-                  label: 'siteSettingsCardano',
-                  icon: 'cardano-on',
-                  enabledLabel: 'siteSettingsCardanoAsk',
-                  disabledLabel: 'siteSettingsCardanoBlock'
-                }
-                lists.permissionsAdvanced.splice(currentIndex, 0, cardanoItem)
-              }
-            }
-            // </if>
           }
         }
         ;(lists as unknown as {shieldsBasic: unknown[]}).shieldsBasic = [

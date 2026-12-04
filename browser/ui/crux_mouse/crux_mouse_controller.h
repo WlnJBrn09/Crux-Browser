@@ -74,7 +74,7 @@ class CruxMouseController : public ui::EventHandler {
   // Warps `cursor_` by `step`, clamped to the family's surfaces.
   void MoveBy(const gfx::Vector2d& step, const ui::CruxPointerState& state);
   void CancelGesture();
-  // Ctrl or Alt is no longer held (seen in any event's modifier flags, which
+  // Ctrl is no longer held or Alt joined it (seen in any event's modifier flags, which
   // also covers modifier changes that arrive without a key release).
   void OnChordLost();
   bool GestureActive() const;

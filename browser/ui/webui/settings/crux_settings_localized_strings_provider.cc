@@ -15,7 +15,6 @@
 #include "crux/browser/ui/webui/crux_settings_ui.h"
 #include "crux/browser/ui/webui/settings/crux_privacy_handler.h"
 #include "crux/components/ai_chat/core/common/buildflags/buildflags.h"
-#include "crux/components/crux_account/features.h"
 #include "crux/components/crux_news/common/buildflags/buildflags.h"
 #include "crux/components/crux_rewards/core/pref_names.h"
 #include "crux/components/crux_shields/core/browser/crux_shields_locale_utils.h"
@@ -30,7 +29,6 @@
 #include "crux/components/constants/url_constants.h"
 #include "crux/components/constants/webui_url_constants.h"
 #include "crux/components/containers/buildflags/buildflags.h"
-#include "crux/components/email_aliases/buildflags/buildflags.h"
 #include "crux/components/extension_malware_blocklist/common/features.h"
 #include "crux/components/local_ai/buildflags/buildflags.h"
 #include "crux/components/playlist/core/common/buildflags/buildflags.h"
@@ -96,10 +94,6 @@
 #include "crux/components/crux_wayback_machine/features.h"
 #endif
 
-#if BUILDFLAG(ENABLE_EMAIL_ALIASES)
-#include "crux/components/email_aliases/features.h"
-#endif
-
 #if BUILDFLAG(ENABLE_PLAYLIST)
 #include "crux/components/playlist/core/common/features.h"
 #endif
@@ -116,10 +110,10 @@ constexpr char16_t kWebRTCLearnMoreURL[] =
     u"https://support.brave.app/hc/en-us/articles/"
     u"360017989132-How-do-I-change-my-Privacy-Settings-#webrtc";
 constexpr char16_t kCruxBuildInstructionsUrl[] =
-    u"https://github.com/brave/brave-browser/wiki";
+    u"https://github.com/WlnJBrn09/Crux-Browser";
 constexpr char16_t kCruxLicenseUrl[] = u"https://mozilla.org/MPL/2.0/";
 constexpr char16_t kCruxReleaseTagPrefix[] =
-    u"https://github.com/brave/brave-browser/releases/tag/v";
+    u"https://github.com/WlnJBrn09/Crux-Browser/releases/tag/v";
 #if BUILDFLAG(ENABLE_CONTAINERS)
 constexpr char16_t kContainersLearnMoreURL[] =
     u"https://support.brave.app/hc/en-us/articles/39077103885325";
@@ -136,8 +130,6 @@ constexpr char16_t kUnstoppableDomainsLearnMoreURL[] =
     u"Resolve-Methods-for-Unstoppable-Domains";
 constexpr char16_t kEnsOffchainLookupLearnMoreURL[] =
     u"https://github.com/brave/brave-browser/wiki/ENS-offchain-lookup";
-constexpr char16_t kCruxSyncGuideUrl[] =
-    u"https://support.brave.app/hc/en-us/articles/360047642371-Sync-FAQ";
 constexpr char16_t kDeAmpLearnMoreUrl[] =
     u"https://support.brave.app/hc/en-us/articles/8611298579981";
 constexpr char16_t kDebounceLearnMoreUrl[] =
@@ -183,9 +175,6 @@ constexpr char16_t kSponsoredAdsLearnMoreURL[] =
 constexpr char16_t kExtensionsV2LearnMoreURL[] =
     u"https://brave.com/blog/brave-shields-manifest-v3/";
 
-constexpr char16_t kCruxAccountLearnMoreURL[] =
-    u"https://support.brave.app/hc/en-us/articles/45530506862349";
-
 void CruxAddCommonStrings(content::WebUIDataSource* html_source,
                            Profile* profile) {
   webui::LocalizedString localized_strings[] = {
@@ -227,9 +216,20 @@ void CruxAddCommonStrings(content::WebUIDataSource* html_source,
       {"siteSettingsCruxOpenAIChatBlock",
        IDS_SETTINGS_SITE_SETTINGS_CRUX_OPEN_AI_CHAT_BLOCK},
 
-      {"cruxGetStartedTitle", IDS_SETTINGS_CRUX_GET_STARTED_TITLE},
-      {"cruxCustomizeCruxTitle", IDS_SETTINGS_CRUX_CUSTOMIZE_CRUX_TITLE},
-      {"cruxOriginTitle", IDS_SETTINGS_CRUX_ORIGIN_TITLE},
+      {"cruxStartPageTitle", IDS_SETTINGS_CRUX_START_PAGE_TITLE},
+      {"cruxProfilesTitle", IDS_SETTINGS_CRUX_PROFILES_TITLE},
+      {"cruxProfilesDescription", IDS_SETTINGS_CRUX_PROFILES_DESCRIPTION},
+      {"cruxProfilesAdd", IDS_SETTINGS_CRUX_PROFILES_ADD},
+      {"cruxProfilesAddSubLabel", IDS_SETTINGS_CRUX_PROFILES_ADD_SUB_LABEL},
+      {"cruxProfilesManage", IDS_SETTINGS_CRUX_PROFILES_MANAGE},
+      {"cruxProfilesManageSubLabel",
+       IDS_SETTINGS_CRUX_PROFILES_MANAGE_SUB_LABEL},
+      {"cruxWalletTitle", IDS_SETTINGS_CRUX_WALLET_TITLE},
+      {"cruxWalletSubtitle", IDS_SETTINGS_CRUX_WALLET_SUBTITLE},
+      {"cruxMenuGroupYou", IDS_SETTINGS_CRUX_MENU_GROUP_YOU},
+      {"cruxMenuGroupBrowsing", IDS_SETTINGS_CRUX_MENU_GROUP_BROWSING},
+      {"cruxMenuGroupPrivacy", IDS_SETTINGS_CRUX_MENU_GROUP_PRIVACY},
+      {"cruxMenuGroupGeneral", IDS_SETTINGS_CRUX_MENU_GROUP_GENERAL},
       {"cruxMouseTitle", IDS_SETTINGS_CRUX_MOUSE_TITLE},
       {"cruxMouseEnabledLabel", IDS_SETTINGS_CRUX_MOUSE_ENABLED_LABEL},
       {"cruxMouseEnabledSubLabel", IDS_SETTINGS_CRUX_MOUSE_ENABLED_SUB_LABEL},
@@ -249,65 +249,11 @@ void CruxAddCommonStrings(content::WebUIDataSource* html_source,
       {"cruxArrowScrollSubLabel", IDS_SETTINGS_CRUX_ARROW_SCROLL_SUB_LABEL},
       {"cruxArrowScrollBaseLabel", IDS_SETTINGS_CRUX_ARROW_SCROLL_BASE_LABEL},
       {"cruxArrowScrollMaxLabel", IDS_SETTINGS_CRUX_ARROW_SCROLL_MAX_LABEL},
-      {"cruxOriginSectionAdsTitle",
-       IDS_SETTINGS_CRUX_ORIGIN_ADS_SECTION_TITLE},
-      {"cruxOriginRewardsToggleTitle",
-       IDS_SETTINGS_CRUX_ORIGIN_REWARDS_TOGGLE_TITLE},
-      {"cruxOriginSectionAnalyticsTitle",
-       IDS_SETTINGS_CRUX_ORIGIN_ANALYTICS_SECTION_TITLE},
-      {"cruxOriginSectionFeaturesTitle",
-       IDS_SETTINGS_CRUX_ORIGIN_FEATURES_SECTION_TITLE},
-      {"cruxOriginLeoAiToggleTitle",
-       IDS_SETTINGS_CRUX_ORIGIN_LEO_AI_TOGGLE_TITLE},
-      {"cruxOriginLocalAiToggleTitle",
-       IDS_SETTINGS_CRUX_ORIGIN_LOCAL_AI_TOGGLE_TITLE},
-      {"cruxOriginNewsToggleTitle",
-       IDS_SETTINGS_CRUX_ORIGIN_NEWS_TOGGLE_TITLE},
-      {"cruxOriginTalkToggleTitle",
-       IDS_SETTINGS_CRUX_ORIGIN_TALK_TOGGLE_TITLE},
-      {"cruxOriginWaybackMachineToggleTitle",
-       IDS_SETTINGS_CRUX_ORIGIN_WAYBACK_MACHINE_TOGGLE_TITLE},
-      {"cruxOriginSpeedReaderToggleTitle",
-       IDS_SETTINGS_CRUX_ORIGIN_SPEED_READER_TOGGLE_TITLE},
-      {"cruxOriginPlaylistToggleTitle",
-       IDS_SETTINGS_CRUX_ORIGIN_PLAYLIST_TOGGLE_TITLE},
-      {"cruxEmailAliasesToggleTitle",
-       IDS_SETTINGS_CRUX_ORIGIN_EMAIL_ALIASES_TOGGLE_TITLE},
 #if BUILDFLAG(ENABLE_PSST)
       {"cruxPsstToggleTitle", IDS_SETTINGS_CRUX_ORIGIN_PSST_TOGGLE_TITLE},
       {"cruxPsstToggleSubLabel", IDS_SETTINGS_PSST_SUB_LABEL},
 #endif
-      {"cruxOriginWebDiscoveryProjectToggleTitle",
-       IDS_SETTINGS_CRUX_ORIGIN_WEB_DISCOVERY_PROJECT_TOGGLE_TITLE},
       {"cruxOriginP3AToggleTitle", IDS_SETTINGS_CRUX_ORIGIN_P3A_TOGGLE_TITLE},
-      {"cruxOriginStatsReportingToggleTitle",
-       IDS_SETTINGS_CRUX_ORIGIN_STATS_REPORTING_TOGGLE_TITLE},
-      {"cruxOriginTorWindowsToggleTitle",
-       IDS_SETTINGS_CRUX_ORIGIN_TOR_WINDOWS_TOGGLE_TITLE},
-      {"cruxOriginVpnToggleTitle", IDS_SETTINGS_CRUX_ORIGIN_VPN_TOGGLE_TITLE},
-      {"cruxOriginWalletToggleTitle",
-       IDS_SETTINGS_CRUX_ORIGIN_WALLET_TOGGLE_TITLE},
-      {"cruxOriginCrossProfileSubLabel",
-       IDS_SETTINGS_CRUX_ORIGIN_CROSS_PROFILE_SUB_LABEL},
-      {"cruxOriginResetToDefaultsTitle",
-       IDS_SETTINGS_CRUX_ORIGIN_RESET_TO_DEFAULTS_TITLE},
-      {"cruxOriginRestartNotice", IDS_SETTINGS_CRUX_ORIGIN_RESTART_NOTICE},
-      {"cruxOriginOnboardingTitle",
-       IDS_SETTINGS_CRUX_ORIGIN_ONBOARDING_TITLE},
-      {"cruxOriginOnboardingHeadingTitle",
-       IDS_SETTINGS_CRUX_ORIGIN_ONBOARDING_HEADING_TITLE},
-      {"cruxOriginOnboardingDescription",
-       IDS_SETTINGS_CRUX_ORIGIN_ONBOARDING_DESCRIPTION},
-      {"cruxOriginOnboardingBuyNow",
-       IDS_SETTINGS_CRUX_ORIGIN_ONBOARDING_BUY_NOW},
-      {"cruxOriginOnboardingRestorePurchase",
-       IDS_SETTINGS_CRUX_ORIGIN_ONBOARDING_RESTORE_PURCHASE},
-      {"cruxOriginOnboardingLearnMore",
-       IDS_SETTINGS_CRUX_ORIGIN_ONBOARDING_LEARN_MORE},
-#if BUILDFLAG(IS_LINUX)
-      {"cruxOriginOnboardingProceedFree",
-       IDS_CRUX_ORIGIN_STARTUP_LINUX_FREE_BUTTON},
-#endif
       {"siteSettingsShields", IDS_SETTINGS_SITE_SETTINGS_SHIELDS},
       {"siteSettingsShieldsStatus", IDS_SETTINGS_SITE_SETTINGS_SHIELDS_STATUS},
       {"siteSettingsShieldsUp", IDS_SETTINGS_SITE_SETTINGS_SHIELDS_UP},
@@ -517,10 +463,6 @@ void CruxAddCommonStrings(content::WebUIDataSource* html_source,
        IDS_SETTINGS_PRIVATE_PROFILE_SEARCH_ENGINE_TITLE},
       {"privateSearchEnginesConfirmationToastLabel",
        IDS_SETTINGS_PRIVATE_PROFILE_SEARCH_ENGINE_CHOICE_SETTINGS_CONFIRMATION_TOAST_LABEL},
-      {"searchEngineListCruxSearchDescription",
-       IDS_SETTINGS_SEARCH_ENGINE_LIST_CRUX_SEARCH_DESCRIPTION},
-      {"searchEngineListCruxSearchRecommended",
-       IDS_SETTINGS_SEARCH_ENGINE_LIST_CRUX_SEARCH_RECOMMENDED},
       {"blockAdsTrackersAggressive",
        IDS_SETTINGS_BLOCK_ADS_TRACKERS_AGGRESSIVE},
       {"blockAdsTrackersStandard", IDS_SETTINGS_BLOCK_ADS_TRACKERS_STANDARD},
@@ -585,91 +527,6 @@ void CruxAddCommonStrings(content::WebUIDataSource* html_source,
       {"windowsRecallDisabledSubLabel",
        IDS_SETTINGS_WINDOWS_RECALL_DISABLED_SUBLABEL},
 #endif
-      {"cruxSync", IDS_SETTINGS_CRUX_SYNC_TITLE},
-      {"cruxSyncSetupActionLabel", IDS_SETTINGS_CRUX_SYNC_SETUP_ACTION_LABEL},
-      {"cruxSyncSetupTitle", IDS_SETTINGS_CRUX_SYNC_SETUP_TITLE},
-      {"cruxSyncSetupSubtitle", IDS_SETTINGS_CRUX_SYNC_SETUP_SUBTITLE},
-      {"cruxSyncManageActionLabel",
-       IDS_SETTINGS_CRUX_SYNC_MANAGE_ACTION_LABEL},
-      {"cruxSyncCouldNotSyncActionLabel",
-       IDS_SETTINGS_CRUX_SYNC_COULD_NOT_SYNC_ACTION_LABEL},
-      {"cruxSyncWordCount", IDS_SETTINGS_CRUX_SYNC_WORD_COUNT},
-      {"cruxSyncCopied", IDS_SETTINGS_CRUX_SYNC_COPIED_TEXT},
-      {"cruxSyncQRCodeAlt", IDS_SETTINGS_CRUX_SYNC_QR_IMAGE_ALT},
-      {"cruxSyncQRError", IDS_SETTINGS_CRUX_SYNC_QR_ERROR},
-      {"cruxSyncManagerTitle", IDS_SETTINGS_CRUX_SYNC_MANAGER_TITLE},
-      {"cruxSyncSettingsTitle", IDS_SETTINGS_CRUX_SYNC_SETTINGS_TITLE},
-      {"cruxSyncSettingsSubtitle", IDS_SETTINGS_CRUX_SYNC_SETTINGS_SUBTITLE},
-      {"cruxSyncDeviceListTitle", IDS_SETTINGS_CRUX_SYNC_DEVICE_LIST_TITLE},
-      {"cruxSyncDeviceListSubtitle",
-       IDS_SETTINGS_CRUX_SYNC_DEVICE_LIST_SUBTITLE},
-      {"cruxSyncDeviceListNameColumn",
-       IDS_SETTINGS_CRUX_SYNC_DEVICE_LIST_NAME_COLUMN},
-      {"cruxSyncDeviceListNameThisDevice",
-       IDS_SETTINGS_CRUX_SYNC_DEVICE_LIST_NAME_THIS_DEVICE},
-      {"cruxSyncDeviceListLastActiveColumn",
-       IDS_SETTINGS_CRUX_SYNC_DEVICE_LIST_LAST_ACTIVE_COLUMN},
-      {"cruxSyncDeviceListRemoveColumn",
-       IDS_SETTINGS_CRUX_SYNC_DEVICE_LIST_REMOVE_COLUMN},
-      {"cruxSyncSetupTitle", IDS_CRUX_SYNC_SETUP_TITLE},
-      {"cruxSyncSetupDesc", IDS_CRUX_SYNC_SETUP_DESCRIPTION},
-      {"cruxSyncStartNewChain", IDS_CRUX_SYNC_START_NEW_CHAIN_BUTTON},
-      {"cruxSyncEnterCode", IDS_CRUX_SYNC_ENTER_CODE_BUTTON},
-      {"cruxSyncChooseDeviceMobileTitle",
-       IDS_CRUX_SYNC_CHOOSE_DEVICE_MOBILE_TITLE},
-      {"cruxSyncChooseDeviceComputerTitle",
-       IDS_CRUX_SYNC_CHOOSE_DEVICE_COMPUTER_TITLE},
-      {"cruxSyncScanCodeTitle", IDS_CRUX_SYNC_SCAN_CODE_TITLE},
-      {"cruxSyncScanCodeDesc1",
-       IDS_CRUX_SYNC_SCAN_CODE_DESCRIPTION_PARTIAL_1},
-      {"cruxSyncScanCodeDesc2",
-       IDS_CRUX_SYNC_SCAN_CODE_DESCRIPTION_PARTIAL_2},
-      {"cruxSyncScanCodeDesc3",
-       IDS_CRUX_SYNC_SCAN_CODE_DESCRIPTION_PARTIAL_3},
-      {"cruxSyncViewCodeTitle", IDS_CRUX_SYNC_VIEW_CODE_TITLE},
-      {"cruxSyncViewCodeDesc1",
-       IDS_CRUX_SYNC_VIEW_CODE_DESCRIPTION_PARTIAL_1},
-      {"cruxSyncViewCodeDesc2",
-       IDS_CRUX_SYNC_VIEW_CODE_DESCRIPTION_PARTIAL_2},
-      {"cruxSyncViewCodeDesc3",
-       IDS_CRUX_SYNC_VIEW_CODE_DESCRIPTION_PARTIAL_3},
-      {"cruxSyncCodeWarning", IDS_CRUX_SYNC_CODE_WARNING},
-      {"cruxSyncViewCodeQRCodeButton",
-       IDS_CRUX_SYNC_VIEW_CODE_QR_CODE_BUTTON},
-      {"cruxSyncEnterCodeTitle", IDS_CRUX_SYNC_ENTER_CODE_TITLE},
-      {"cruxSyncEnterCodeDesc", IDS_CRUX_SYNC_ENTER_CODE_DESCRIPTION},
-      {"cruxSyncViewCodeButton", IDS_CRUX_SYNC_VIEW_CODE_BUTTON},
-      {"cruxSyncAddDevice", IDS_CRUX_SYNC_ADD_DEVICE_BUTTON},
-      {"cruxSyncChooseDeviceTitle", IDS_CRUX_SYNC_CHOOSE_DEVICE_TITLE},
-      {"cruxSyncChooseDeviceDesc", IDS_CRUX_SYNC_CHOOSE_DEVICE_DESCRIPTION},
-      {"cruxSyncInvalidSyncCodeTitle", IDS_CRUX_SYNC_INVALID_SYNC_CODE_TITLE},
-      {"cruxSyncResetButton", IDS_CRUX_SYNC_RESET_BUTTON},
-      {"cruxSyncResetConfirmation", IDS_CRUX_SYNC_RESET_CONFIRMATION},
-      {"cruxSyncDeleteAccountButtonAndDialogTitle",
-       IDS_CRUX_DELETE_SYNC_ACCOUNT_BUTTON_AND_DIALOG_TITLE},
-      {"cruxSyncPermanentlyDeleteAccountButton",
-       IDS_CRUX_SYNC_PERMANENTLY_DELETE_ACCOUNT_BUTTON},
-      {"cruxSyncDeleteDeviceConfirmation",
-       IDS_CRUX_SYNC_DELETE_DEVICE_CONFIRMATION},
-      {"cruxSyncPermanentlyDeleteAccountInProgress",
-       IDS_CRUX_SYNC_PERMANENTLY_DELETE_ACCOUNT_IN_PROGRESS},
-      {"cruxSyncDeleteAccountDesc1",
-       IDS_CRUX_SYNC_DELETE_ACCOUNT_DESCRIPTION_PARTIAL_1},
-      {"cruxSyncDeleteAccountDesc2",
-       IDS_CRUX_SYNC_DELETE_ACCOUNT_DESCRIPTION_PARTIAL_2},
-      {"cruxSyncDeleteAccountDesc3",
-       IDS_CRUX_SYNC_DELETE_ACCOUNT_DESCRIPTION_PARTIAL_3},
-      {"cruxSyncFinalSecurityWarning",
-       IDS_CRUX_SYNC_FINAL_SECURITY_WARNING_TEXT},
-      {"cruxSyncPassphraseDecryptionErrorUnlockedSsMessage",
-       IDS_CRUX_SYNC_PASSPHRASE_DECRYPTION_SS_UNLOCKED_ERROR_MESSAGE},
-      {"cruxSyncLeaveAndRejoinTheChainButton",
-       IDS_CRUX_SYNC_LEAVE_AND_REJOIN_THE_CHAIN_BUTTON},
-      {"cruxDataCollection", IDS_CRUX_DATA_COLLECTION_SETTINGS_SECTION},
-      {"cruxWeb3", IDS_CRUX_WEB3_SETTINGS_SECTION},
-      {"cruxWeb3Domains", IDS_CRUX_WEB3_DOMAINS_SETTINGS_SECTION},
-      {"cruxTor", IDS_CRUX_TOR_SETTINGS_SECTION},
-      {"cruxWallet", IDS_CRUX_WALLET_SETTINGS_SECTION},
       {"cruxWaybackMachineLabel",
        IDS_SETTINGS_SHOW_CRUX_WAYBACK_MACHINE_PROMPT},
       {"cruxWaybackMachineAutoCheckLabel",
@@ -1397,31 +1254,6 @@ void CruxAddAboutStrings(content::WebUIDataSource* html_source,
   html_source->AddString("aboutProductLicense", license);
 }
 
-void CruxAddSyncStrings(content::WebUIDataSource* html_source) {
-  std::u16string passphraseDecryptionErrorMessage = l10n_util::GetStringFUTF16(
-      IDS_CRUX_SYNC_PASSPHRASE_DECRYPTION_ERROR_MESSAGE, kCruxSyncGuideUrl);
-  html_source->AddString("cruxSyncPassphraseDecryptionErrorMessage",
-                         passphraseDecryptionErrorMessage);
-}
-
-void CruxAddEmailAliasesStrings(content::WebUIDataSource* html_source) {
-#if BUILDFLAG(ENABLE_EMAIL_ALIASES)
-  if (!email_aliases::features::IsEmailAliasesEnabled()) {
-    return;
-  }
-  html_source->AddLocalizedStrings(webui::kEmailAliasesStrings);
-#endif
-}
-
-void CruxAddCruxAccountStrings(content::WebUIDataSource* html_source) {
-  if (crux_account::features::IsCruxAccountEnabled()) {
-    html_source->AddLocalizedStrings(webui::kCruxAccountSettingsStrings);
-    html_source->AddLocalizedStrings(webui::kCruxAccountSharedStrings);
-    html_source->AddString("cruxAccountLearnMoreURL",
-                           kCruxAccountLearnMoreURL);
-  }
-}
-
 }  // namespace
 
 void CruxAddLocalizedStrings(content::WebUIDataSource* html_source,
@@ -1430,9 +1262,6 @@ void CruxAddLocalizedStrings(content::WebUIDataSource* html_source,
   CruxAddResources(html_source, profile);
   CruxAddAboutStrings(html_source, profile);
   CruxPrivacyHandler::AddLoadTimeData(html_source, profile);
-  CruxAddSyncStrings(html_source);
-  CruxAddEmailAliasesStrings(html_source);
-  CruxAddCruxAccountStrings(html_source);
 
   // Load time data for crux://settings/extensions
   html_source->AddBoolean(

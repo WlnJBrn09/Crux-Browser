@@ -10,12 +10,18 @@ default. Settings: `crux://settings/cruxMouse`.
 
 | Keys | Action |
 | --- | --- |
-| `Ctrl+Alt+Arrows` | Move the cursor. Diagonals are normalized; speed ramps while held. |
-| `Ctrl+Alt+Space` | Left button press; release `Space` to release. Double-tap double-clicks. |
-| `Ctrl+Alt+Shift+Space` | Right-click (press + release). |
-| `Ctrl+Alt+Space` + arrows | Drag. |
+| `Ctrl+Arrows` | Move the cursor. Diagonals are normalized; speed ramps while held. |
+| `Ctrl+Space` | Left button press; release `Space` to release. Double-tap double-clicks. |
+| `Ctrl+Shift+Space` | Right-click (press + release). |
+| `Ctrl+Space` + arrows | Drag. |
 
-A drag drops immediately when `Space`, `Ctrl` or `Alt` is released, `Esc` is
+The chord is `Ctrl` without `Alt`.
+Moved aside for Crux Mouse: what `Ctrl+Arrows` did before (word jumps, and
+word selection with `Shift`, in text; paragraph moves; tab reordering) is on
+`Ctrl+Alt+Arrows`, which Crux Mouse hands on as `Ctrl+Arrows`. The Command
+Palette moved from `Ctrl+Space` to `Ctrl+Alt+Space`.
+
+A drag drops immediately when `Space` or `Ctrl` is released, `Alt` or `Esc` is
 pressed, the window loses focus, or the pointer leaves the window family. A
 button can never stick: releases are processed even when the window is no
 longer active, and a lost chord is detected from the modifier flags of *any*
@@ -79,7 +85,7 @@ Everywhere else the keys pass through untouched.
   hardware mouse. The compositor path gets click counts from Chromium itself.
 - **Modifier stripping:** `Ctrl`/`Alt`/`Shift`/`AltGr` are stripped from mouse
   events caused by Crux Mouse (and for 400 ms after a click), so a
-  `Ctrl+Alt+Space` click on a link is a plain click, not "open in new tab".
+  `Ctrl+Space` click on a link is a plain click, not "open in new tab".
 - **Drag:** hold `Space`, move with arrows, release `Space` to drop.
 - **Release safety:** the virtual pointer belongs to the Wayland connection,
   so any live toplevel can release it — a destroyed window never leaves the
@@ -142,9 +148,10 @@ Profile prefs (registered in `crux_mouse_prefs.cc`, sanitized on read):
   they started.
 - **Hyprland popup warps:** warps go through the toplevel surface, so the part
   of a menu that hangs outside the window cannot be reached by keyboard.
-- **Compositor-level chords:** dictation tools bound to `Ctrl+Alt+Space` at
-  the compositor level (e.g. Superwhisper) must be rebound — e.g. to
-  `Ctrl+Shift+Space`.
+- **Compositor-level chords:** anything bound at the compositor level to
+  `Ctrl+Arrows`, `Ctrl+Space` or `Ctrl+Shift+Space` (e.g. a dictation toggle)
+  swallows the key before Crux sees it and must be rebound. Non-consuming
+  binds (Hyprland `bindn`) are fine.
 
 ## 9. Tests
 

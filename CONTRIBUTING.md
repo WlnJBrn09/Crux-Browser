@@ -20,6 +20,23 @@ parent `src/` directory by `pnpm run init`.
   `check` lists anything left over.
 - **Keep comments and commit messages succinct** — the essential "why" only.
 
+## AI-assisted contributions
+
+AI tools are welcome. If one wrote or changed any of the code, docs, or
+commit messages in a pull request, disclose it in the PR description's
+**AI disclosure** section:
+
+- **Label** — the model exactly as the tool names it (e.g. `Claude Opus 5.5`,
+  `kimi-k3.1-pro`). List every model that contributed.
+- **Harness** — the tool that ran it (e.g. Claude Code, OpenCode, Cursor,
+  a chat window).
+- **What it did** — one line, e.g. "wrote the controller change; I wrote the
+  tests".
+
+You are responsible for an AI-assisted change the same as for any other:
+read every line, run the checks below, and be ready to explain it in review.
+Pull requests that use AI without this disclosure will be closed.
+
 ## Patch workflow
 
 ```bash

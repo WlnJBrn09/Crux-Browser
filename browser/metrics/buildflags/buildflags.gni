@@ -4,5 +4,7 @@
 # You can obtain one at http://mozilla.org/MPL/2.0/.
 
 declare_args() {
-  enable_crash_dialog = !is_android && is_official_build
+  # Crash reports are never uploaded (see crash_reporter_client.cc), so
+  # there's nothing to ask permission for.
+  enable_crash_dialog = false
 }
