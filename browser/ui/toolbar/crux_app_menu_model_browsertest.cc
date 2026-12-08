@@ -12,21 +12,12 @@
 #include "base/check.h"
 #include "base/functional/callback_helpers.h"
 #include "base/test/scoped_feature_list.h"
-#include "crux/app/crux_command_ids.h"
-#include "crux/browser/ui/crux_browser_command_controller.h"
-#include "crux/browser/ui/browser_commands.h"
-#include "crux/components/ai_chat/core/common/buildflags/buildflags.h"
-#include "crux/components/crux_account/features.h"
-#include "crux/components/crux_vpn/common/buildflags/buildflags.h"
-#include "crux/components/crux_wallet/common/buildflags/buildflags.h"
-#include "crux/components/email_aliases/buildflags/buildflags.h"
-#include "crux/components/skus/common/features.h"
-#include "crux/components/tor/buildflags/buildflags.h"
 #include "chrome/app/chrome_command_ids.h"
 #include "chrome/browser/enterprise/browser_management/management_service_factory.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/profiles/profile_window.h"
 #include "chrome/browser/ui/tabs/recent_tabs_sub_menu_model.h"
+#include "chrome/browser/ui/tabs/tab_strip_model.h"
 #include "chrome/browser/ui/views/frame/browser_view.h"
 #include "chrome/browser/ui/views/toolbar/toolbar_view.h"
 #include "chrome/test/base/in_process_browser_test.h"
@@ -34,6 +25,16 @@
 #include "components/policy/core/common/management/scoped_management_service_override_for_testing.h"
 #include "content/public/test/browser_test.h"
 #include "content/public/test/test_utils.h"
+#include "crux/app/crux_command_ids.h"
+#include "crux/browser/ui/browser_commands.h"
+#include "crux/browser/ui/crux_browser_command_controller.h"
+#include "crux/components/ai_chat/core/common/buildflags/buildflags.h"
+#include "crux/components/crux_account/features.h"
+#include "crux/components/crux_vpn/common/buildflags/buildflags.h"
+#include "crux/components/crux_wallet/common/buildflags/buildflags.h"
+#include "crux/components/email_aliases/buildflags/buildflags.h"
+#include "crux/components/skus/common/features.h"
+#include "crux/components/tor/buildflags/buildflags.h"
 
 #if BUILDFLAG(ENABLE_CRUX_VPN)
 #include "crux/browser/crux_vpn/crux_vpn_service_factory.h"
@@ -56,7 +57,7 @@ class CruxAppMenuModelBrowserTest : public InProcessBrowserTest {
 
 #if BUILDFLAG(ENABLE_CRUX_VPN)
   void SetPurchasedUserForCruxVPN(BrowserWindowInterface* browser,
-                                   bool purchased) {
+                                  bool purchased) {
     auto* service =
         crux_vpn::CruxVpnServiceFactory::GetForProfile(browser->GetProfile());
     ASSERT_TRUE(!!service);
@@ -123,259 +124,57 @@ void CheckCommandsAreInOrderInMenuModel(
   CheckCommandsAreInOrderInMenuModel(&model, commands_in_order);
 }
 
-void CheckMoreToolsCommandsAreInOrderInMenuModel(
-    BrowserWindowInterface* browser,
-    const std::vector<int>& more_tools_commands_in_order) {
-  auto* browser_view = BrowserView::GetBrowserViewForBrowser(browser);
-  CruxAppMenuModel model(browser_view->toolbar(), browser);
-  model.Init();
-  ui::SimpleMenuModel* more_tools_model =
-      static_cast<ui::SimpleMenuModel*>(model.GetSubmenuModelAt(
-          model
-              .GetIndexOfCommandId(CruxAppMenuModel::kMoreToolsMenuPlaceholder)
-              .value()));
-  CheckCommandsAreInOrderInMenuModel(more_tools_model,
-                                     more_tools_commands_in_order);
-}
-
-void CheckMoreToolsCommandsAreDisabledInMenuModel(
-    BrowserWindowInterface* browser,
-    const std::vector<int>& more_tools_disabled_commands) {
-  auto* browser_view = BrowserView::GetBrowserViewForBrowser(browser);
-  CruxAppMenuModel model(browser_view->toolbar(), browser);
-  model.Init();
-  ui::SimpleMenuModel* more_tools_model =
-      static_cast<ui::SimpleMenuModel*>(model.GetSubmenuModelAt(
-          model
-              .GetIndexOfCommandId(CruxAppMenuModel::kMoreToolsMenuPlaceholder)
-              .value()));
-  CheckCommandsAreDisabledInMenuModel(more_tools_model,
-                                      more_tools_disabled_commands);
-}
-
-void CheckHelpCommandsAreInOrderInMenuModel(
-    BrowserWindowInterface* browser,
-    const std::vector<int>& help_commands_in_order) {
-  auto* browser_view = BrowserView::GetBrowserViewForBrowser(browser);
-  CruxAppMenuModel model(browser_view->toolbar(), browser);
-  model.Init();
-  ui::SimpleMenuModel* help_model =
-      static_cast<ui::SimpleMenuModel*>(model.GetSubmenuModelAt(
-          model.GetIndexOfCommandId(CruxAppMenuModel::kHelpMenuPlaceholder)
-              .value()));
-  CheckCommandsAreInOrderInMenuModel(help_model, help_commands_in_order);
-}
-
 IN_PROC_BROWSER_TEST_F(CruxAppMenuModelBrowserTest, CommandsExecutionTest) {
   RunCommandFromAppMenuModel(CreateIncognitoBrowser(),
                              IDC_EXTENSIONS_SUBMENU_MANAGE_EXTENSIONS);
 }
 
-// Test crux menu order test.
-// Crux menu is inserted based on corresponding commands enable status.
-// So, this doesn't test for each profiles(normal, private, tor and guest).
-// Instead, CruxBrowserCommandControllerTest will do that.
 IN_PROC_BROWSER_TEST_F(CruxAppMenuModelBrowserTest, MenuOrderTest) {
-  std::vector<int> commands_in_order_for_normal_profile = {
-      IDC_NEW_TAB,
-      IDC_NEW_WINDOW,
-      IDC_NEW_INCOGNITO_WINDOW,
-#if BUILDFLAG(ENABLE_TOR)
-      IDC_NEW_OFFTHERECORD_WINDOW_TOR,
-#endif
-#if BUILDFLAG(ENABLE_AI_CHAT)
-      IDC_TOGGLE_AI_CHAT,
-#endif
-#if BUILDFLAG(ENABLE_CRUX_WALLET)
-      IDC_SHOW_CRUX_WALLET,
-#endif
-#if BUILDFLAG(ENABLE_CRUX_VPN)
-      IDC_SHOW_CRUX_VPN_PANEL,
-#endif
-#if defined(TOOLKIT_VIEWS)
-      IDC_SIDEBAR_SHOW_OPTION_MENU,
-#endif
-      CruxAppMenuModel::kRecentTabsMenuPlaceholder,
-      CruxAppMenuModel::kBookmarksMenuPlaceholder,
-      IDC_SHOW_DOWNLOADS,
-      CruxAppMenuModel::kExtensionsSubmenuPlaceholder,
-      IDC_CLEAR_BROWSING_DATA,
-      CruxAppMenuModel::kZoomMenuPlaceholder,
-      IDC_PRINT,
-      CruxAppMenuModel::kFindAndEditMenuPlaceholder,
-      CruxAppMenuModel::kSaveAndShareMenuPlaceholder,
-      CruxAppMenuModel::kMoreToolsMenuPlaceholder,
-      CruxAppMenuModel::kHelpMenuPlaceholder,
-      IDC_OPTIONS,
-  };
-
-  std::vector<int> commands_disabled_for_normal_profile = {
-      IDC_NEW_TOR_CONNECTION_FOR_SITE,
-      CruxAppMenuModel::kSavedTabGroupsMenuPlaceholder,
-  };
-  CheckCommandsAreInOrderInMenuModel(browser(),
-                                     commands_in_order_for_normal_profile);
-  CheckCommandsAreDisabledInMenuModel(browser(),
-                                      commands_disabled_for_normal_profile);
-
-  // Same help menu is used for all profiles.
-  std::vector<int> help_commands_in_order = {
-      IDC_ABOUT,
-      IDC_HELP_PAGE_VIA_MENU,
-      IDC_SHOW_CRUX_WEBCOMPAT_REPORTER,
-  };
-  CheckHelpCommandsAreInOrderInMenuModel(browser(), help_commands_in_order);
-
-  std::vector<int> more_tools_in_order = {
-      IDC_ADD_NEW_PROFILE, IDC_OPEN_GUEST_PROFILE, IDC_SHOW_CRUX_SYNC,
-      IDC_SHOW_APPS_PAGE,  IDC_DEV_TOOLS,          IDC_TASK_MANAGER_APP_MENU,
-  };
-
-  CheckMoreToolsCommandsAreInOrderInMenuModel(browser(), more_tools_in_order);
-
-  auto* private_browser = CreateIncognitoBrowser();
-  std::vector<int> commands_in_order_for_private_profile = {
-      IDC_NEW_TAB,
-      IDC_NEW_WINDOW,
-      IDC_NEW_INCOGNITO_WINDOW,
-#if BUILDFLAG(ENABLE_TOR)
-      IDC_NEW_OFFTHERECORD_WINDOW_TOR,
-#endif
-#if BUILDFLAG(ENABLE_CRUX_WALLET)
-      IDC_SHOW_CRUX_WALLET,
-#endif
-#if defined(TOOLKIT_VIEWS)
-      IDC_SIDEBAR_SHOW_OPTION_MENU,
-#endif
-      CruxAppMenuModel::kBookmarksMenuPlaceholder,
-      IDC_SHOW_DOWNLOADS,
-      CruxAppMenuModel::kExtensionsSubmenuPlaceholder,
-      CruxAppMenuModel::kZoomMenuPlaceholder,
-      IDC_PRINT,
-      CruxAppMenuModel::kFindAndEditMenuPlaceholder,
-      CruxAppMenuModel::kSaveAndShareMenuPlaceholder,
-      CruxAppMenuModel::kMoreToolsMenuPlaceholder,
-      CruxAppMenuModel::kHelpMenuPlaceholder,
-      IDC_OPTIONS,
-  };
-
-  std::vector<int> commands_disabled_for_private_profile = {
-      IDC_NEW_TOR_CONNECTION_FOR_SITE,
-      CruxAppMenuModel::kRecentTabsMenuPlaceholder,
-#if BUILDFLAG(ENABLE_CRUX_VPN)
-      IDC_SHOW_CRUX_VPN_PANEL,
-#endif
-  };
-
-  CheckCommandsAreInOrderInMenuModel(private_browser,
-                                     commands_in_order_for_private_profile);
-  CheckCommandsAreDisabledInMenuModel(private_browser,
-                                      commands_disabled_for_private_profile);
-  CheckHelpCommandsAreInOrderInMenuModel(private_browser,
-                                         help_commands_in_order);
-
-  // SHOW_APPS_PAGE isn't available in incognito
-  std::erase(more_tools_in_order, IDC_SHOW_APPS_PAGE);
-  CheckMoreToolsCommandsAreInOrderInMenuModel(private_browser,
-                                              more_tools_in_order);
-
-  ui_test_utils::BrowserCreatedObserver browser_creation_observer;
-  profiles::SwitchToGuestProfile(base::DoNothing());
-
-  BrowserWindowInterface* guest_browser = browser_creation_observer.Wait();
-  DCHECK(guest_browser);
-  EXPECT_TRUE(guest_browser->GetProfile()->IsGuestSession());
-  std::vector<int> commands_in_order_for_guest_profile = {
-      IDC_NEW_TAB,
-      IDC_NEW_WINDOW,
-      IDC_SHOW_DOWNLOADS,
-      CruxAppMenuModel::kZoomMenuPlaceholder,
-      IDC_PRINT,
-      CruxAppMenuModel::kFindAndEditMenuPlaceholder,
-      CruxAppMenuModel::kSaveAndShareMenuPlaceholder,
-      CruxAppMenuModel::kMoreToolsMenuPlaceholder,
-      CruxAppMenuModel::kHelpMenuPlaceholder,
-      IDC_OPTIONS,
-  };
-
-  CheckCommandsAreInOrderInMenuModel(guest_browser,
-                                     commands_in_order_for_guest_profile);
-  std::vector<int> commands_disabled_for_guest_profile = {
-      IDC_NEW_INCOGNITO_WINDOW,
-#if BUILDFLAG(ENABLE_TOR)
-      IDC_NEW_OFFTHERECORD_WINDOW_TOR,
-#endif
-      IDC_TOGGLE_AI_CHAT,
-#if BUILDFLAG(ENABLE_CRUX_WALLET)
-      IDC_SHOW_CRUX_WALLET,
-#endif
-#if BUILDFLAG(ENABLE_CRUX_VPN)
-      IDC_SHOW_CRUX_VPN_PANEL,
-#endif
-      CruxAppMenuModel::kRecentTabsMenuPlaceholder,
-      CruxAppMenuModel::kBookmarksMenuPlaceholder,
-  };
-
-  CheckCommandsAreDisabledInMenuModel(guest_browser,
-                                      commands_disabled_for_guest_profile);
-  CheckHelpCommandsAreInOrderInMenuModel(guest_browser, help_commands_in_order);
-
-  std::vector<int> more_tools_in_order_for_guest_profile = {
-      IDC_DEV_TOOLS,
-      IDC_TASK_MANAGER_APP_MENU,
-  };
-  CheckMoreToolsCommandsAreInOrderInMenuModel(
-      guest_browser, more_tools_in_order_for_guest_profile);
-
-  std::vector<int> more_tools_disabled_for_guest_profile = {
-      IDC_ADD_NEW_PROFILE,
+  auto* view = BrowserView::GetBrowserViewForBrowser(browser());
+  CruxAppMenuModel model(view->toolbar(), browser());
+  model.Init();
+  const std::vector<int> expected = {
+      CruxAppMenuModel::kProfileMenuPlaceholder,
       IDC_OPEN_GUEST_PROFILE,
-      IDC_SHOW_CRUX_SYNC,
-  };
-  CheckMoreToolsCommandsAreDisabledInMenuModel(
-      guest_browser, more_tools_disabled_for_guest_profile);
-
-#if BUILDFLAG(ENABLE_TOR)
-  ui_test_utils::BrowserCreatedObserver tor_browser_creation_observer;
-  crux::NewOffTheRecordWindowTor(browser());
-  BrowserWindowInterface* tor_browser = tor_browser_creation_observer.Wait();
-  DCHECK(tor_browser);
-  EXPECT_TRUE(tor_browser->GetProfile()->IsTor());
-  std::vector<int> commands_in_order_for_tor_profile = {
+      IDC_MANAGE_CHROME_PROFILES,
+      -1,
       IDC_NEW_TAB,
-      IDC_NEW_TOR_CONNECTION_FOR_SITE,
-      IDC_NEW_WINDOW,
       IDC_NEW_INCOGNITO_WINDOW,
-      IDC_NEW_OFFTHERECORD_WINDOW_TOR,
-#if BUILDFLAG(ENABLE_CRUX_WALLET)
-      IDC_SHOW_CRUX_WALLET,
-#endif
+      -1,
+      IDC_SHOW_TAB_LAYOUT_MENU,
+      IDC_SHOW_CRUX_MOUSE_SETTINGS,
+      IDC_MANAGE_EXTENSIONS,
+      -1,
+      CruxAppMenuModel::kPasswordsAndAutofillMenuPlaceholder,
+      CruxAppMenuModel::kRecentTabsMenuPlaceholder,
       CruxAppMenuModel::kBookmarksMenuPlaceholder,
       IDC_SHOW_DOWNLOADS,
-      CruxAppMenuModel::kExtensionsSubmenuPlaceholder,
+      -1,
       CruxAppMenuModel::kZoomMenuPlaceholder,
+      -1,
       IDC_PRINT,
-      CruxAppMenuModel::kFindAndEditMenuPlaceholder,
       CruxAppMenuModel::kSaveAndShareMenuPlaceholder,
-      CruxAppMenuModel::kMoreToolsMenuPlaceholder,
-      CruxAppMenuModel::kHelpMenuPlaceholder,
-      IDC_OPTIONS,
-  };
-  std::vector<int> commands_disabled_for_tor_profile = {
-      CruxAppMenuModel::kRecentTabsMenuPlaceholder,
-      IDC_TOGGLE_AI_CHAT,
-#if BUILDFLAG(ENABLE_CRUX_VPN)
-      IDC_SHOW_CRUX_VPN_PANEL,
-#endif
-  };
-  CheckCommandsAreInOrderInMenuModel(tor_browser,
-                                     commands_in_order_for_tor_profile);
-  CheckCommandsAreDisabledInMenuModel(tor_browser,
-                                      commands_disabled_for_tor_profile);
-  CheckHelpCommandsAreInOrderInMenuModel(tor_browser, help_commands_in_order);
-  CheckMoreToolsCommandsAreInOrderInMenuModel(tor_browser, more_tools_in_order);
+      IDC_FIND,
+      -1,
+      IDC_OPTIONS};
+  ASSERT_EQ(model.GetItemCount(), expected.size());
+  for (size_t i = 0; i < expected.size(); ++i) {
+    EXPECT_EQ(model.GetCommandIdAt(i), expected[i]) << i;
+  }
+  auto* profiles = model.GetSubmenuModelAt(0);
+  ASSERT_TRUE(profiles);
+  EXPECT_GE(profiles->GetItemCount(), 1u);
+  for (size_t i = 0; i < profiles->GetItemCount(); ++i) {
+    EXPECT_EQ(profiles->GetTypeAt(i), ui::MenuModel::TYPE_CHECK);
+  }
+}
 
-#endif
+IN_PROC_BROWSER_TEST_F(CruxAppMenuModelBrowserTest,
+                       PrivateTabReusesPrivateWindow) {
+  auto* private_browser = CreateIncognitoBrowser();
+  const int count = private_browser->GetTabStripModel()->count();
+  RunCommandFromAppMenuModel(browser(), IDC_NEW_INCOGNITO_WINDOW);
+  EXPECT_EQ(private_browser->GetTabStripModel()->count(), count + 1);
 }
 
 #if BUILDFLAG(ENABLE_CRUX_VPN)
@@ -478,7 +277,7 @@ IN_PROC_BROWSER_TEST_F(CruxAppMenuModelBrowserTest,
   CruxAppMenuModel model(browser_view->toolbar(), browser());
   model.Init();
 
-  EXPECT_TRUE(model.GetIndexOfCommandId(IDC_SHOW_MANAGEMENT_PAGE).has_value());
+  EXPECT_FALSE(model.GetIndexOfCommandId(IDC_SHOW_MANAGEMENT_PAGE).has_value());
   EXPECT_FALSE(model.GetIndexOfCommandId(IDC_CHROME_ENTERPRISE_RELEASE_NOTES)
                    .has_value());
 }
@@ -520,7 +319,7 @@ IN_PROC_BROWSER_TEST_P(CruxAppMenuModelBrowserTestForEmailAliases,
   bool present =
       autofill_menu_model->GetIndexOfCommandId(IDC_SHOW_EMAIL_ALIASES)
           .has_value();
-  EXPECT_EQ(IsEmailAliasesEnabled(), present);
+  EXPECT_FALSE(present);
 }
 
 INSTANTIATE_TEST_SUITE_P(All,

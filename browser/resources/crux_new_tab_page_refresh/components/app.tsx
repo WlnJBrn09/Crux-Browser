@@ -9,7 +9,6 @@ import Icon from '@brave/nala/react/icon'
 import { SearchBox } from './search/search_box'
 import { Background } from './background/background'
 import { SettingsModal, SettingsView } from './settings/settings_modal'
-import { TopSites } from './top_sites/top_sites'
 import { Clock } from './common/clock'
 import { useSearchLayoutReady } from './app_layout_ready'
 import { getString, StringKey } from '../lib/strings'
@@ -18,7 +17,8 @@ import { style } from './app.style'
 
 const SHORTCUTS: ReadonlyArray<{ keys: string; labelKey: StringKey }> = [
   { keys: 'Ctrl+Alt+Space', labelKey: S.NEW_TAB_CRUX_SHORTCUT_COMMANDS },
-  { keys: 'Ctrl+L', labelKey: S.NEW_TAB_CRUX_SHORTCUT_URL },
+  { keys: 'Alt+D', labelKey: S.NEW_TAB_CRUX_SHORTCUT_URL },
+  { keys: 'Ctrl+L', labelKey: S.NEW_TAB_CRUX_SHORTCUT_LAYOUT },
   { keys: 'Ctrl+Alt+T', labelKey: S.NEW_TAB_CRUX_SHORTCUT_SPLIT },
   { keys: 'Ctrl+Alt+V', labelKey: S.NEW_TAB_CRUX_SHORTCUT_TABS },
 ]
@@ -79,10 +79,6 @@ export function App() {
               </span>
             ))}
           </nav>
-
-          <div className='topsites-container'>
-            <TopSites />
-          </div>
         </section>
       </main>
       <SettingsModal

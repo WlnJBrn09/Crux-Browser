@@ -557,6 +557,9 @@
     <message name="IDS_IDC_TOGGLE_FOCUS_MODE" desc="The label of the focus mode context menu item">
       Toggle Focus Mode
     </message>
+    <message name="IDS_IDC_SHOW_TAB_LAYOUT_MENU" desc="The label of the command that opens the menu of tab layouts">
+      Choose Tab Layout
+    </message>
   </if>
   <if expr="not use_titlecase">
     <message name="IDS_IDC_COMMANDER">
@@ -580,7 +583,13 @@
     <message name="IDS_IDC_TOGGLE_FOCUS_MODE" desc="The label of the focus mode context menu item">
       Toggle focus mode
     </message>
+    <message name="IDS_IDC_SHOW_TAB_LAYOUT_MENU" desc="The label of the command that opens the menu of tab layouts">
+      Choose tab layout
+    </message>
   </if>
+  <message name="IDS_IDC_SHOW_CRUX_MOUSE_SETTINGS" desc="Keyboard command label for opening Crux Mouse settings">Crux Mouse settings</message>
+  <message name="IDS_IDC_EDIT_PERSONAL_DETAILS" desc="Keyboard command label for editing encrypted local autofill details">Edit personal details</message>
+  <message name="IDS_IDC_FILL_PERSONAL_DETAILS" desc="Keyboard command label for filling the current form with local contact details">Fill personal details</message>
   <!-- Email aliases context menu -->
   <message name="IDS_IDC_NEW_EMAIL_ALIAS" desc="Message for context menu that enables the Email Alias generator UI for the page">
     New Email Alias

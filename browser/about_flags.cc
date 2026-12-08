@@ -154,7 +154,6 @@
 #endif
 
 #if defined(TOOLKIT_VIEWS)
-#include "crux/browser/ui/darker_theme/features.h"
 #include "crux/browser/ui/focus_mode/focus_mode_features.h"
 #include "crux/browser/ui/page_info/features.h"
 #include "crux/browser/ui/screenshot/features.h"
@@ -747,19 +746,6 @@ constexpr flags_ui::FeatureEntry::Choice kVerticalTabMigrationChoices[] = {
           kOsMac,                                                              \
           FEATURE_VALUE_TYPE(crux::kUpgradeWhenIdle),                         \
       }))
-
-#if defined(TOOLKIT_VIEWS)
-#define CRUX_DARKER_THEME_FEATURE_ENTRIES                           \
-  EXPAND_FEATURE_ENTRIES({                                           \
-      "crux-ultra-dark-theme",                                      \
-      "Crux Ultra Dark Theme",                                      \
-      "Enables the Crux Ultra Dark theme",                          \
-      kOsWin | kOsMac | kOsLinux,                                    \
-      FEATURE_VALUE_TYPE(darker_theme::features::kCruxDarkerTheme), \
-  })
-#else
-#define CRUX_DARKER_THEME_FEATURE_ENTRIES
-#endif  // defined(TOOLKIT_VIEWS)
 
 #if defined(TOOLKIT_VIEWS)
 #define CRUX_FOCUS_MODE_FEATURE_ENTRIES                             \
@@ -1797,7 +1783,6 @@ constexpr flags_ui::FeatureEntry::Choice kVerticalTabMigrationChoices[] = {
   CRUX_CHANGE_ACTIVE_TAB_ON_SCROLL_EVENT_FEATURE_ENTRIES                      \
   CRUX_FFMPEG_SOFTWARE_HEVC_DECODER_FEATURE_ENTRIES                           \
   CRUX_TABS_FEATURE_ENTRIES                                                   \
-  CRUX_DARKER_THEME_FEATURE_ENTRIES                                           \
   CRUX_PAGE_INFO_FEATURE_ENTRIES                                              \
   CRUX_FOCUS_MODE_FEATURE_ENTRIES                                             \
   CRUX_AI_CHAT_FEATURE_ENTRIES                                                \

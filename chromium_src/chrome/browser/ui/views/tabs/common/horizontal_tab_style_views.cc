@@ -5,6 +5,8 @@
 
 #include "chrome/browser/ui/views/tabs/common/horizontal_tab_style_views.h"
 
+#include <cmath>
+
 #include "base/check.h"
 #include "base/dcheck_is_on.h"
 #include "base/logging.h"
@@ -16,7 +18,13 @@
 #include "chrome/browser/ui/tabs/features.h"
 #include "chrome/browser/ui/views/tabs/tab_container.h"
 #include "chrome/browser/ui/views/tabs/tab_slot_controller.h"
+#include "ui/color/color_id.h"
+#include "ui/color/color_provider.h"
+#include "ui/gfx/canvas.h"
 #include "ui/gfx/color_utils.h"
+#include "ui/gfx/geometry/rect_conversions.h"
+#include "ui/gfx/geometry/skia_conversions.h"
+#include "ui/gfx/scoped_canvas.h"
 #include "ui/views/view_utils.h"
 
 #include <chrome/browser/ui/views/tabs/common/horizontal_tab_style_views.cc>
@@ -443,6 +451,26 @@ void CruxVerticalTabStyle::PaintTab(gfx::Canvas* canvas) const {
     PaintTabBackground(canvas, IsHoverAnimationActive(), std::nullopt);
   } else {
     HorizontalTabStyleViews::PaintTab(canvas);
+  }
+
+  // The active tab carries the desktop's accent along its leading edge (top,
+  // or left for vertical tabs), like a focused window's border.
+  if (tab()->IsActive() && tab()->GetWidget()) {
+    gfx::ScopedCanvas scoped_canvas(canvas);
+    const float scale = canvas->UndoDeviceScaleFactor();
+    const gfx::RectF bounds = gfx::SkRectToRectF(
+        GetPath(TabStyle::PathType::kHighlight, scale, /*flags=*/{})
+            .getBounds());
+    const float thickness = std::round(2 * scale);
+    gfx::RectF bar = bounds;
+    if (ShouldShowVerticalTabs()) {
+      bar.set_width(thickness);
+    } else {
+      bar.set_height(thickness);
+    }
+    canvas->FillRect(gfx::ToEnclosingRect(bar),
+                     tab()->GetWidget()->GetColorProvider()->GetColor(
+                         ui::kColorSysPrimary));
   }
 
   const bool should_paint_tab_accent = crux_tab->ShouldPaintTabAccent();

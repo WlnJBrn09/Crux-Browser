@@ -142,7 +142,9 @@ bool CruxMultiContentsViewMiniToolbar::UsesSplitBorder() const {
 void CruxMultiContentsViewMiniToolbar::CloseWebPanel() {
   auto* sidebar_controller =
       sidebar::SidebarController::From(browser_view_->browser());
-  CHECK(sidebar_controller);
+  if (!sidebar_controller) {
+    return;
+  }
   auto* web_panel_controller = sidebar_controller->GetWebPanelController();
   CHECK(web_panel_controller);
   web_panel_controller->CloseWebPanel();

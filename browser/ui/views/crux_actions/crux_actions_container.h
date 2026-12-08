@@ -16,7 +16,6 @@
 
 class CruxActionViewController;
 class CruxActionsContainerTest;
-class CruxShieldsActionView;
 class BrowserWindowInterface;
 class Profile;
 
@@ -35,7 +34,7 @@ namespace views {
 class Button;
 }
 
-// This View contains all the built-in CruxActions such as Shields and Payments
+// This View contains all the built-in CruxActions such as Payments
 // TODO(petemill): consider splitting to separate model, like
 // ToolbarActionsModel and ToolbarActionsBar
 class CruxActionsContainer : public views::View {
@@ -68,7 +67,6 @@ class CruxActionsContainer : public views::View {
   // Crux Rewards preferences change observers callback.
   void OnCruxRewardsPreferencesChanged();
 #endif
-  void AddActionViewForShields();
 
   void UpdateVisibility();
   gfx::Size GetActionSize() const;
@@ -80,7 +78,6 @@ class CruxActionsContainer : public views::View {
   // window, so this may be NULL.
   raw_ptr<BrowserWindowInterface> browser_window_interface_ = nullptr;
 
-  raw_ptr<CruxShieldsActionView> shields_action_btn_ = nullptr;
 #if BUILDFLAG(ENABLE_CRUX_REWARDS)
   raw_ptr<CruxRewardsActionView> rewards_action_btn_ = nullptr;
 

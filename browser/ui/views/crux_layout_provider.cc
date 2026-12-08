@@ -5,53 +5,22 @@
 
 #include "crux/browser/ui/views/crux_layout_provider.h"
 
-#include "build/build_config.h"
-
-#if BUILDFLAG(IS_MAC)
-#include "base/mac/mac_util.h"
-#endif
-
 // static
 std::unique_ptr<views::LayoutProvider>
 ChromeLayoutProvider::CreateLayoutProvider() {
   return std::make_unique<CruxLayoutProvider>();
 }
 
+// Crux is square everywhere, like the tiling desktops it is built for:
+// menus, bubbles, buttons, fields and web contents have no rounded corners.
 int CruxLayoutProvider::GetCornerRadiusMetric(views::Emphasis emphasis,
                                                const gfx::Size& size) const {
-  switch (emphasis) {
-    case views::Emphasis::kNone:
-      return 0;
-    case views::Emphasis::kLow:
-    case views::Emphasis::kMedium:
-      return 4;
-    case views::Emphasis::kMaximum:
-      return 8;
-    case views::Emphasis::kHigh:
-      return 4;
-  }
+  return 0;
 }
 
 int CruxLayoutProvider::GetCornerRadiusMetric(views::ShapeContextToken token,
                                                const gfx::Size& size) const {
-  switch (token) {
-    case kRoundedCornersBorderRadius:
-    case kSidePanelContentRadius:
-      // Matches Crux Mac window / content inner rounding.
-      return 6;
-    case kRoundedCornersBorderRadiusAtWindowCorner:
-#if BUILDFLAG(IS_MAC)
-      if (base::mac::MacOSMajorVersion() >= 27) {
-        return 12;
-      }
-      if (base::mac::MacOSMajorVersion() >= 26) {
-        return 16;
-      }
-#endif
-      return 6;
-    default:
-      return ChromeLayoutProvider::GetCornerRadiusMetric(token, size);
-  }
+  return 0;
 }
 
 int CruxLayoutProvider::GetDistanceMetric(int metric) const {

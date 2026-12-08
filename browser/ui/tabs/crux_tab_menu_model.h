@@ -6,44 +6,37 @@
 #ifndef CRUX_BROWSER_UI_TABS_CRUX_TAB_MENU_MODEL_H_
 #define CRUX_BROWSER_UI_TABS_CRUX_TAB_MENU_MODEL_H_
 
-#include <memory>
-#include <vector>
-
-#include "base/memory/raw_ptr.h"
-#include "crux/app/crux_command_ids.h"
-#include "crux/components/containers/buildflags/buildflags.h"
+#include "base/gtest_prod_util.h"
 #include "chrome/browser/ui/tabs/tab_menu_model.h"
 #include "chrome/browser/ui/tabs/tab_strip_model.h"
 #include "ui/menus/simple_menu_model.h"
-
-#if BUILDFLAG(ENABLE_CONTAINERS)
-#include "crux/browser/ui/containers/containers_menu_model.h"
-#endif  // BUILDFLAG(ENABLE_CONTAINERS)
-
-class VerticalTabController;
-
-namespace sessions {
-class TabRestoreService;
-}  // namespace sessions
 
 class BrowserWindowInterface;
 
 class CruxTabMenuModel : public TabMenuModel {
  public:
-  static_assert(TabStripModel::CommandRenameTab < IDC_OPEN_IN_CONTAINER_START,
-                "Container's menu commands must be after "
-                "TabStripModel::CommandRenameTab to avoid conflicts");
+  static constexpr int kCommandBookmarkTab = 56900;
+  static constexpr int kCommandToggleFavoriteTab = 56901;
+
+  static_assert(TabStripModel::CommandRenameTab < kCommandBookmarkTab,
+                "Crux tab menu commands must not overlap "
+                "TabStripModel::ContextMenuCommand");
 
   CruxTabMenuModel(ui::SimpleMenuModel::Delegate* delegate,
-                    TabMenuModelDelegate* tab_menu_model_delegate,
-                    TabStripModel* tab_strip_model,
-                    int index);
+                   TabMenuModelDelegate* tab_menu_model_delegate,
+                   TabStripModel* tab_strip_model,
+                   int index);
   CruxTabMenuModel(const CruxTabMenuModel&) = delete;
   CruxTabMenuModel& operator=(const CruxTabMenuModel&) = delete;
   ~CruxTabMenuModel() override;
 
   // TabMenuModel:
-  std::u16string GetLabelAt(size_t index) const override;
+  bool IsItemCheckedAt(size_t index) const override;
+  bool IsEnabledAt(size_t index) const override;
+  bool IsVisibleAt(size_t index) const override;
+  bool IsAlertedAt(size_t index) const override;
+  void ActivatedAt(size_t index) override;
+  void ActivatedAt(size_t index, int event_flags) override;
 
  private:
   FRIEND_TEST_ALL_PREFIXES(CruxTabMenuBrowserTest,
@@ -51,34 +44,16 @@ class CruxTabMenuModel : public TabMenuModel {
 
   void Build(BrowserWindowInterface* browser_window,
              TabStripModel* tab_strip_model,
-             int selected_index,
-             const std::vector<int>& indices);
-
-  // Moves the split tab entry to the last position of the first section,
-  // immediately before the first separator. For CommandArrangeSplit, also
-  // replaces upstream's SplitTabMenuModel with CruxSplitTabMenuModel.
-  void BuildSplitTabEntry(TabStripModel* tab_strip_model, int selected_index);
-  int GetRestoreTabCommandStringId() const;
-
-#if BUILDFLAG(ENABLE_CONTAINERS)
-  void BuildItemForContainers(BrowserWindowInterface* browser_window,
-                              TabStripModel* tab_strip_model,
-                              const std::vector<int>& selected_tab_indices);
-#endif  // BUILDFLAG(ENABLE_CONTAINERS)
+             int selected_index);
+  bool IsCruxTabCommand(int command_id) const;
+  bool CanBookmarkTab() const;
+  bool IsTabFavorited() const;
+  void BookmarkTab();
+  void ToggleFavoriteTab();
 
   ui::SimpleMenuModel* arrange_split_view_submenu_for_testing() const {
     return arrange_split_view_submenu_.get();
   }
-
-  raw_ptr<sessions::TabRestoreService> restore_service_ = nullptr;
-  raw_ptr<VerticalTabController> vertical_tab_controller_ = nullptr;
-  bool all_muted_;
-
-#if BUILDFLAG(ENABLE_CONTAINERS)
-  std::unique_ptr<containers::ContainersMenuModel::Delegate>
-      containers_menu_delegate_;
-  std::unique_ptr<containers::ContainersMenuModel> containers_submenu_;
-#endif  // BUILDFLAG(ENABLE_CONTAINERS)
 };
 
 #endif  // CRUX_BROWSER_UI_TABS_CRUX_TAB_MENU_MODEL_H_

@@ -7,16 +7,18 @@
 
 #include <memory>
 #include <optional>
+#include <set>
 #include <utility>
 
 #include "base/check.h"
+#include "base/files/file_enumerator.h"
 #include "base/files/file_path.h"
 #include "base/files/file_util.h"
 #include "base/json/json_reader.h"
 #include "base/values.h"
-#include "crux/common/importer/importer_constants.h"
 #include "components/user_data_importer/common/importer_data_types.h"
 #include "components/webdata/common/webdata_constants.h"
+#include "crux/common/importer/importer_constants.h"
 
 #if BUILDFLAG(ENABLE_EXTENSIONS_CORE)
 #include "extensions/common/extension.h"
@@ -33,8 +35,9 @@ namespace {
 
 std::optional<base::DictValue> GetChromeExtensionsListFromFile(
     const base::FilePath& preference_path) {
-  if (!base::PathExists(preference_path))
+  if (!base::PathExists(preference_path)) {
     return std::nullopt;
+  }
 
   std::string preference_content;
   base::ReadFileToString(preference_path, &preference_content);
@@ -65,8 +68,9 @@ std::vector<std::string> GetImportableListFromChromeExtensionsList(
     const base::DictValue& dict = value.GetDict();
     // Only import if type is extension, it's came from webstore and it's not
     // installed by default.
-    if (dict.FindBool("was_installed_by_default").value_or(true))
+    if (dict.FindBool("was_installed_by_default").value_or(true)) {
       continue;
+    }
 
     const auto state = dict.FindInt("state");
     if (state.has_value()) {
@@ -103,8 +107,9 @@ std::optional<base::DictValue> GetChromeExtensionsList(
 
   auto list_from_preferences = GetChromeExtensionsListFromFile(
       profile_path.AppendASCII(kChromePreferencesFile));
-  if (!list_from_secure_preference.has_value())
+  if (!list_from_secure_preference.has_value()) {
     return list_from_preferences;
+  }
 
   if (list_from_secure_preference.has_value() &&
       list_from_preferences.has_value()) {
@@ -134,35 +139,12 @@ bool IsLastActiveProfile(const std::string& profile,
 }
 
 bool CanImportPasswordsForType(user_data_importer::ImporterType type) {
-  // We can't import passwords from Chrome due to encryption. See
-  // https://github.com/brave/brave-browser/issues/34046
-  // #issuecomment-2857856039
-  if (type == user_data_importer::TYPE_CHROME) {
-    return false;
-  }
-
-  // We can import password from Whale only on macOS. Decryption fails on
-  // Windows and Linux.
-#if BUILDFLAG(IS_WIN) || BUILDFLAG(IS_LINUX)
-  if (type == user_data_importer::TYPE_WHALE) {
-    return false;
-  }
+  // CruxExternalProcessImporterHost can decrypt only same-product sources.
+#if BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX)
+  return type == user_data_importer::TYPE_CRUX;
+#else
+  return false;
 #endif
-
-  // Crux-to-Crux password import relies on both installations sharing the
-  // same OS keychain entry, which only holds on macOS and Linux. On Windows
-  // each installation instead stores its own random key in its own Local
-  // State, encrypted with DPAPI (so DPAPI is still in use, just not the way
-  // older versions used it as the shared key directly). Because that per-key
-  // is unique per installation, the destination cannot decrypt the source's
-  // `Login Data`.
-#if BUILDFLAG(IS_WIN)
-  if (type == user_data_importer::TYPE_CRUX) {
-    return false;
-  }
-#endif
-
-  return true;
 }
 
 }  // namespace
@@ -176,10 +158,8 @@ base::ListValue GetChromeSourceProfiles(
     std::optional<base::DictValue> local_state_dict =
         base::JSONReader::ReadDict(local_state_content,
                                    base::JSON_PARSE_CHROMIUM_EXTENSIONS);
-    if (!local_state_dict)
-      return profiles;
-
-    const auto* profile_dict = local_state_dict->FindDict("profile");
+    const auto* profile_dict =
+        local_state_dict ? local_state_dict->FindDict("profile") : nullptr;
     if (profile_dict) {
       const auto* last_active_profiles =
           profile_dict->FindList("last_active_profiles");
@@ -188,19 +168,23 @@ base::ListValue GetChromeSourceProfiles(
       if (info_cache) {
         for (const auto value : *info_cache) {
           const auto* profile = value.second.GetIfDict();
-          if (!profile)
-            continue;
-
-          auto* name = profile->FindString("name");
-          if (!name) {
+          if (!profile) {
             continue;
           }
+
+          const base::FilePath id = base::FilePath::FromUTF8Unsafe(value.first);
+          if (id.empty() || id.IsAbsolute() || id.ReferencesParent() ||
+              id != id.BaseName()) {
+            continue;
+          }
+          const auto* name = profile->FindString("name");
           base::DictValue entry;
           entry.Set("id", value.first);
-          entry.Set("name", *name);
-          if (last_active_profiles)
+          entry.Set("name", name ? *name : value.first);
+          if (last_active_profiles) {
             entry.Set("last_active",
                       IsLastActiveProfile(value.first, *last_active_profiles));
+          }
 
           auto* avatar_icon = profile->FindString("avatar_icon");
           if (avatar_icon) {
@@ -214,6 +198,27 @@ base::ListValue GetChromeSourceProfiles(
         }
       }
     }
+  }
+
+  // Local State can be absent, damaged, or omit a profile that still has data.
+  const base::FilePath root = local_state_path.DirName();
+  std::set<std::string> known_profiles;
+  for (const auto& profile : profiles) {
+    known_profiles.insert(*profile.GetDict().FindString("id"));
+  }
+  base::FileEnumerator dirs(root, false, base::FileEnumerator::DIRECTORIES);
+  for (base::FilePath path = dirs.Next(); !path.empty(); path = dirs.Next()) {
+    const std::string id = path.BaseName().AsUTF8Unsafe();
+    if ((id != "Default" && !id.starts_with("Profile ")) ||
+        known_profiles.contains(id) ||
+        (!base::PathExists(path.AppendASCII("Bookmarks")) &&
+         !base::PathExists(path.AppendASCII("History")))) {
+      continue;
+    }
+    base::DictValue entry;
+    entry.Set("id", id);
+    entry.Set("name", id);
+    profiles.Append(std::move(entry));
   }
   if (profiles.empty()) {
     base::DictValue entry;
@@ -254,12 +259,14 @@ bool ChromeImporterCanImport(const base::FilePath& profile,
     }
   }
 
-  if (HasPaymentMethods(profile.Append(kWebDataFilename)))
+  if (HasPaymentMethods(profile.Append(kWebDataFilename))) {
     *services_supported |= user_data_importer::PAYMENTS;
+  }
 
 #if BUILDFLAG(ENABLE_EXTENSIONS_CORE)
-  if (HasImportableExtensions(profile))
+  if (HasImportableExtensions(profile)) {
     *services_supported |= user_data_importer::EXTENSIONS;
+  }
 #endif
 
   return *services_supported != user_data_importer::NONE;

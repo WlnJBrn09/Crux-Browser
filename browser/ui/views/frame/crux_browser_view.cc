@@ -288,6 +288,10 @@ CruxBrowserView::CruxBrowserView(BrowserWindowInterface* browser)
       crux_tabs::kVerticalTabsEnabled,
       base::BindRepeating(&CruxBrowserView::OnPreferenceChanged,
                           base::Unretained(this)));
+  pref_change_registrar_.Add(
+      crux_tabs::kCruxTabMode,
+      base::BindRepeating(&CruxBrowserView::OnPreferenceChanged,
+                          base::Unretained(this)));
 
   // Only normal window (tabbed) should have sidebar.
   const bool can_have_sidebar = sidebar::CanUseSidebar(browser_);
@@ -388,6 +392,11 @@ void CruxBrowserView::OnPreferenceChanged(const std::string& pref_name) {
     return;
   }
 
+  if (pref_name == crux_tabs::kCruxTabMode) {
+    // The Safari layout moves the tab strip below the toolbar.
+    InvalidateLayout();
+    return;
+  }
 }
 
 void CruxBrowserView::UpdateSideBarHorizontalAlignment() {

@@ -13,7 +13,7 @@ pkgdesc="Debloated, keyboard-first Chromium browser without crypto, ads, AI, or 
 arch=('x86_64')
 url="https://github.com/WlnJBrn09/Crux-Browser"
 license=('BSD-3-Clause' 'MPL-2.0' 'LGPL-2.1-or-later')
-depends=('alsa-lib' 'gtk3' 'libcups' 'libxkbcommon' 'libxslt' 'mesa' 'nss'
+depends=('python' 'alsa-lib' 'gtk3' 'libcups' 'libxkbcommon' 'libxslt' 'mesa' 'nss'
          'pango' 'xdg-utils')
 optdepends=('libnotify: desktop notifications'
             'libva: VA-API hardware video acceleration'
@@ -30,8 +30,8 @@ source=("$pkgname-$pkgver-linux-x64.tar.gz"
 # sums from the files it just produced; the all-zero tarball digest below
 # is a fail-closed placeholder until it does.
 sha256sums=('0000000000000000000000000000000000000000000000000000000000000000'
-            '2ac90263a10f273b0b73250dc62706e2a2a9e4c96d0cbeae7ab7b2b767dda37e'
-            'e147933640c6fe1fd3dc2282c0df7a6f0b97f2406e9f0034f8a20183edd180c7')
+            '8de2d5ee3dd43dbb4da86f1966c23600bc4931afabcee03d67e82a642cf3470d'
+            '1fdacb2403bafe430464dcf69d64d34a3eec4b2512d1d9facfa43a93627efdd8')
 
 package() {
   local _dist="$srcdir/$pkgname-$pkgver-linux-x64"

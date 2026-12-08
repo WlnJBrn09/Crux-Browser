@@ -46,6 +46,7 @@ mkdir -p "$STAGE"
 # Runtime closure from the out/ root: executables, shared libraries,
 # resource paks, V8 snapshots and ICU data.
 cp -a "$OUT/crux" "$STAGE/"
+cp -a "$ROOT/packaging/arch/crux-browser-register-desktop.py" "$STAGE/"
 [[ -f "$OUT/crux_sandbox" ]] && cp -a "$OUT/crux_sandbox" "$STAGE/chrome-sandbox"
 # Crashpad is spawned beside the browser; without it a crash takes the
 # process down instead of writing a report.
@@ -55,7 +56,7 @@ find "$OUT" -maxdepth 1 -type f \( -name '*.so' -o -name '*.so.*' \) \
 for f in "$OUT"/*.pak "$OUT"/*.dat "$OUT"/*.bin "$OUT"/*.json; do
   [[ -f "$f" ]] && cp -a "$f" "$STAGE/"
 done
-for d in locales MEIPreload WidevineCdm hyphen-data angledata; do
+for d in locales fonts MEIPreload WidevineCdm hyphen-data angledata; do
   [[ -d "$OUT/$d" ]] && cp -a "$OUT/$d" "$STAGE/"
 done
 # Crux resource paks that GN leaves under gen/crux (not copied to root).

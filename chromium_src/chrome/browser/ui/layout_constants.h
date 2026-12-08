@@ -69,8 +69,8 @@ int GetHorizontalTabPadding();
 // bounds of the group underline.
 inline constexpr int kHorizontalGroupUnderlineInset = 2;
 
-// The tab border radius.
-inline constexpr int kTabBorderRadius = 8;
+// The tab border radius. Square, like the rest of Crux.
+inline constexpr int kTabBorderRadius = 0;
 
 // The amount of space at the top of inactive tabs where mouse clicks are
 // treated as clicks in the "caption" area, i.e. the draggable part of the

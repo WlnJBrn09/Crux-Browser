@@ -28,9 +28,21 @@ bool HasCommandID(int command_id) {
 }  // namespace
 
 TEST(AcceleratorTableTest, CheckCruxAccelerators) {
-  EXPECT_TRUE(HasCommandID(IDC_NEW_OFFTHERECORD_WINDOW_TOR));
-  EXPECT_TRUE(HasCommandID(IDC_TOGGLE_SIDEBAR));
   EXPECT_TRUE(HasCommandID(IDC_NEW_SPLIT_TAB));
+  EXPECT_TRUE(HasCommandID(IDC_SHOW_TAB_LAYOUT_MENU));
+}
+
+TEST(AcceleratorTableTest, CtrlLOpensTabLayoutMenu) {
+  bool focus_location_kept = false;
+  for (const auto& entry : GetAcceleratorList()) {
+    if (entry.keycode == ui::VKEY_L &&
+        entry.modifiers == ui::EF_PLATFORM_ACCELERATOR) {
+      EXPECT_EQ(entry.command_id, IDC_SHOW_TAB_LAYOUT_MENU);
+    }
+    focus_location_kept |= entry.command_id == IDC_FOCUS_LOCATION;
+  }
+  // Alt+D and F6 still reach the address bar.
+  EXPECT_TRUE(focus_location_kept);
 }
 
 TEST(AcceleratorTableTest, CheckDuplicatedAccelerators) {

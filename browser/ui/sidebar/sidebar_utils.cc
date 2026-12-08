@@ -104,7 +104,9 @@ bool HiddenDefaultSidebarItemsContains(SidebarService* service,
 
 bool CanUseSidebar(BrowserWindowInterface* browser) {
   DCHECK(browser);
-  return browser->GetType() == BrowserWindowInterface::Type::TYPE_NORMAL;
+  // Crux has no sidebar: no window gets one, and its commands, menu entries
+  // and settings go with it. Side panels still open on their own.
+  return false;
 }
 
 // If url is relavant with bulitin items, use builtin item's url.

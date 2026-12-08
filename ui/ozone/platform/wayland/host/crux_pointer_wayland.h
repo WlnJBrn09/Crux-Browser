@@ -40,6 +40,7 @@ class CruxVirtualPointer;
 #define CRUX_WAYLAND_TOPLEVEL_WINDOW_CRUX_POINTER_OVERRIDES            \
   bool GetCruxPointerState(::ui::CruxPointerState* state) override;     \
   bool CruxWarpPointer(const ::gfx::PointF& location) override;         \
-  bool CruxPointerButton(int button, bool pressed) override;
+  bool CruxPointerButton(int button, bool pressed) override;            \
+  bool CruxWakePointer() override;
 
 #endif  // CRUX_UI_OZONE_PLATFORM_WAYLAND_HOST_CRUX_POINTER_WAYLAND_H_

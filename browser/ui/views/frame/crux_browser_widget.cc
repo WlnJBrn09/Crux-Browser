@@ -6,8 +6,6 @@
 #include "crux/browser/ui/views/frame/crux_browser_widget.h"
 
 #include "crux/browser/themes/crux_private_window_theme_supplier.h"
-#include "crux/browser/ui/darker_theme/features.h"
-#include "crux/browser/ui/darker_theme/pref_names.h"
 #include "crux/browser/ui/tabs/shared_pinned_tab_service.h"
 #include "crux/browser/ui/tabs/shared_pinned_tab_service_factory.h"
 #include "crux/browser/ui/views/frame/crux_browser_root_view.h"
@@ -15,7 +13,6 @@
 #include "chrome/browser/ui/tabs/features.h"
 #include "chrome/browser/ui/views/frame/browser_view.h"
 #include "chrome/browser/ui/views/frame/browser_widget.h"
-#include "components/prefs/pref_service.h"
 #include "ui/color/color_provider_key.h"
 
 CruxBrowserWidget::CruxBrowserWidget(BrowserView* browser_view)
@@ -77,18 +74,6 @@ ui::ColorProviderKey CruxBrowserWidget::GetColorProviderKey() const {
   if (view_->browser()->GetProfile()->IsGuestSession()) {
     key.color_mode = ui::ColorProviderKey::ColorMode::kDark;
     key.user_color_source = ui::ColorProviderKey::UserColorSource::kGrayscale;
-  }
-
-  if (base::FeatureList::IsEnabled(darker_theme::features::kCruxDarkerTheme)) {
-    // Note that we don't change set SchemeVariant to kDarker if
-    // |theme_supplier_| exists because |theme_supplier_| is for
-    // private/tor/guest window and we don't want to set kDarker for them.
-    if (!theme_supplier_ &&
-        key.color_mode == ui::ColorProviderKey::ColorMode::kDark &&
-        browser_view_->browser()->GetProfile()->GetPrefs()->GetBoolean(
-            darker_theme::prefs::kCruxDarkerMode)) {
-      key.scheme_variant = ui::ColorProviderKey::SchemeVariant::kDarker;
-    }
   }
 
   return key;

@@ -1,0 +1,18 @@
+# Copyright (c) 2026 The Crux Browser Authors. All rights reserved.
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this file,
+# You can obtain one at https://mozilla.org/MPL/2.0/.
+
+assert(is_linux)
+
+source_set("crux_system_theme") {
+  sources = [
+    "system_theme_watcher.cc",
+    "system_theme_watcher.h",
+  ]
+  public_deps = [ "//crux/ui/color:system_palette" ]
+  deps = [
+    "//base",
+    "//ui/native_theme",
+  ]
+}

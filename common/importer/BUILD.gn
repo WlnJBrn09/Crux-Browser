@@ -5,6 +5,7 @@
 
 import("//extensions/buildflags/buildflags.gni")
 import("//mojo/public/tools/bindings/mojom.gni")
+import("//testing/test.gni")
 
 mojom("interfaces") {
   sources = [ "profile_import.mojom" ]
@@ -15,6 +16,20 @@ mojom("interfaces") {
     "//mojo/public/mojom/base",
     "//url/mojom:url_mojom_gurl",
   ]
+}
+
+if (is_linux) {
+  test("profile_detection_unittests") {
+    sources = [ "chromium_profile_detection_unittest.cc" ]
+    deps = [
+      ":importer",
+      "//base",
+      "//base/test:run_all_unittests",
+      "//base/test:test_support",
+      "//components/user_data_importer/common",
+      "//testing/gtest",
+    ]
+  }
 }
 
 source_set("importer") {

@@ -12,15 +12,6 @@
 #include "base/check.h"
 #include "base/feature_list.h"
 #include "base/strings/utf_string_conversions.h"
-#include "crux/browser/ui/containers/container_model.h"
-#include "crux/browser/ui/tabs/crux_tab_prefs.h"
-#include "crux/browser/ui/tabs/public/vertical_tab_controller.h"
-#include "crux/browser/ui/views/frame/crux_browser_view.h"
-#include "crux/browser/ui/views/frame/vertical_tabs/vertical_tab_strip_container_view.h"
-#include "crux/browser/ui/views/frame/vertical_tabs/vertical_tab_strip_region_view.h"
-#include "crux/browser/ui/views/tabs/accent_color/crux_tab_accent_color_palette.h"
-#include "crux/components/tabs/public/tree_tab_node.h"
-#include "crux/grit/crux_generated_resources.h"
 #include "cc/paint/paint_flags.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/ui/layout_constants.h"
@@ -29,8 +20,20 @@
 #include "chrome/browser/ui/views/tabs/hovercard/hover_card_anchor_target.h"
 #include "chrome/browser/ui/views/tabs/tab/alert_indicator_button.h"
 #include "chrome/browser/ui/views/tabs/tab/tab_close_button.h"
+#include "chrome/browser/ui/views/tabs/tab/tab_icon.h"
+#include "chrome/browser/ui/views/tabs/tab/tab_title.h"
 #include "chrome/browser/ui/views/tabs/tab_slot_controller.h"
 #include "components/vector_icons/vector_icons.h"
+#include "crux/browser/ui/containers/container_model.h"
+#include "crux/browser/ui/tabs/crux_tab_mode.h"
+#include "crux/browser/ui/tabs/crux_tab_prefs.h"
+#include "crux/browser/ui/tabs/public/vertical_tab_controller.h"
+#include "crux/browser/ui/views/frame/crux_browser_view.h"
+#include "crux/browser/ui/views/frame/vertical_tabs/vertical_tab_strip_container_view.h"
+#include "crux/browser/ui/views/frame/vertical_tabs/vertical_tab_strip_region_view.h"
+#include "crux/browser/ui/views/tabs/accent_color/crux_tab_accent_color_palette.h"
+#include "crux/components/tabs/public/tree_tab_node.h"
+#include "crux/grit/crux_generated_resources.h"
 #include "ui/base/metadata/metadata_impl_macros.h"
 #include "ui/base/models/image_model.h"
 #include "ui/compositor/compositor.h"
@@ -646,6 +649,66 @@ void CruxTab::Layout(PassKey) {
 
   LayoutTreeToggleButton();
   LayoutSmallTabAccentIcon();
+  if (UsesSafariLayout()) {
+    CenterContentsForSafari();
+  }
+}
+
+bool CruxTab::UsesSafariLayout() const {
+  if (auto* vtc = VerticalTabController::From(
+          controller()->GetBrowserWindowInterface());
+      !vtc || vtc->ShouldShowCruxVerticalTabs()) {
+    return false;
+  }
+  const Profile* profile =
+      controller()->GetBrowserWindowInterface()->GetProfile();
+  return profile && crux_tabs::IsSafariTabLayout(*profile->GetPrefs());
+}
+
+void CruxTab::CenterContentsForSafari() {
+  if (data().pinned || !title_->GetVisible()) {
+    return;
+  }
+  // Safari keeps the close button at the leading edge.
+  if (showing_close_button_) {
+    close_button_->SetX(width() - close_button_->bounds().right());
+  }
+
+  // The favicon, alert indicator and title move together, centered in the
+  // space left between equal margins (the wider of the two sides' needs).
+  int group_left = title_->x();
+  if (showing_icon_) {
+    group_left = std::min(group_left, icon_->x());
+  }
+  if (showing_alert_indicator_) {
+    group_left = std::min(group_left, alert_indicator_button_->x());
+  }
+  int leading = group_left;
+  if (showing_close_button_) {
+    leading = std::max(leading, close_button_->bounds().right());
+  }
+  const int margin = std::max(leading, width() - title_->bounds().right());
+  const int available = width() - 2 * margin;
+  const int prefix = title_->x() - group_left;
+  const int title_width =
+      std::min(title_->GetPreferredSize(views::SizeBounds()).width(),
+               available - prefix);
+  if (title_width <= 0) {
+    return;
+  }
+  const int delta =
+      margin + (available - prefix - title_width) / 2 - group_left;
+  if (showing_icon_) {
+    icon_->SetX(icon_->x() + delta);
+  }
+  if (showing_alert_indicator_) {
+    alert_indicator_button_->SetX(alert_indicator_button_->x() + delta);
+  }
+  const gfx::Rect title_bounds(title_->x() + delta, title_->y(), title_width,
+                               title_->height());
+  title_animation_.Stop();
+  target_title_bounds_ = title_bounds;
+  title_->SetBoundsRect(title_bounds);
 }
 
 void CruxTab::MaybeAdjustLeftForPinnedTab(gfx::Rect* bounds,
@@ -762,6 +825,9 @@ TabSizeInfo CruxTab::GetTabSizeInfo() const {
     const int min_active_width = tab_style()->GetMinimumActiveWidth(false);
     size_info.min_inactive_width =
         std::max(size_info.min_inactive_width, min_active_width);
+  } else if (UsesSafariLayout()) {
+    // Safari tabs share the whole strip instead of stopping at a set width.
+    size_info.standard_width = kSafariTabStandardWidth;
   }
 
   return size_info;

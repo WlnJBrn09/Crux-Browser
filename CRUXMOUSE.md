@@ -47,6 +47,16 @@ Everywhere else the keys pass through untouched.
 - **Activation:** a key press acts only when the focused toplevel family has
   keyboard focus *and* the pointer is inside it. Arrow movement additionally
   requires the compositor to support warps.
+- **Waking the pointer:** the compositor may not have given Crux pointer focus
+  even though the cursor sits over its window: Hyprland's
+  `cursor:hide_on_key_press` withdraws it while typing, and a window that
+  opened under a still cursor never receives it. On a Crux Mouse key press
+  with keyboard focus but no pointer focus, the virtual pointer moves one
+  pixel and back so the compositor re-enters the surface. The move starts once
+  the enter arrives (up to ~0.25 s), and is dropped if it never does. With
+  pointer focus, every fresh (non-repeat) Crux Mouse key press does the same
+  jiggle anyway: that press hid the cursor, warps don't show it again, and
+  pointer motion does.
 - **Clamping:** every surface rect (toplevel + mapped popups, in toplevel
   surface space) is inset by **1 px** on all edges. The cursor is clamped to
   the union: it stops at the edge of the surface it is on, so Hyprland
@@ -140,6 +150,9 @@ Profile prefs (registered in `crux_mouse_prefs.cc`, sanitized on read):
   double-clicks are detected locally (500 ms / 4 px).
 - The optional Hyprland IPC fallback is not built: `wp_pointer_warp_v1`
   covers the supported compositors.
+- Waking the pointer (§3) also needs `zwlr_virtual_pointer_v1`; without it
+  the cursor must be moved by hand first after the compositor hides it, and
+  stays invisible while Crux Mouse moves it.
 
 ## 8. Known limits
 

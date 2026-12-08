@@ -37,11 +37,11 @@ void CruxMultiContentsViewDelegateImpl::WebContentsFocused(
   // its contents area is clicked/focused. Likewise, it never reactivates
   // the normal tab that gets clicked back into after the panel became
   // active. Activate directly in both cases.
-  if (sidebar::IsWebPanelFeatureEnabled() &&
+  auto* sidebar_controller =
+      sidebar::SidebarController::From(base::to_address(bwi_));
+  if (sidebar::IsWebPanelFeatureEnabled() && sidebar_controller &&
       sidebar::IsWebPanelRelatedFocusChange(
-          sidebar::SidebarController::From(base::to_address(bwi_))
-              ->GetWebPanelController(),
-          model, contents)) {
+          sidebar_controller->GetWebPanelController(), model, contents)) {
     if (tabs::TabInterface* tab =
             tabs::TabInterface::MaybeGetFromContents(contents);
         tab && model->GetActiveTab() != tab) {

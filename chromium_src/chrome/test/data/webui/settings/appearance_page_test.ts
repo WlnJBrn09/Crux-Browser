@@ -25,6 +25,18 @@ suite('CruxAppearancePage', () => {
       !!page.shadowRoot.querySelector('settings-crux-appearance-toolbar'))
     assertFalse(!!page.shadowRoot.querySelector('#ctrlTabMru'))
   })
+
+  test('tab layout leads and there is no theme picker', async () => {
+    const page = document.createElement('settings-appearance-page')
+    document.body.appendChild(page)
+    await microtasksFinished()
+
+    const section = page.shadowRoot.querySelector('settings-section')
+    assertTrue(!!section)
+    assertTrue(section.firstElementChild?.localName ===
+               'settings-crux-appearance-tabs')
+    assertFalse(!!page.shadowRoot.querySelector('#themeRow'))
+  })
 })
 
 // On macOS the tab strip can't be switched while the window is fullscreen, so

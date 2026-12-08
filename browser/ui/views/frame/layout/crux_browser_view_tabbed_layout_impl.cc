@@ -13,11 +13,8 @@
 #include "base/check_is_test.h"
 #include "base/i18n/rtl.h"
 #include "base/numerics/safe_conversions.h"
-#include "crux/browser/ui/views/crux_layout_provider.h"
-#include "crux/browser/ui/views/frame/crux_browser_view.h"
-#include "crux/browser/ui/views/infobars/crux_infobar_container_view.h"
-#include "crux/browser/ui/views/sidebar/sidebar_container_view.h"
 #include "build/build_config.h"
+#include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/ui/browser_window/public/browser_window_features.h"
 #include "chrome/browser/ui/exclusive_access/exclusive_access_manager.h"
 #include "chrome/browser/ui/exclusive_access/fullscreen_controller.h"
@@ -33,7 +30,14 @@
 #include "chrome/browser/ui/views/frame/vertical_tab_strip_region_view.h"
 #include "chrome/browser/ui/views/infobars/infobar_container_view.h"
 #include "chrome/browser/ui/views/side_panel/side_panel.h"
+#include "crux/browser/ui/tabs/crux_tab_mode.h"
+#include "crux/browser/ui/views/crux_layout_provider.h"
+#include "crux/browser/ui/views/frame/crux_browser_view.h"
+#include "crux/browser/ui/views/infobars/crux_infobar_container_view.h"
+#include "crux/browser/ui/views/sidebar/sidebar_container_view.h"
+#include "ui/color/color_id.h"
 #include "ui/gfx/geometry/outsets.h"
+#include "ui/views/background.h"
 #include "ui/views/border.h"
 #include "ui/views/controls/separator.h"
 #include "ui/views/layout/layout_provider.h"
@@ -184,6 +188,11 @@ CruxBrowserViewTabbedLayoutImpl::CalculateProposedLayout(
       delegate().GetTabStripType() == TabStripType::kVertical &&
       !views().vertical_tab_strip_region_view->IsVerticalTabStripLeading()) {
     MoveUpstreamVerticalTabStripToTrailingSide(layout, params);
+  }
+
+  if (delegate().GetTabStripType() == TabStripType::kHorizontal &&
+      IsSafariTabLayout()) {
+    MoveTopLevelTabStripBelowTopContainer(layout, params);
   }
 
   if (IsParentedToAndVisible(views().focus_mode_title_bar,
@@ -377,6 +386,10 @@ gfx::Rect CruxBrowserViewTabbedLayoutImpl::CalculateTopContainerLayout(
       layout, params, needs_exclusion);
 
   if (!delegate().ShouldShowVerticalTabs()) {
+    if (IsSafariTabLayout()) {
+      bounds = MoveTabStripBelowToolbar(layout, params, needs_exclusion)
+                   .value_or(bounds);
+    }
     return bounds;
   }
 
@@ -395,6 +408,105 @@ gfx::Rect CruxBrowserViewTabbedLayoutImpl::CalculateTopContainerLayout(
   }
 
   return bounds;
+}
+
+bool CruxBrowserViewTabbedLayoutImpl::IsSafariTabLayout() const {
+  const auto* browser_view =
+      views::AsViewClass<BrowserView>(views().browser_view.get());
+  const Profile* profile = browser_view ? browser_view->GetProfile() : nullptr;
+  return profile && crux_tabs::IsSafariTabLayout(*profile->GetPrefs());
+}
+
+void CruxBrowserViewTabbedLayoutImpl::MoveTopLevelTabStripBelowTopContainer(
+    ProposedLayout& layout,
+    const BrowserLayoutParams& params) const {
+  if (!IsParentedTo(views().horizontal_tab_strip_region_view,
+                    views().browser_view) ||
+      !IsParentedTo(views().top_container, views().browser_view)) {
+    return;
+  }
+  auto* tab_strip =
+      layout.GetLayoutFor(views().horizontal_tab_strip_region_view);
+  auto* top_container = layout.GetLayoutFor(views().top_container);
+  if (!tab_strip || !top_container || !tab_strip->visibility.value_or(true) ||
+      tab_strip->bounds.IsEmpty() || top_container->bounds.IsEmpty() ||
+      top_container->bounds.y() < tab_strip->bounds.y()) {
+    return;
+  }
+
+  // Swap the two: the top container (toolbar, bookmarks bar) goes up to where
+  // the tabs were, and the tabs fill the gap down to the contents.
+  const int contents_top = top_container->bounds.bottom();
+  top_container->bounds.set_y(tab_strip->bounds.y());
+  // No caption buttons down here, so the tabs span the window.
+  tab_strip->bounds =
+      gfx::Rect(params.visual_client_area.x(), top_container->bounds.bottom(),
+                params.visual_client_area.width(),
+                contents_top - top_container->bounds.bottom());
+
+  // The toolbar now has the top row, so it must clear the caption buttons.
+  if (auto* toolbar = top_container->GetLayoutFor(views().toolbar);
+      toolbar && !toolbar->bounds.IsEmpty()) {
+    const gfx::Rect clear = GetBoundsWithExclusion(params, views().toolbar);
+    toolbar->bounds.set_x(clear.x() - top_container->bounds.x());
+    toolbar->bounds.set_width(clear.width());
+  }
+}
+
+void CruxBrowserViewTabbedLayoutImpl::UpdateSafariTabStripBackground() {
+  // The frame only paints behind the top band, so tabs moved below the
+  // toolbar need their own frame-colored background.
+  views::View* region = views().horizontal_tab_strip_region_view;
+  if (!region) {
+    return;
+  }
+  const bool want = IsSafariTabLayout() &&
+                    delegate().GetTabStripType() == TabStripType::kHorizontal;
+  if (want == safari_tab_strip_background_) {
+    return;
+  }
+  safari_tab_strip_background_ = want;
+  region->SetBackground(
+      want ? views::CreateSolidBackground(ui::kColorFrameActive) : nullptr);
+}
+
+std::optional<gfx::Rect>
+CruxBrowserViewTabbedLayoutImpl::MoveTabStripBelowToolbar(
+    ProposedLayout& layout,
+    const BrowserLayoutParams& params,
+    bool needs_exclusion) const {
+  // Safari order: toolbar, bookmarks bar, then the tabs, across the full width.
+  const int top = params.visual_client_area.y();
+  auto* tab_strip =
+      layout.GetLayoutFor(views().horizontal_tab_strip_region_view);
+  auto* toolbar = layout.GetLayoutFor(views().toolbar);
+  if (!tab_strip || !toolbar || !tab_strip->visibility.value_or(true) ||
+      !toolbar->visibility.value_or(true) || tab_strip->bounds.IsEmpty() ||
+      toolbar->bounds.IsEmpty()) {
+    return std::nullopt;
+  }
+
+  const int tab_strip_height = tab_strip->bounds.height();
+  toolbar->bounds = needs_exclusion
+                        ? GetBoundsWithExclusion(params, views().toolbar)
+                        : gfx::Rect(params.visual_client_area.x(), top,
+                                    params.visual_client_area.width(),
+                                    toolbar->bounds.height());
+  int y = toolbar->bounds.bottom();
+  if (auto* bookmarks = layout.GetLayoutFor(views().bookmark_bar)) {
+    bookmarks->bounds.set_y(y);
+    y = bookmarks->bounds.bottom();
+  }
+  tab_strip->bounds =
+      gfx::Rect(params.visual_client_area.x(), y,
+                params.visual_client_area.width(), tab_strip_height);
+  y = tab_strip->bounds.bottom();
+  if (auto* separator = layout.GetLayoutFor(views().top_container_separator)) {
+    separator->bounds.set_y(y);
+    y = separator->bounds.bottom();
+  }
+  return gfx::Rect(params.visual_client_area.x(), top,
+                   params.visual_client_area.width(), y - top);
 }
 
 void CruxBrowserViewTabbedLayoutImpl::DoPreLayoutComputations(
@@ -418,6 +530,7 @@ void CruxBrowserViewTabbedLayoutImpl::DoPostLayoutVisualAdjustments(
     const BrowserLayoutParams& params) {
   BrowserViewTabbedLayoutImpl::DoPostLayoutVisualAdjustments(params);
   UpdateInsetsForVerticalTabStrip();
+  UpdateSafariTabStripBackground();
   delegate().UpdateContentsCornerRadii(CalculateContentsCornerRadii(),
                                        CalculateWebPanelCornerRadii());
 

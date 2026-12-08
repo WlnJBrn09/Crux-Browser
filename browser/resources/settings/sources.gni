@@ -31,9 +31,6 @@ crux_settings_preprocessor_defines = [
 ]
 
 crux_settings_web_component_files = [
-  "ad_block_only_mode_page/ad_block_only_mode_alert.ts",
-  "ad_block_only_mode_page/ad_block_only_mode_page.ts",
-  "crux_appearance_page/sidebar.ts",
   "crux_appearance_page/tabs.ts",
   "crux_appearance_page/toolbar.ts",
   "crux_clear_browsing_data_dialog/crux_clear_browsing_data_on_exit_page.ts",
@@ -51,24 +48,14 @@ crux_settings_web_component_files = [
   "crux_search_engines_page/private_search_engine_list_dialog.ts",
   "crux_system_page/crux_system_page_index.ts",
   "crux_default_extensions_page/crux_extensions_page_index.ts",
-  "default_crux_shields_page/crux_adblock_subpage.ts",
-  "default_crux_shields_page/components/crux_adblock_editor.ts",
-  "default_crux_shields_page/components/crux_adblock_scriptlet_editor.ts",
-  "default_crux_shields_page/components/crux_adblock_scriptlet_list.ts",
-  "default_crux_shields_page/components/crux_adblock_subscribe_dropdown.ts",
-  "default_crux_shields_page/default_crux_shields_page.ts",
-  "default_crux_shields_page/shields_page_index.ts",
   "getting_started_page/getting_started.ts",
   "getting_started_page/getting_started_page_index.ts",
   "site_settings/site_settings_autoplay.ts",
   "site_settings/site_settings_google.ts",
-  "site_settings/site_settings_shields.ts",
-  "social_blocking_page/social_blocking_page.ts",
   "ui/searchable_drop_down_cros.ts",
 ]
 
 crux_settings_ts_files = [
-  "ad_block_only_mode_page/ad_block_only_mode_mixin.ts",
   "br/all_sites.ts",
   "br/about_page.ts",
   "br/basic_page.ts",
@@ -101,8 +88,6 @@ crux_settings_ts_files = [
   "crux_routes.ts",
   "crux_search_engines_page/crux_search_engines_page_browser_proxy.ts",
   "crux_window.ts",
-  "default_crux_shields_page/crux_adblock_browser_proxy.ts",
-  "default_crux_shields_page/default_crux_shields_browser_proxy.ts",
   "shortcuts_page/shortcuts_page.ts",
 ]
 

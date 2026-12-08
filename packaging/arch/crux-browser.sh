@@ -11,6 +11,12 @@
 # (mode 600 or stricter), which is the explicit opt-in for dangerous flags.
 set -euo pipefail
 
+# Register chooser entries for this user; never change existing defaults.
+if [[ -f /opt/crux-browser/crux-browser-register-desktop.py && "${1:-}" != --version && "${1:-}" != --help ]]; then
+  python3 /opt/crux-browser/crux-browser-register-desktop.py 2>/dev/null || true
+fi
+
+
 XDG_CONFIG_HOME="${XDG_CONFIG_HOME:-$HOME/.config}"
 FLAGS=()
 FLAGS_FILE="$XDG_CONFIG_HOME/crux-browser-flags.conf"

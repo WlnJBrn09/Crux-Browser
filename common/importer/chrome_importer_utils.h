@@ -37,6 +37,13 @@ base::FilePath GetCruxUserDataFolder();
 
 #if BUILDFLAG(IS_LINUX)
 base::FilePath GetOperaSnapUserDataFolder();
+
+struct ChromiumImportSource {
+  base::FilePath user_data_folder;
+  std::string browser_name;
+  user_data_importer::ImporterType importer_type;
+};
+std::vector<ChromiumImportSource> GetAdditionalChromiumImportSources();
 #endif
 base::ListValue GetChromeSourceProfiles(const base::FilePath& local_state);
 bool ChromeImporterCanImport(const base::FilePath& profile,

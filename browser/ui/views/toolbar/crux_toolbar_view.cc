@@ -18,7 +18,6 @@
 #include "base/i18n/rtl.h"
 #include "crux/app/crux_command_ids.h"
 #include "crux/app/vector_icons/vector_icons.h"
-#include "crux/browser/ui/sidebar/sidebar_controller.h"
 #include "crux/browser/ui/tabs/crux_tab_prefs.h"
 #include "crux/browser/ui/tabs/public/vertical_tab_controller.h"
 #include "crux/browser/ui/views/frame/crux_browser_view.h"
@@ -386,11 +385,7 @@ void CruxToolbarView::Init() {
   bookmark_->UpdateImageAndText();
   SetCruxButtonFlexBehavior(bookmark_);
 
-  side_panel_ = AddChildViewAt(
-      std::make_unique<SidePanelButton>(
-          sidebar::SidebarController::From(browser()), profile->GetPrefs()),
-      *GetIndexOf(app_menu_button_) - 1);
-  SetCruxButtonFlexBehavior(side_panel_);
+  // No sidebar, so no sidebar button.
 
 #if BUILDFLAG(ENABLE_CRUX_WALLET)
   wallet_ =

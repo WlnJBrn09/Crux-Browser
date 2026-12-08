@@ -22,8 +22,10 @@
   padding-top: 0;
 }
 
-#appearance > sp-heading {
-  height: 60px;
+/* Crux follows the desktop's theme: no themes or colors to pick. */
+#appearance,
+#appearance + .sp-cards-separator {
+  display: none;
 }
 
 sp-heading h2[slot='heading'] {

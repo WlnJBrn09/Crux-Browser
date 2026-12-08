@@ -119,6 +119,22 @@ class CruxBrowserViewTabbedLayoutImpl : public BrowserViewTabbedLayoutImpl {
       BrowserViewLayoutDelegate::WindowState window_state);
 
  private:
+  // Whether the profile uses the Safari tab layout.
+  bool IsSafariTabLayout() const;
+  void UpdateSafariTabStripBackground();
+  bool safari_tab_strip_background_ = false;
+  // Safari layout when the tab strip is a child of the browser view: puts the
+  // top container above it.
+  void MoveTopLevelTabStripBelowTopContainer(
+      ProposedLayout& layout,
+      const BrowserLayoutParams& params) const;
+  // Restacks the top container's children as toolbar, bookmarks bar, tab strip
+  // and separator, and returns the top container's new local bounds. Returns
+  // nullopt, changing nothing, when the tab strip or toolbar isn't shown.
+  std::optional<gfx::Rect> MoveTabStripBelowToolbar(
+      ProposedLayout& layout,
+      const BrowserLayoutParams& params,
+      bool needs_exclusion) const;
   void CalculateCruxVerticalTabStripLayout(
       ProposedLayout& layout,
       const BrowserLayoutParams& params) const;

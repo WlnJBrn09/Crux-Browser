@@ -38,15 +38,16 @@ export class SettingsCruxAppearanceTabsElement extends SettingsCruxAppearanceTab
 
   static get properties() {
     return {
+      // Same order as the Ctrl+L menu.
       cruxTabModes_: {
         readOnly: true,
         type: Array,
         value() {
           return [
             {
-              value: 0,
+              value: 3,
               name: loadTimeData.getString(
-                'appearanceSettingsCruxTabModeVertical',
+                'appearanceSettingsCruxTabModeClassic',
               ),
             },
             {
@@ -56,21 +57,27 @@ export class SettingsCruxAppearanceTabsElement extends SettingsCruxAppearanceTab
               ),
             },
             {
+              value: 4,
+              name: loadTimeData.getString(
+                'appearanceSettingsCruxTabModeClassicVertical',
+              ),
+            },
+            {
+              value: 0,
+              name: loadTimeData.getString(
+                'appearanceSettingsCruxTabModeVertical',
+              ),
+            },
+            {
               value: 2,
               name: loadTimeData.getString(
                 'appearanceSettingsCruxTabModeSafari',
               ),
             },
             {
-              value: 3,
+              value: 5,
               name: loadTimeData.getString(
-                'appearanceSettingsCruxTabModeClassic',
-              ),
-            },
-            {
-              value: 4,
-              name: loadTimeData.getString(
-                'appearanceSettingsCruxTabModeClassicVertical',
+                'appearanceSettingsCruxTabModeCruxSafari',
               ),
             },
           ]
@@ -204,7 +211,7 @@ export class SettingsCruxAppearanceTabsElement extends SettingsCruxAppearanceTab
   declare private cruxTabModePref_: PrefObject<number>|undefined
   declare private floatingModePrefKey_: string
   declare private verticalTabsEnabledPrefKey_: string
-  private applyingTabMode_ = false
+  private syncTabModeTimer_ = 0
 
   override connectedCallback() {
     super.connectedCallback()
@@ -231,79 +238,44 @@ export class SettingsCruxAppearanceTabsElement extends SettingsCruxAppearanceTab
     })
   }
 
+  // Other UI (the tab context menu, focus mode) can change these prefs. Once
+  // a burst of changes settles, fall back to the plain mode they amount to if
+  // the stored layout no longer matches them; see GetEffectiveCruxTabMode().
   private syncCruxTabMode_() {
-    if (this.applyingTabMode_ ||
-        !this.verticalTabsEnabledPref_ ||
-        !this.verticalTabsHideCompletelyWhenCollapsedPref_ ||
-        !this.focusModeEnabledPref_ ||
-        !this.compactHorizontalTabsPref_ ||
+    clearTimeout(this.syncTabModeTimer_)
+    this.syncTabModeTimer_ = setTimeout(() => this.doSyncCruxTabMode_(), 200)
+  }
+
+  private doSyncCruxTabMode_() {
+    if (!this.verticalTabsEnabledPref_ || !this.focusModeEnabledPref_ ||
         !this.cruxTabModePref_) {
       return
     }
-    let derivedMode: number
-    if (this.verticalTabsEnabledPref_.value) {
-      const autoHide =
-          this.verticalTabsHideCompletelyWhenCollapsedPref_.value ||
-          (Boolean(this.verticalTabsCollapsedPref_?.value) &&
-           Boolean(this.verticalTabsFloatingPref_?.value))
-      derivedMode = autoHide ? 0 : 4
-    } else if (this.focusModeEnabledPref_.value) {
-      derivedMode = 1
-    } else if (this.compactHorizontalTabsPref_.value) {
-      derivedMode = 2
-    } else {
-      derivedMode = 3
+    const vertical = this.verticalTabsEnabledPref_.value
+    const focus = this.focusModeEnabledPref_.value
+    const autoHide =
+        Boolean(this.verticalTabsHideCompletelyWhenCollapsedPref_?.value) ||
+        (Boolean(this.verticalTabsCollapsedPref_?.value) &&
+         Boolean(this.verticalTabsFloatingPref_?.value))
+    const stored = this.cruxTabModePref_.value
+    const matches: {[mode: number]: boolean} = {
+      0: vertical && autoHide,
+      4: vertical && !autoHide,
+      1: !vertical && focus,
+      5: !vertical && focus,
+      2: !vertical && !focus,
+      3: !vertical && !focus,
     }
-    if (derivedMode !== this.cruxTabModePref_.value) {
-      chrome.settingsPrivate.setPref('crux.tabs.crux_tab_mode', derivedMode)
+    if (matches[stored]) {
+      return
     }
+    const derived = vertical ? (autoHide ? 0 : 4) : (focus ? 1 : 3)
+    chrome.settingsPrivate.setPref('crux.tabs.crux_tab_mode', derived)
   }
 
   private onCruxTabModeChange_(e: Event) {
     const target = e.target as { pref?: PrefObject<number> } | null
-    const mode = target?.pref?.value ?? 0
-    const pending: Array<Promise<boolean>> = []
-    const setPref = (key: string, value: boolean) => {
-      pending.push(chrome.settingsPrivate.setPref(key, value))
-    }
-
-    this.applyingTabMode_ = true
-    switch (mode) {
-      case 0: // Crux Vertical: hidden at edge, pops out on hover
-        setPref(this.verticalTabsEnabledPrefKey_, true)
-        setPref('crux.tabs.vertical_tabs_collapsed', true)
-        setPref('crux.tabs.vertical_tabs_hide_completely_when_collapsed', true)
-        setPref(this.floatingModePrefKey_, true)
-        setPref('crux.focus_mode.enabled', false)
-        setPref('crux.tabs.compact_horizontal_tabs', false)
-        break
-      case 1: // Crux Horizontal: classic horizontal, auto-hides & pops down on hover
-        setPref(this.verticalTabsEnabledPrefKey_, false)
-        setPref('crux.focus_mode.enabled', true)
-        setPref('crux.tabs.compact_horizontal_tabs', false)
-        break
-      case 2: // Safari: compact single-density horizontal strip
-        setPref(this.verticalTabsEnabledPrefKey_, false)
-        setPref('crux.focus_mode.enabled', false)
-        setPref('crux.tabs.compact_horizontal_tabs', true)
-        break
-      case 3: // Classic: normal horizontal, no hiding
-        setPref(this.verticalTabsEnabledPrefKey_, false)
-        setPref('crux.focus_mode.enabled', false)
-        setPref('crux.tabs.compact_horizontal_tabs', false)
-        break
-      case 4: // Classic Vertical: always visible vertical rail, no hiding
-        setPref(this.verticalTabsEnabledPrefKey_, true)
-        setPref('crux.tabs.vertical_tabs_collapsed', false)
-        setPref('crux.tabs.vertical_tabs_hide_completely_when_collapsed', false)
-        setPref(this.floatingModePrefKey_, false)
-        setPref('crux.focus_mode.enabled', false)
-        setPref('crux.tabs.compact_horizontal_tabs', false)
-        break
-    }
-    Promise.all(pending).finally(() => {
-      this.applyingTabMode_ = false
-    })
+    chrome.send('setCruxTabMode', [target?.pref?.value ?? 0])
   }
 
   private onOpenExtensionsClick_() {

@@ -204,6 +204,11 @@ class CruxTab : public Tab
   // Lays out the small tab accent icon view (visibility and bounds).
   void LayoutSmallTabAccentIcon();
 
+  // Safari tab layout: tabs fill the strip and center their contents.
+  static constexpr int kSafariTabStandardWidth = 1 << 14;
+  bool UsesSafariLayout() const;
+  void CenterContentsForSafari();
+
 #if BUILDFLAG(ENABLE_CONTAINERS)
   // Starts observing container list changes if not already observing.
   void MaybeObserveContainerChanges();

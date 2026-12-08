@@ -639,7 +639,6 @@ test("crux_unit_tests") {
         [ "//crux/browser/ui/views/crux_tooltips/crux_tooltips_unittest.cc" ]
     deps += [
       "//crux/browser/onboarding:unit_tests",
-      "//crux/browser/ui/darker_theme:unit_tests",
       "//crux/browser/ui/sidebar:unit_tests",
       "//crux/browser/ui/views/crux_tooltips",
       "//crux/browser/ui/views/frame/edge_reveal:unit_tests",
@@ -1548,7 +1547,6 @@ test("crux_browser_tests") {
     deps += [
       "//crux/browser:crux_browser_features",
       "//crux/browser/onboarding:browser_tests",
-      "//crux/browser/ui/darker_theme:browser_tests",
       "//crux/browser/ui/focus_mode",
       "//crux/browser/ui/sidebar:browser_tests",
       "//crux/browser/ui/tabs:browser_tests",
@@ -1660,11 +1658,6 @@ test("crux_browser_tests") {
     }
   }
 
-  if (toolkit_views && enable_extensions) {
-    sources +=
-        [ "//crux/browser/ui/views/crux_actions/pwa_shields_browsertest.cc" ]
-    deps += [ "//crux/browser/ui/views/crux_actions" ]
-  }
 
   if (enable_commander) {
     deps += [ "//crux/browser/ui/commander:browser_tests" ]
@@ -2042,7 +2035,6 @@ if (!is_android && !is_ios) {
       "//base/test:run_all_unittests",
       "//base/test:test_support",
       "//crux/browser/crux_stats:buildflags",
-      "//crux/browser/themes",
       "//crux/components/ai_chat/core/common/buildflags",
       "//crux/components/crux_ads/buildflags",
       "//crux/components/crux_education:buildflags",
@@ -2067,6 +2059,7 @@ if (!is_android && !is_ios) {
     deps += [
       "//crux/browser/ui/crux_mouse:prefs",
       "//crux/components/crux_mouse/common:unit_tests",
+      "//crux/ui/color:unit_tests",
     ]
   }
 }

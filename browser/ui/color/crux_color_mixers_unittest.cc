@@ -5,9 +5,7 @@
 
 #include <cmath>
 
-#include "base/test/scoped_feature_list.h"
 #include "crux/browser/ui/color/crux_color_id.h"
-#include "crux/browser/ui/darker_theme/features.h"
 #include "crux/ui/color/nala/nala_color_id.h"
 #include "chrome/browser/ui/color/chrome_color_id.h"
 #include "chrome/browser/ui/color/chrome_color_mixers.h"
@@ -33,12 +31,6 @@ class CruxColorMixersTest : public testing::Test {
   void AddUiAndChromeColorMixers() {
     ui::AddColorMixers(&color_provider_, color_provider_key_);
     AddColorMixers();
-  }
-
-  void SetDarkerScheme() {
-    color_provider_key_.color_mode = ui::ColorProviderKey::ColorMode::kDark;
-    color_provider_key_.scheme_variant =
-        ui::ColorProviderKey::SchemeVariant::kDarker;
   }
 
   // TabStyle::GetTabForegroundColor() reads the hover IDs for hovered inactive
@@ -114,14 +106,6 @@ TEST_F(CruxColorMixersTest, ChromaticUserColorTintsTabColorsTest) {
 }
 
 TEST_F(CruxColorMixersTest, HoveredInactiveTabForegroundTest) {
-  AddUiAndChromeColorMixers();
-  ExpectHoveredInactiveTabForegroundUnchanged();
-}
-
-TEST_F(CruxColorMixersTest, HoveredInactiveTabForegroundDarkerThemeTest) {
-  base::test::ScopedFeatureList feature_list(
-      darker_theme::features::kCruxDarkerTheme);
-  SetDarkerScheme();
   AddUiAndChromeColorMixers();
   ExpectHoveredInactiveTabForegroundUnchanged();
 }

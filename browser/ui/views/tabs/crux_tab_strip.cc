@@ -92,6 +92,11 @@ CruxTabStrip::CruxTabStrip(
             &CruxTabStrip::OnScrollableHorizontalTabStripPrefChanged,
             base::Unretained(this)));
   }
+  crux_tab_mode_.Init(
+      crux_tabs::kCruxTabMode,
+      controller_->GetBrowserWindowInterface()->GetProfile()->GetPrefs(),
+      base::BindRepeating(&CruxTabStrip::OnCruxTabModePrefChanged,
+                          base::Unretained(this)));
   compact_horizontal_tabs_.Init(
       crux_tabs::kCompactHorizontalTabs, g_browser_process->local_state(),
       base::BindRepeating(&CruxTabStrip::OnCompactModePrefChanged,
@@ -371,6 +376,15 @@ void CruxTabStrip::OnAlwaysHideCloseButtonPrefChanged() {
   for (int i = 0; i < GetTabCount(); ++i) {
     tab_at(i)->InvalidateLayout();
   }
+}
+
+void CruxTabStrip::OnCruxTabModePrefChanged() {
+  // The Safari layout changes tab widths and where each tab's contents sit.
+  for (int i = 0; i < GetTabCount(); ++i) {
+    tab_at(i)->InvalidateLayout();
+  }
+  InvalidateTabContainerLayout();
+  PreferredSizeChanged();
 }
 
 void CruxTabStrip::OnTabMinWidthModePrefChanged() {

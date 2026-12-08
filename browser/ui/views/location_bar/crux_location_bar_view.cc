@@ -23,6 +23,7 @@
 #include "crux/components/commander/common/buildflags/buildflags.h"
 #include "crux/components/playlist/core/common/buildflags/buildflags.h"
 #include "crux/grit/crux_theme_resources.h"
+#include "cc/paint/paint_flags.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/themes/theme_service_factory.h"
 #include "chrome/browser/ui/layout_constants.h"
@@ -41,6 +42,8 @@
 #include "ui/base/metadata/metadata_impl_macros.h"
 #include "ui/base/resource/resource_bundle.h"
 #include "ui/compositor/layer.h"
+#include "ui/gfx/canvas.h"
+#include "ui/gfx/geometry/rect_f.h"
 #include "ui/gfx/geometry/rounded_corners_f.h"
 #include "ui/gfx/geometry/size.h"
 #include "ui/gfx/geometry/skia_conversions.h"
@@ -244,6 +247,25 @@ void CruxLocationBarView::RefreshBackground() {
     shadow_->SetVisible(show_shadow);
     return;
   }
+}
+
+void CruxLocationBarView::OnPaintBorder(gfx::Canvas* canvas) {
+  if (browser_->GetType() != BrowserWindowInterface::Type::TYPE_NORMAL) {
+    LocationBarView::OnPaintBorder(canvas);
+    return;
+  }
+  // A hairline frame rather than a shadow; the accent while editing.
+  const bool editing =
+      GetOmniboxController()->edit_model()->is_caret_visible();
+  cc::PaintFlags flags;
+  flags.setStyle(cc::PaintFlags::kStroke_Style);
+  flags.setStrokeWidth(1);
+  flags.setColor(GetColorProvider()->GetColor(
+      editing ? ui::ColorId{kColorLocationBarFocusRing}
+              : ui::ColorId{kColorLocationBarBorder}));
+  gfx::RectF rect(GetLocalBounds());
+  rect.Inset(0.5f);
+  canvas->DrawRect(rect, flags);
 }
 
 int CruxLocationBarView::GetMinimumTrailingWidth() const {

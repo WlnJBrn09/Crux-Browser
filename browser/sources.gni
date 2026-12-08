@@ -701,7 +701,6 @@ if (toolkit_views) {
   crux_chrome_browser_deps += [
     "//crux/browser/onboarding",
     "//crux/browser/onboarding:impl",
-    "//crux/browser/ui/darker_theme",
     "//crux/browser/ui/views/crux_help_bubble:impl",
     "//crux/components/sidebar/browser",
   ]
@@ -908,5 +907,10 @@ if (deprecate_ipfs) {
 }
 
 if (is_linux) {
-  crux_chrome_browser_deps += [ "//crux/browser/ui/crux_mouse" ]
+  crux_chrome_browser_deps += [
+    "//crux/browser/ui/crux_fonts",
+    "//crux/browser/ui/crux_fonts:bundled_fonts",
+    "//crux/browser/ui/crux_system_theme",
+    "//crux/browser/ui/crux_mouse",
+  ]
 }

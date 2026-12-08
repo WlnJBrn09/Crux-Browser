@@ -1,0 +1,17 @@
+diff --git a/ui/base/webui/web_ui_util.cc b/ui/base/webui/web_ui_util.cc
+index 421bf417f719dd726c85d75851c05ffa4e3aaf28..a1e6b1ecd16add84b3f8469228f2d43be458683d 100644
+--- a/ui/base/webui/web_ui_util.cc
++++ b/ui/base/webui/web_ui_util.cc
+@@ -44,11 +44,8 @@ namespace {
+ constexpr float kMaxScaleFactor = 1000.0f;
+ 
+ std::string GetFontFamilyMd() {
+-#if BUILDFLAG(IS_LINUX)
+-  return "Roboto, " + GetFontFamily();
+-#else
++  // Crux: the UI font everywhere, not Roboto.
+   return GetFontFamily();
+-#endif
+ }
+ 
+ std::string GetWebUiCssTextDefaults(const std::string& css_template) {

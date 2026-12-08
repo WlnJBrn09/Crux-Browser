@@ -4,13 +4,14 @@ Name=Crux Browser
 GenericName=Web Browser
 Comment=Debloated, keyboard-first Chromium browser without crypto, ads, AI, or telemetry
 Exec=/usr/bin/crux-browser %U
+TryExec=/usr/bin/crux-browser
 StartupNotify=true
 StartupWMClass=crux-browser
 Terminal=false
 Icon=crux-browser
 Type=Application
 Categories=Network;WebBrowser;
-MimeType=application/pdf;application/xhtml+xml;application/xhtml_xml;text/html;text/mml;text/xml;x-scheme-handler/http;x-scheme-handler/https;
+MimeType=application/pdf;application/xhtml+xml;application/xml;application/json;application/x-mimearchive;multipart/related;text/html;text/plain;text/xml;image/avif;image/bmp;image/gif;image/jpeg;image/png;image/svg+xml;image/webp;image/x-icon;image/vnd.microsoft.icon;audio/flac;audio/mpeg;audio/ogg;audio/wav;audio/webm;audio/x-wav;video/mp4;video/ogg;video/webm;x-scheme-handler/http;x-scheme-handler/https;
 Actions=new-window;new-private-window;
 
 [Desktop Action new-window]

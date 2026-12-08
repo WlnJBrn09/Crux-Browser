@@ -27,9 +27,6 @@ export default function addCruxRoutes(r: Partial<SettingsRoutes>) {
     r.IMPORT_DATA = r.PROFILES.createChild('/importData')
     r.IMPORT_DATA.isNavigableDialog = true
   }
-  r.SHIELDS = r.BASIC.createSection('/shields', 'shields')
-  r.SHIELDS_ADBLOCK = r.SHIELDS.createChild('/shields/filters')
-
   if (loadTimeData.getBoolean('areShortcutsSupported')) {
     if (r.SYSTEM) {
       r.SHORTCUTS = r.SYSTEM.createChild('/system/shortcuts')
@@ -65,7 +62,6 @@ export default function addCruxRoutes(r: Partial<SettingsRoutes>) {
       r.SITE_SETTINGS_GOOGLE_SIGN_IN =
         r.SITE_SETTINGS.createChild('googleSignIn')
     }
-    r.SITE_SETTINGS_SHIELDS_STATUS = r.SITE_SETTINGS.createChild('cruxShields')
     if (r.SITE_SETTINGS_ADS) {
       delete r.SITE_SETTINGS_ADS
     } else {

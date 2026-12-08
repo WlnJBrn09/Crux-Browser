@@ -17,6 +17,7 @@
 #include "ui/events/types/event_type.h"
 #include "ui/gfx/geometry/point_f.h"
 #include "ui/gfx/geometry/vector2d.h"
+#include "ui/gfx/geometry/vector2d_f.h"
 
 namespace aura {
 class WindowTreeHost;
@@ -69,8 +70,9 @@ class CruxMouseController : public ui::EventHandler {
 
   void UpdateTimer();
   void OnTick();
-  // Moves one pixel along the held arrows (start of a hold).
-  void Nudge(const ui::CruxPointerState& state);
+  // Moves one pixel along `direction` (start of a hold).
+  void Nudge(const gfx::Vector2dF& direction,
+             const ui::CruxPointerState& state);
   // Warps `cursor_` by `step`, clamped to the family's surfaces.
   void MoveBy(const gfx::Vector2d& step, const ui::CruxPointerState& state);
   void CancelGesture();
@@ -97,6 +99,10 @@ class CruxMouseController : public ui::EventHandler {
   // Ticks since a warp was last confirmed by the compositor; warps it
   // rejects must not let `cursor_` drift away from the real pointer.
   int unconfirmed_ticks_ = 0;
+  // Ticks spent waiting for pointer focus after CruxWakePointer().
+  int wake_ticks_ = 0;
+  // A press that arrived without pointer focus still owes its first pixel.
+  std::optional<gfx::Vector2dF> pending_nudge_;
 
   // Left press came from the virtual pointer (vs. fallback events).
   bool left_via_compositor_ = false;

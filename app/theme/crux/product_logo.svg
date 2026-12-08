@@ -1,12 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 232 232">
+  <!-- Copyright (c) 2026 The Crux Browser Authors -->
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#17191F"/>
-      <stop offset="100%" stop-color="#0E0F11"/>
+    <linearGradient id="crux-disc" x1="28" y1="12" x2="204" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#B4B7FF"/>
+      <stop offset="0.55" stop-color="#6E73EE"/>
+      <stop offset="1" stop-color="#3A3DB0"/>
     </linearGradient>
   </defs>
-  <rect x="8" y="8" width="240" height="240" rx="54" fill="url(#bg)" stroke="#2A2E37" stroke-width="6"/>
-  <circle cx="128" cy="128" r="82" fill="none" stroke="#ECEEF2" stroke-opacity="0.22" stroke-width="4"/>
-  <path d="M128 38 L150 106 L218 128 L150 150 L128 218 L106 150 L38 128 L106 106 Z" fill="#ECEEF2"/>
-  <circle cx="128" cy="128" r="15" fill="#0E0F11" stroke="#ECEEF2" stroke-width="6"/>
+  <path fill="url(#crux-disc)" d="M 34.32 198.36 A 116 116 0 0 1 169.27 12.96 L 148.37 9.66 A 60 60 0 0 0 80.11 57.52 L 67.71 121.53 A 22 22 0 0 0 75.45 142.8 L 129.93 186.97 A 44 44 0 0 1 86.13 206.54 L 34.32 198.36 Z M 197.68 33.64 A 116 116 0 0 1 62.73 219.04 L 83.63 222.34 A 60 60 0 0 0 151.89 174.48 L 164.29 110.47 A 22 22 0 0 0 156.55 89.2 L 102.07 45.03 A 44 44 0 0 1 145.87 25.46 L 197.68 33.64 Z"/>
+  <path fill="#DFE1FF" d="M 134.24 166.12 A 6 6 0 0 1 128.41 165.14 L 85.53 130.37 A 6 6 0 0 1 83.42 124.57 L 93.92 70.38 A 6 6 0 0 1 97.76 65.88 Z"/>
+  <path fill="#A4A8F8" d="M 97.76 65.88 A 6 6 0 0 1 103.59 66.86 L 146.47 101.63 A 6 6 0 0 1 148.58 107.43 L 138.08 161.62 A 6 6 0 0 1 134.24 166.12 Z"/>
 </svg>

@@ -3,11 +3,13 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
+#include <vector>
+
 #include "base/containers/extend.h"
-#include "crux/app/crux_command_ids.h"
-#include "crux/components/commander/common/buildflags/buildflags.h"
 #include "build/build_config.h"
 #include "chrome/browser/ui/actions/command_id_to_action_id.h"
+#include "crux/app/crux_command_ids.h"
+#include "crux/components/commander/common/buildflags/buildflags.h"
 
 #include <chrome/browser/ui/accelerator_table.cc>
 
@@ -18,8 +20,8 @@ constexpr AcceleratorMapping kCruxAcceleratorMap[] = {
     {ui::VKEY_S, ui::EF_PLATFORM_ACCELERATOR | ui::EF_SHIFT_DOWN,
      IDC_SHARING_HUB_SCREENSHOT},
     {ui::VKEY_M, ui::EF_CONTROL_DOWN, IDC_TOGGLE_TAB_MUTE},
-    // Ctrl+B (or Cmd+B)
-    {ui::VKEY_B, ui::EF_PLATFORM_ACCELERATOR, IDC_TOGGLE_SIDEBAR},
+    // Ctrl+L — tab layout menu. The address bar keeps Alt+D and F6.
+    {ui::VKEY_L, ui::EF_PLATFORM_ACCELERATOR, IDC_SHOW_TAB_LAYOUT_MENU},
     // Ctrl+Alt+T (Cmd+Alt+T on Mac) — Split View
     {ui::VKEY_T, ui::EF_PLATFORM_ACCELERATOR | ui::EF_ALT_DOWN,
      IDC_NEW_SPLIT_TAB},
@@ -37,6 +39,11 @@ constexpr AcceleratorMapping kCruxAcceleratorMap[] = {
 std::vector<AcceleratorMapping> GetAcceleratorList() {
   std::vector<AcceleratorMapping> accelerator_list(
       GetAcceleratorList_ChromiumImpl());
+  std::erase_if(accelerator_list, [](const AcceleratorMapping& mapping) {
+    return mapping.keycode == ui::VKEY_L &&
+           mapping.modifiers == ui::EF_PLATFORM_ACCELERATOR &&
+           mapping.command_id == IDC_FOCUS_LOCATION;
+  });
 
   size_t crux_entries_start = accelerator_list.size();
   base::Extend(accelerator_list, base::span(kCruxAcceleratorMap));

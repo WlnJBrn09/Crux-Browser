@@ -22,6 +22,8 @@ class CruxBrowserAppMenuButton : public BrowserAppMenuButton {
   explicit CruxBrowserAppMenuButton(ToolbarView* toolbar_view);
   ~CruxBrowserAppMenuButton() override;
 
+  void ShowMenuWithFlags(int run_types) override;
+
  private:
   FRIEND_TEST_ALL_PREFIXES(CruxAppMenuBrowserTest,
                            AppMenuButtonUpgradeAlertTest);

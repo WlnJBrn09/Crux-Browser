@@ -15,6 +15,11 @@
 #include "components/prefs/pref_service.h"
 #include "services/network/public/cpp/shared_url_loader_factory.h"
 
+#if BUILDFLAG(IS_LINUX)
+#include "crux/browser/ui/crux_fonts/crux_fonts_linux.h"
+#include "crux/browser/ui/crux_system_theme/system_theme_watcher.h"
+#endif
+
 #if BUILDFLAG(IS_LINUX) && BUILDFLAG(IS_OZONE)
 #include "crux/browser/ui/crux_mouse/crux_mouse_controller.h"
 #endif
@@ -64,6 +69,14 @@ CruxBrowserMainExtraParts::CruxBrowserMainExtraParts() = default;
 
 CruxBrowserMainExtraParts::~CruxBrowserMainExtraParts() = default;
 
+void CruxBrowserMainExtraParts::PreEarlyInitialization() {
+#if BUILDFLAG(IS_LINUX)
+  crux_fonts::RegisterBundledFonts();
+  // Before any window paints, while blocking is still allowed.
+  crux::LoadSystemPaletteAtStartup();
+#endif
+}
+
 void CruxBrowserMainExtraParts::PreProfileInit() {
 #if BUILDFLAG(ENABLE_CRUX_ADS)
   // Initialize ads stats helper
@@ -78,6 +91,9 @@ void CruxBrowserMainExtraParts::PreProfileInit() {
 
 void CruxBrowserMainExtraParts::PostBrowserStart() {
   g_crux_browser_process->StartCruxServices();
+#if BUILDFLAG(IS_LINUX)
+  system_theme_watcher_ = std::make_unique<crux::SystemThemeWatcher>();
+#endif
 #if BUILDFLAG(IS_LINUX) && BUILDFLAG(IS_OZONE)
   crux_mouse_controller_ =
       std::make_unique<crux_mouse::CruxMouseController>();
@@ -85,6 +101,9 @@ void CruxBrowserMainExtraParts::PostBrowserStart() {
 }
 
 void CruxBrowserMainExtraParts::PostMainMessageLoopRun() {
+#if BUILDFLAG(IS_LINUX)
+  system_theme_watcher_.reset();
+#endif
 #if BUILDFLAG(IS_LINUX) && BUILDFLAG(IS_OZONE)
   crux_mouse_controller_.reset();
 #endif
