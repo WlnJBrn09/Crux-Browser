@@ -58,6 +58,7 @@ class CruxLocationBarView : public LocationBarView {
   std::vector<views::View*> GetRightMostTrailingViews() override;
   views::View* GetSearchPromotionButton() const override;
   void RefreshBackground() override;
+  void OnPaintBorder(gfx::Canvas* canvas) override;
   void OnOmniboxBlurred() override;
   void Layout(PassKey) override;
   void OnVisibleBoundsChanged() override;

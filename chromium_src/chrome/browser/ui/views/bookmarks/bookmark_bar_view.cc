@@ -5,9 +5,13 @@
 
 #include "base/check.h"
 #include "base/check_op.h"
+#include "chrome/browser/profiles/profile.h"
+#include "chrome/browser/ui/browser_window/public/browser_window_interface.h"
+#include "components/bookmarks/browser/bookmark_model.h"
+#include "components/prefs/pref_service.h"
 #include "crux/browser/ui/crux_view_ids.h"
 #include "crux/browser/ui/views/bookmarks/bookmark_bar_instructions_view.h"
-#include "components/bookmarks/browser/bookmark_model.h"
+#include "crux/components/constants/pref_names.h"
 #include "ui/views/controls/highlight_path_generator.h"
 
 namespace {
@@ -16,8 +20,9 @@ constexpr int kBookmarkBarInstructionsPadding = 6;
 BookmarkBarInstructionsView* GetInstructionView(
     views::View* bookmark_bar_view) {
   for (views::View* child : bookmark_bar_view->children()) {
-    if (child->GetID() == CRUX_VIEW_ID_BOOKMARK_IMPORT_INSTRUCTION_VIEW)
+    if (child->GetID() == CRUX_VIEW_ID_BOOKMARK_IMPORT_INSTRUCTION_VIEW) {
       return static_cast<BookmarkBarInstructionsView*>(child);
+    }
   }
   return nullptr;
 }
@@ -30,15 +35,18 @@ void LayoutBookmarkBarInstructionsView(views::View* bookmark_bar_view,
                                        int max_x,
                                        int y) {
   // Parent view is not ready to layout bookmark bar instruction view.
-  if (max_x <= 0)
+  if (max_x <= 0) {
     return;
+  }
 
   DCHECK(bookmark_bar_view);
   DCHECK(model);
   DCHECK(browser);
 
   const bool show_instructions =
-      model->loaded() && model->bookmark_bar_node()->children().empty();
+      model->loaded() && model->bookmark_bar_node()->children().empty() &&
+      browser->GetProfile()->GetPrefs()->GetBoolean(
+          kShowBookmarkBarInstructions);
   views::View* import_instruction_view = GetInstructionView(bookmark_bar_view);
   if (show_instructions) {
     DCHECK_GE(button_height, 0);
@@ -53,10 +61,13 @@ void LayoutBookmarkBarInstructionsView(views::View* bookmark_bar_view,
     gfx::Size pref = import_instruction_view->GetPreferredSize();
     import_instruction_view->SetBounds(
         x + kBookmarkBarInstructionsPadding, y,
-        std::min(static_cast<int>(pref.width()), max_x - x), button_height);
+        std::max(0, std::min(pref.width(),
+                             max_x - x - kBookmarkBarInstructionsPadding)),
+        button_height);
   } else {
-    if (import_instruction_view)
+    if (import_instruction_view) {
       import_instruction_view->SetVisible(false);
+    }
   }
 }
 

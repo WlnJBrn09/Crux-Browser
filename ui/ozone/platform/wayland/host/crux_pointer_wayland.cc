@@ -155,18 +155,33 @@ CruxVirtualPointer::~CruxVirtualPointer() {
   zwlr_virtual_pointer_manager_v1_destroy(manager_.ExtractAsDangling());
 }
 
+bool CruxVirtualPointer::EnsurePointer() {
+  if (pointer_) {
+    return true;
+  }
+  // Created lazily: the seat may be bound after the manager.
+  WaylandSeat* seat = connection_->seat();
+  if (!seat) {
+    return false;
+  }
+  pointer_ = zwlr_virtual_pointer_manager_v1_create_virtual_pointer(
+      manager_, seat->wl_object());
+  return !!pointer_;
+}
+
+bool CruxVirtualPointer::Motion(double dx, double dy) {
+  if (!EnsurePointer()) {
+    return false;
+  }
+  zwlr_virtual_pointer_v1_motion(pointer_, NowMs(), wl_fixed_from_double(dx),
+                                 wl_fixed_from_double(dy));
+  zwlr_virtual_pointer_v1_frame(pointer_);
+  return true;
+}
+
 bool CruxVirtualPointer::Button(uint32_t linux_button, bool pressed) {
-  if (!pointer_) {
-    // Created lazily: the seat may be bound after the manager.
-    WaylandSeat* seat = connection_->seat();
-    if (!seat) {
-      return false;
-    }
-    pointer_ = zwlr_virtual_pointer_manager_v1_create_virtual_pointer(
-        manager_, seat->wl_object());
-    if (!pointer_) {
-      return false;
-    }
+  if (!EnsurePointer()) {
+    return false;
   }
   zwlr_virtual_pointer_v1_button(pointer_, NowMs(), linux_button,
                                  pressed ? WL_POINTER_BUTTON_STATE_PRESSED
@@ -251,6 +266,20 @@ bool WaylandToplevelWindow::CruxPointerButton(int button, bool pressed) {
     return false;
   }
   if (!conn->crux_virtual_pointer()->Button(linux_button, pressed)) {
+    return false;
+  }
+  conn->Flush();
+  return true;
+}
+
+bool WaylandToplevelWindow::CruxWakePointer() {
+  WaylandConnection* conn = connection();
+  // A compositor that hides the cursor on key presses (Hyprland's
+  // cursor:hide_on_key_press) also takes pointer focus away, and warps need
+  // it. Any pointer motion gives it back, so jiggle by a pixel and back.
+  if (!conn->crux_virtual_pointer() ||
+      !conn->crux_virtual_pointer()->Motion(1, 0) ||
+      !conn->crux_virtual_pointer()->Motion(-1, 0)) {
     return false;
   }
   conn->Flush();

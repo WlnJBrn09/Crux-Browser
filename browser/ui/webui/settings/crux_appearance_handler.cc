@@ -5,16 +5,14 @@
 
 #include "crux/browser/ui/webui/settings/crux_appearance_handler.h"
 
+#include <optional>
+
 #include "base/check.h"
 #include "base/check_op.h"
 #include "base/functional/bind.h"
 #include "base/metrics/histogram_macros.h"
-#include "crux/browser/new_tab/new_tab_shows_options.h"
-#include "crux/browser/profiles/profile_util.h"
-#include "crux/browser/ui/views/tabs/vertical_tab_utils.h"
-#include "crux/components/constants/pref_names.h"
-#include "crux/components/ntp_background_images/common/pref_names.h"
 #include "chrome/app/chrome_command_ids.h"
+#include "chrome/browser/browser_process.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/search/instant_service.h"
 #include "chrome/browser/search/instant_service_factory.h"
@@ -26,6 +24,12 @@
 #include "components/prefs/pref_service.h"
 #include "components/tabs/public/tab_interface.h"
 #include "content/public/browser/web_ui.h"
+#include "crux/browser/new_tab/new_tab_shows_options.h"
+#include "crux/browser/profiles/profile_util.h"
+#include "crux/browser/ui/tabs/crux_tab_mode.h"
+#include "crux/browser/ui/views/tabs/vertical_tab_utils.h"
+#include "crux/components/constants/pref_names.h"
+#include "crux/components/ntp_background_images/common/pref_names.h"
 
 CruxAppearanceHandler::CruxAppearanceHandler() = default;
 
@@ -64,6 +68,10 @@ void CruxAppearanceHandler::RegisterMessages() {
   web_ui()->RegisterMessageCallback(
       "toggleVerticalTabs",
       base::BindRepeating(&CruxAppearanceHandler::ToggleVerticalTabs,
+                          base::Unretained(this)));
+  web_ui()->RegisterMessageCallback(
+      "setCruxTabMode",
+      base::BindRepeating(&CruxAppearanceHandler::SetCruxTabMode,
                           base::Unretained(this)));
 
   auto* tab =
@@ -175,6 +183,18 @@ void CruxAppearanceHandler::GetIsVerticalTabsToggleEnabled(
   AllowJavascript();
   ResolveJavascriptCallback(args[0],
                             base::Value(IsVerticalTabsToggleEnabled()));
+}
+
+void CruxAppearanceHandler::SetCruxTabMode(const base::ListValue& args) {
+  CHECK_EQ(args.size(), 1U);
+  const std::optional<int> mode = args[0].GetIfInt();
+  if (!mode || *mode < 0 ||
+      *mode > static_cast<int>(crux_tabs::CruxTabMode::kMaxValue)) {
+    return;
+  }
+  crux_tabs::SetCruxTabMode(*profile_->GetPrefs(),
+                            g_browser_process->local_state(),
+                            static_cast<crux_tabs::CruxTabMode>(*mode));
 }
 
 void CruxAppearanceHandler::ToggleVerticalTabs(const base::ListValue& args) {

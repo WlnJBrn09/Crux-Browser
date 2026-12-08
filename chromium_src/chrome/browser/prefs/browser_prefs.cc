@@ -19,8 +19,10 @@
 #include "crux/components/crux_rewards/core/buildflags/buildflags.h"
 #include "crux/components/crux_search/browser/backup_results_metrics.h"
 #include "crux/components/crux_search_conversion/p3a.h"
+#include "base/strings/strcat.h"
 #include "crux/components/crux_shields/core/browser/ad_block_service.h"
 #include "crux/components/crux_shields/core/browser/crux_shields_p3a.h"
+#include "crux/components/crux_shields/core/common/crux_shield_constants.h"
 #include "crux/components/crux_sync/crux_sync_prefs.h"
 #include "crux/components/crux_vpn/common/buildflags/buildflags.h"
 #include "crux/components/crux_wallet/common/buildflags/buildflags.h"
@@ -65,6 +67,7 @@
 
 #if !BUILDFLAG(IS_ANDROID)
 #include "crux/browser/ui/bookmark/bookmark_helper.h"
+#include "components/bookmarks/common/bookmark_pref_names.h"
 #include "crux/browser/ui/webui/crux_new_tab_page_refresh/new_tab_page_initializer.h"
 #include "crux/browser/ui/webui/crux_welcome_page/crux_welcome_page_prefs.h"
 
@@ -140,11 +143,42 @@ void MigrateObsoleteCruxProfilePrefsBeforeChromium(
 #endif  // !BUILDFLAG(IS_ANDROID)
 }
 
+// Crux has no Shields UI: Shields settings are fixed at their defaults on
+// every site, so any stored default or per-site override is dropped.
+void ClearShieldsContentSettings(PrefService* profile_prefs) {
+  for (const char* type :
+       {crux_shields::kAds, crux_shields::kCosmeticFiltering,
+        crux_shields::kTrackers, crux_shields::kHTTPUpgradableResources,
+        crux_shields::kHTTPSUpgrades, crux_shields::kFingerprintingV2,
+        crux_shields::kCruxShields, crux_shields::kReferrers,
+        crux_shields::kCookies, crux_shields::kCruxAutoShred,
+        "crux_remember_1p_storage"}) {
+    for (const char* prefix : {"profile.content_settings.exceptions.",
+                               "profile.default_content_setting_values."}) {
+      const std::string path = base::StrCat({prefix, type});
+      if (profile_prefs->FindPreference(path)) {
+        profile_prefs->ClearPref(path);
+      }
+    }
+  }
+}
+
 // Runs after the upstream body of MigrateObsoleteProfilePrefs().
 void MigrateObsoleteCruxProfilePrefsAfterChromium(
     PrefService* profile_prefs,
     const base::FilePath& profile_path) {
   crux_sync::MigrateCruxSyncPrefs(profile_prefs);
+  ClearShieldsContentSettings(profile_prefs);
+
+#if !BUILDFLAG(IS_ANDROID)
+  // Added 12/2026: the bookmark bar is now shown by default; profiles made
+  // while it was hidden by default get the new default once.
+  if (!profile_prefs->GetBoolean(kBookmarkBarShownByDefaultMigrated)) {
+    profile_prefs->ClearPref(bookmarks::prefs::kShowBookmarkBar);
+    profile_prefs->ClearPref(bookmarks::prefs::kBookmarkBarVisibilityState);
+    profile_prefs->SetBoolean(kBookmarkBarShownByDefaultMigrated, true);
+  }
+#endif
 
 #if !BUILDFLAG(IS_ANDROID)
   // Added 10/2022

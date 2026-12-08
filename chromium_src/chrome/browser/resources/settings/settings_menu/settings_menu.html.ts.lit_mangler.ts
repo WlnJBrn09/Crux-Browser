@@ -72,7 +72,6 @@ mangle((root) => {
                'cruxDefaultExtensions')
 
     + group('groupPrivacy', 'cruxMenuGroupPrivacy')
-    + menuItem('shields', '/shields', 'shield-done', 'cruxShieldsTitle')
     + menuItem('privacy', '/privacy', 'lock', 'privacyPageTitle')
 
     + group('groupGeneral', 'cruxMenuGroupGeneral')

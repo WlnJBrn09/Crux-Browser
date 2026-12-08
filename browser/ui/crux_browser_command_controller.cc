@@ -17,31 +17,6 @@
 #include "base/notreached.h"
 #include "base/task/sequenced_task_runner.h"
 #include "base/types/to_address.h"
-#include "crux/app/crux_command_ids.h"
-#include "crux/browser/profiles/profile_util.h"
-#include "crux/browser/ui/crux_pages.h"
-#include "crux/browser/ui/browser_commands.h"
-#include "crux/browser/ui/focus_mode/focus_mode_utils.h"
-#include "crux/browser/ui/sidebar/sidebar_utils.h"
-#include "crux/browser/ui/tabs/crux_tab_prefs.h"
-#include "crux/browser/ui/tabs/crux_tab_strip_model.h"
-#include "crux/browser/ui/views/frame/crux_browser_view.h"
-#include "crux/browser/ui/views/toolbar/crux_toolbar_view.h"
-#include "crux/browser/ui/views/toolbar/screenshot_button.h"
-#include "crux/components/ai_chat/core/common/buildflags/buildflags.h"
-#include "crux/components/crux_news/common/buildflags/buildflags.h"
-#include "crux/components/crux_shields/core/common/features.h"
-#include "crux/components/crux_talk/buildflags/buildflags.h"
-#include "crux/components/crux_vpn/common/buildflags/buildflags.h"
-#include "crux/components/crux_wallet/common/buildflags/buildflags.h"
-#include "crux/components/crux_wayback_machine/buildflags/buildflags.h"
-#include "crux/components/commander/common/buildflags/buildflags.h"
-#include "crux/components/commands/common/features.h"
-#include "crux/components/constants/pref_names.h"
-#include "crux/components/containers/buildflags/buildflags.h"
-#include "crux/components/email_aliases/buildflags/buildflags.h"
-#include "crux/components/playlist/core/common/buildflags/buildflags.h"
-#include "crux/components/speedreader/common/buildflags/buildflags.h"
 #include "chrome/app/chrome_command_ids.h"
 #include "chrome/browser/browser_process.h"
 #include "chrome/browser/profiles/profile.h"
@@ -65,6 +40,33 @@
 #include "components/sync/base/command_line_switches.h"
 #include "content/public/browser/render_view_host.h"
 #include "content/public/browser/web_contents.h"
+#include "crux/app/crux_command_ids.h"
+#include "crux/browser/profiles/profile_util.h"
+#include "crux/browser/ui/browser_commands.h"
+#include "crux/browser/ui/crux_pages.h"
+#include "crux/browser/ui/focus_mode/focus_mode_utils.h"
+#include "crux/browser/ui/sidebar/sidebar_utils.h"
+#include "crux/browser/ui/tabs/crux_tab_prefs.h"
+#include "crux/browser/ui/tabs/crux_tab_strip_model.h"
+#include "crux/browser/ui/views/frame/crux_browser_view.h"
+#include "crux/browser/ui/views/tabs/crux_tab_layout_menu.h"
+#include "crux/browser/ui/views/autofill/personal_details_dialog.h"
+#include "crux/browser/ui/views/toolbar/crux_toolbar_view.h"
+#include "crux/browser/ui/views/toolbar/screenshot_button.h"
+#include "crux/components/ai_chat/core/common/buildflags/buildflags.h"
+#include "crux/components/commander/common/buildflags/buildflags.h"
+#include "crux/components/commands/common/features.h"
+#include "crux/components/constants/pref_names.h"
+#include "crux/components/containers/buildflags/buildflags.h"
+#include "crux/components/crux_news/common/buildflags/buildflags.h"
+#include "crux/components/crux_shields/core/common/features.h"
+#include "crux/components/crux_talk/buildflags/buildflags.h"
+#include "crux/components/crux_vpn/common/buildflags/buildflags.h"
+#include "crux/components/crux_wallet/common/buildflags/buildflags.h"
+#include "crux/components/crux_wayback_machine/buildflags/buildflags.h"
+#include "crux/components/email_aliases/buildflags/buildflags.h"
+#include "crux/components/playlist/core/common/buildflags/buildflags.h"
+#include "crux/components/speedreader/common/buildflags/buildflags.h"
 #include "ui/actions/actions.h"
 #include "ui/base/mojom/window_open_disposition.mojom.h"
 
@@ -409,6 +411,14 @@ void CruxBrowserCommandController::InitCruxCommandState() {
   UpdateCommandEnabled(IDC_TOGGLE_VERTICAL_TABS, true);
   UpdateCommandEnabled(IDC_TOGGLE_VERTICAL_TABS_WINDOW_TITLE, true);
   UpdateCommandEnabled(IDC_TOGGLE_VERTICAL_TABS_EXPANDED, true);
+  UpdateCommandEnabled(IDC_SHOW_CRUX_MOUSE_SETTINGS, true);
+  UpdateCommandEnabled(IDC_EDIT_PERSONAL_DETAILS,
+                       !browser_->GetProfile()->IsOffTheRecord());
+  UpdateCommandEnabled(IDC_FILL_PERSONAL_DETAILS,
+                       !browser_->GetProfile()->IsOffTheRecord());
+  UpdateCommandEnabled(
+      IDC_SHOW_TAB_LAYOUT_MENU,
+      browser_->GetType() == BrowserWindowInterface::Type::TYPE_NORMAL);
 
 #if BUILDFLAG(ENABLE_CRUX_NEWS)
   UpdateCommandEnabled(IDC_CONFIGURE_CRUX_NEWS,
@@ -426,8 +436,9 @@ void CruxBrowserCommandController::InitCruxCommandState() {
                        !browser_->GetProfile()->GetPrefs()->GetBoolean(
                            crux_talk::prefs::kDisabledByPolicy));
 #endif
-  UpdateCommandEnabled(IDC_TOGGLE_SHIELDS, true);
-  UpdateCommandEnabled(IDC_TOGGLE_JAVASCRIPT, true);
+  // Shields settings are fixed in Crux: nothing toggles them per site.
+  UpdateCommandEnabled(IDC_TOGGLE_SHIELDS, false);
+  UpdateCommandEnabled(IDC_TOGGLE_JAVASCRIPT, false);
   UpdateCommandForBlockElements();
 
   UpdateCommandEnabled(IDC_CLOSE_DUPLICATE_TABS,
@@ -1081,6 +1092,17 @@ bool CruxBrowserCommandController::ExecuteCruxCommandWithDisposition(
     }
     case IDC_TOGGLE_FOCUS_MODE:
       crux::ToggleFocusMode(base::to_address(browser_));
+      break;
+    case IDC_SHOW_TAB_LAYOUT_MENU:
+      crux_tabs::ShowTabLayoutMenu(base::to_address(browser_));
+      break;
+    case IDC_SHOW_CRUX_MOUSE_SETTINGS:
+      chrome::ShowSettingsSubPage(base::to_address(browser_), "cruxMouse");
+      break;
+    case IDC_EDIT_PERSONAL_DETAILS:
+    case IDC_FILL_PERSONAL_DETAILS:
+      crux::ShowPersonalDetails(base::to_address(browser_),
+                                id == IDC_FILL_PERSONAL_DETAILS);
       break;
     case IDC_CYCLE_TO_NEXT_TAB:
       base::RecordAction(base::UserMetricsAction("Accel_CycleToNextTab"));

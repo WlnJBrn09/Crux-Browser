@@ -5,8 +5,15 @@
 
 #include "crux/ui/color/crux_ref_color_mixer.h"
 
+#include <cmath>
+#include <initializer_list>
+#include <utility>
+#include <vector>
+
+#include "crux/ui/color/crux_system_palette.h"
 #include "ui/color/color_provider.h"
 #include "ui/color/color_recipe.h"
+#include "ui/color/dynamic_color/palette.h"
 #include "ui/color/dynamic_color/palette_factory.h"
 
 namespace ui {
@@ -242,6 +249,124 @@ void AddGenerated(ColorProvider* provider,
   mixer[kColorRefNeutralVariant100] = {palette->neutral_variant().get(100)};
 }
 
+// HCT tone (CIE L*) of `color`, 0-100.
+float ToneOf(SkColor color) {
+  auto linear = [](U8CPU c) {
+    const double v = c / 255.0;
+    return v <= 0.04045 ? v / 12.92 : std::pow((v + 0.055) / 1.055, 2.4);
+  };
+  const double y = 0.2126 * linear(SkColorGetR(color)) +
+                   0.7152 * linear(SkColorGetG(color)) +
+                   0.0722 * linear(SkColorGetB(color));
+  return static_cast<float>(y <= 216.0 / 24389.0
+                                ? y * 24389.0 / 27.0
+                                : 116.0 * std::cbrt(y) - 16.0);
+}
+
+// Piecewise-linear map of a design tone onto a palette tone through
+// `anchors` (design tone -> palette tone, both rising). Falls back to the
+// identity if the theme's tones don't rise.
+class ToneMap {
+ public:
+  explicit ToneMap(std::vector<std::pair<float, float>> anchors) {
+    anchors.insert(anchors.begin(), std::make_pair(0.f, 0.f));
+    anchors.emplace_back(100.f, 100.f);
+    for (size_t i = 1; i < anchors.size(); ++i) {
+      if (anchors[i].first <= anchors[i - 1].first ||
+          anchors[i].second <= anchors[i - 1].second) {
+        return;
+      }
+    }
+    anchors_ = std::move(anchors);
+  }
+
+  float operator()(float tone) const {
+    for (size_t i = 1; i < anchors_.size(); ++i) {
+      const auto& [x0, y0] = anchors_[i - 1];
+      const auto& [x1, y1] = anchors_[i];
+      if (tone <= x1) {
+        return y0 + (tone - x0) * (y1 - y0) / (x1 - x0);
+      }
+    }
+    return tone;
+  }
+
+ private:
+  std::vector<std::pair<float, float>> anchors_ = {{0, 0}, {100, 100}};
+};
+
+// Tonal ramps from the desktop palette. Primary keeps the accent's hue and
+// chroma; the neutrals take the background's, so surfaces carry the theme's
+// tint. Tones are remapped so the tokens the UI leans on land on the theme's
+// own colors: in dark mode the page (neutral 5) is the background, body text
+// (neutral 90) the foreground and interactive elements (primary 80) the
+// accent; light mode uses neutral 98, neutral 10 and primary 40.
+void AddFromSystemPalette(ColorProvider* provider,
+                          const crux::SystemPalette& palette) {
+  const TonalPalette primary(palette.accent);
+  const TonalPalette neutral(palette.background);
+  const TonalPalette neutral_variant(palette.muted);
+  // Secondary and tertiary stay close to the accent (as Material's tonal
+  // spot does) so nothing introduces a color the theme doesn't have.
+  auto accent_scheme = GeneratePalette(
+      palette.accent, ColorProviderKey::SchemeVariant::kTonalSpot);
+
+  const float bg = ToneOf(palette.background);
+  const float fg = ToneOf(palette.foreground);
+  const float accent = ToneOf(palette.accent);
+  const ToneMap neutral_tones =
+      palette.dark ? ToneMap({{5, bg}, {90, fg}}) : ToneMap({{10, fg}, {98, bg}});
+  const ToneMap accent_tones =
+      palette.dark ? ToneMap({{80, accent}}) : ToneMap({{40, accent}});
+
+  auto& mixer = provider->AddMixer();
+  auto ramp = [&](std::initializer_list<std::pair<ColorId, float>> tones,
+                  const TonalPalette& source, const ToneMap& map) {
+    for (const auto& [id, tone] : tones) {
+      mixer[id] = {source.get(map(tone))};
+    }
+  };
+#define CRUX_STOPS(Name)                                                 \
+  {{kColorRef##Name##0, 0},   {kColorRef##Name##5, 5},                   \
+   {kColorRef##Name##10, 10}, {kColorRef##Name##15, 15},                 \
+   {kColorRef##Name##20, 20}, {kColorRef##Name##25, 25},                 \
+   {kColorRef##Name##30, 30}, {kColorRef##Name##35, 35},                 \
+   {kColorRef##Name##40, 40}, {kColorRef##Name##50, 50},                 \
+   {kColorRef##Name##60, 60}, {kColorRef##Name##70, 70},                 \
+   {kColorRef##Name##80, 80}, {kColorRef##Name##90, 90},                 \
+   {kColorRef##Name##95, 95}, {kColorRef##Name##98, 98},                 \
+   {kColorRef##Name##99, 99}, {kColorRef##Name##100, 100}}
+  ramp(CRUX_STOPS(Primary), primary, accent_tones);
+  ramp(CRUX_STOPS(Secondary), accent_scheme->secondary(), accent_tones);
+  ramp(CRUX_STOPS(Tertiary), accent_scheme->tertiary(), accent_tones);
+  ramp(CRUX_STOPS(NeutralVariant), neutral_variant, neutral_tones);
+#undef CRUX_STOPS
+  ramp({{kColorRefSecondary12, 12}}, accent_scheme->secondary(), accent_tones);
+  ramp({{kColorRefNeutral0, 0},   {kColorRefNeutral4, 4},
+        {kColorRefNeutral5, 5},   {kColorRefNeutral6, 6},
+        {kColorRefNeutral8, 8},   {kColorRefNeutral10, 10},
+        {kColorRefNeutral12, 12}, {kColorRefNeutral15, 15},
+        {kColorRefNeutral17, 17}, {kColorRefNeutral20, 20},
+        {kColorRefNeutral22, 22}, {kColorRefNeutral24, 24},
+        {kColorRefNeutral25, 25}, {kColorRefNeutral30, 30},
+        {kColorRefNeutral35, 35}, {kColorRefNeutral40, 40},
+        {kColorRefNeutral50, 50}, {kColorRefNeutral60, 60},
+        {kColorRefNeutral70, 70}, {kColorRefNeutral80, 80},
+        {kColorRefNeutral87, 87}, {kColorRefNeutral90, 90},
+        {kColorRefNeutral92, 92}, {kColorRefNeutral94, 94},
+        {kColorRefNeutral95, 95}, {kColorRefNeutral96, 96},
+        {kColorRefNeutral98, 98}, {kColorRefNeutral99, 99},
+        {kColorRefNeutral100, 100}},
+       neutral, neutral_tones);
+  // The background itself, exactly, where the tokens ask for it.
+  mixer[palette.dark ? kColorRefNeutral5 : kColorRefNeutral98] = {
+      palette.background};
+  mixer[palette.dark ? kColorRefNeutral90 : kColorRefNeutral10] = {
+      palette.foreground};
+  mixer[palette.dark ? kColorRefPrimary80 : kColorRefPrimary40] = {
+      palette.accent};
+}
+
 }  // namespace
 
 bool ShouldUseAccentTintedPalette(const ColorProviderKey& key) {
@@ -253,6 +378,13 @@ bool ShouldUseAccentTintedPalette(const ColorProviderKey& key) {
 
 void AddCruxRefColorMixer(ColorProvider* provider,
                            const ColorProviderKey& key) {
+  // Private and Tor windows keep their own look; everything else follows the
+  // desktop's theme when it publishes one.
+  if (const auto& palette = crux::GetSystemPalette();
+      palette && !key.custom_theme) {
+    AddFromSystemPalette(provider, *palette);
+    return;
+  }
   if (ShouldUseAccentTintedPalette(key)) {
     auto variant = key.scheme_variant.value_or(
         ColorProviderKey::SchemeVariant::kTonalSpot);

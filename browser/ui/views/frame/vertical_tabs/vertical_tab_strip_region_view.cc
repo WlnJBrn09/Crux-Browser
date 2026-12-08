@@ -720,11 +720,32 @@ void CruxVerticalTabStripRegionView::Layout(PassKey) {
 }
 
 void CruxVerticalTabStripRegionView::OnShowVerticalTabsPrefChanged() {
+  const bool show_vertical_tabs =
+      VerticalTabController::From(browser_)->ShouldShowCruxVerticalTabs();
+  if (!show_vertical_tabs) {
+    floating_restore_state_.reset();
+    width_animation_.Stop();
+    mouse_enter_timer_.Stop();
+    mouse_exit_timer_.Stop();
+  }
+
   UpdateFloatingStateForBrowserMode();
+
+  if (show_vertical_tabs) {
+    // Reconcile visibility and width animation with `state_`, which may have
+    // changed while vertical tabs were disabled.
+    const bool should_hide =
+        state_ == State::kCollapsed &&
+        (IsFloatingEnabledForBrowserMode() ||
+         VerticalTabController::From(browser_)
+             ->ShouldHideVerticalTabsCompletelyWhenCollapsed());
+    width_animation_.Reset(state_ == State::kCollapsed ? 0.0 : 1.0);
+    SetVisible(!should_hide);
+  }
+
   UpdateLayout();
 
-  if (!VerticalTabController::From(browser_)->ShouldShowCruxVerticalTabs() &&
-      state_ == State::kFloating) {
+  if (!show_vertical_tabs && state_ == State::kFloating) {
     mouse_enter_timer_.Stop();
     SetState(State::kCollapsed);
   }
@@ -738,22 +759,22 @@ void CruxVerticalTabStripRegionView::OnVerticalTabSideChanged() {
 }
 
 void CruxVerticalTabStripRegionView::UpdateLayout() {
-  if (auto* coordinator = GetPlacementCoordinator(browser_view_)) {
-    coordinator->UpdatePlacement();
-  }
-
   bool vertical_tabs =
       VerticalTabController::From(browser_)->ShouldShowCruxVerticalTabs();
   auto layout_orientation = vertical_tabs
                                 ? views::LayoutOrientation::kVertical
                                 : views::LayoutOrientation::kHorizontal;
 
+  static_cast<views::FlexLayout*>(original_region_view_->GetLayoutManager())
+      ->SetOrientation(layout_orientation);
+
+  if (auto* coordinator = GetPlacementCoordinator(browser_view_)) {
+    coordinator->UpdatePlacement();
+  }
+
   if (vertical_tabs) {
     ReorderChildView(resize_area_, children().size() - 1);
   }
-
-  static_cast<views::FlexLayout*>(original_region_view_->GetLayoutManager())
-      ->SetOrientation(layout_orientation);
 
   UpdateNewTabButtonVisibility();
 
@@ -1046,6 +1067,9 @@ void CruxVerticalTabStripRegionView::
     // getting hidden/shown.
     SetVisible(!VerticalTabController::From(browser_)
                     ->ShouldHideVerticalTabsCompletelyWhenCollapsed());
+  } else if (VerticalTabController::From(browser_)
+                 ->ShouldShowCruxVerticalTabs()) {
+    SetVisible(true);
   }
 
   // Call after setting visibility as region view's visibility is referred when

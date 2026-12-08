@@ -11,7 +11,6 @@ import {
 import { loadTimeData } from "../i18n_setup.js"
 import '../site_settings/site_settings_autoplay.js'
 import '../site_settings/site_settings_google.js'
-import '../site_settings/site_settings_shields.js'
 import { ContentSettingsTypes } from '../site_settings/constants.js';
 
 RegisterPolymerPrototypeModification({
@@ -57,20 +56,6 @@ RegisterPolymerTemplateModifications({
         </template>
       `)
     }
-
-    viewManager.appendChild(html`
-      <template is="dom-if" if="[[renderView_(
-          routes_.SITE_SETTINGS_SHIELDS_STATUS, currentRoute,
-          inSearchMode)]]" update-when-false>
-        <site-settings-shields-page
-            id="${ContentSettingsTypes.CRUX_SHIELDS}"
-            route-path$="[[routes_.SITE_SETTINGS_SHIELDS_STATUS.path]]"
-            data-parent-view-id="privacy"
-            slot="view"
-            in-search-mode="[[inSearchMode_]]">
-        </site-settings-shields-page>
-      </template>
-    `)
 
     viewManager.appendChild(html`
       <template is="dom-if" if="[[renderView_(

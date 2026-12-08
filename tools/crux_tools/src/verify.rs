@@ -226,7 +226,6 @@ fn keyboard_power_and_zen(ctx: &Ctx) -> Result<(), String> {
     for needle in [
         "kShowBookmarksButton, false", "kLocationBarIsWide, true",
         "kNewTabPageShowClock, true", "kNewTabPageShowStats, false",
-        "kCruxDarkerMode, true",
         "kAlwaysShowBookmarkBarOnNTP,\n                                false",
         "kPinShareMenuButton, false",
     ] {
@@ -249,10 +248,15 @@ fn keyboard_power_and_zen(ctx: &Ctx) -> Result<(), String> {
     let welcome = ctx.read("browser/ui/webui/crux_welcome_page/crux_welcome_page_prefs.cc")?;
     c.add(assert_in("kHasSeenCruxWelcomePage, true", &welcome, "welcome prefs"));
 
+    // The UI follows the desktop palette: light/dark from it, ref colors
+    // generated from it, no built-in themes.
     let theme = ctx.read("browser/themes/crux_theme_service.cc")?;
-    c.add(assert_in("SetBrowserColorScheme(BrowserColorScheme::kDark)", &theme, "theme"));
-    let palette = ctx.read("browser/ui/color/color_palette.h")?;
-    c.add(assert_in("SkColorSetRGB(0x0E, 0x0F, 0x11)", &palette, "palette"));
+    c.add(assert_in("crux::GetSystemPalette()", &theme, "theme"));
+    let ref_mixer = ctx.read("ui/color/crux_ref_color_mixer.cc")?;
+    c.add(assert_in("AddFromSystemPalette(provider, *palette)", &ref_mixer, "ref mixer"));
+    c.add(assert_not_in("darker_theme", &ctx.read("browser/sources.gni")?, "browser sources"));
+    let layout = ctx.read("browser/ui/views/crux_layout_provider.cc")?;
+    c.add(assert_not_in("return 4;", &layout, "layout provider"));
     c.finish()
 }
 
@@ -264,12 +268,12 @@ fn bookmark_patch(ctx: &Ctx) -> Result<(), String> {
     }
     let patch_text = std::fs::read_to_string(&patch_path)
         .map_err(|e| format!("reading patch: {e}"))?;
-    c.add(assert_in("BookmarkBarVisibilityState::kAlwaysHide", &patch_text, "bookmark patch"));
+    c.add(assert_in("BookmarkBarVisibilityState::kAlwaysShow", &patch_text, "bookmark patch"));
     let bookmark_utils = ctx.src_root.join("components/bookmarks/browser/bookmark_utils.cc");
     if bookmark_utils.exists() {
         let text = std::fs::read_to_string(&bookmark_utils)
             .map_err(|e| format!("reading bookmark_utils.cc: {e}"))?;
-        c.add(assert_in("BookmarkBarVisibilityState::kAlwaysHide", &text, "bookmark_utils.cc"));
+        c.add(assert_in("BookmarkBarVisibilityState::kAlwaysShow", &text, "bookmark_utils.cc"));
     }
     c.finish()
 }
@@ -277,7 +281,7 @@ fn bookmark_patch(ctx: &Ctx) -> Result<(), String> {
 fn ui_strings_localized(ctx: &Ctx) -> Result<(), String> {
     let mut c = Check::new();
     let grdp = ctx.read("app/crux_settings_strings.grdp")?;
-    for label in ["Crux Vertical", "Crux Horizontal", "Safari", "Classic", "Classic Vertical", "Extensions &amp; Plugins"] {
+    for label in [">\n    Horizontal\n", "Crux Horizontal", ">\n    Vertical\n", "Crux Vertical", ">\n    Safari\n", "Crux Safari", "Extensions &amp; Plugins"] {
         c.add(assert_in(label, &grdp, "settings grdp"));
     }
     let tabs_html = ctx.read("browser/resources/settings/crux_appearance_page/tabs.html")?;

@@ -20,7 +20,6 @@ group("ui") {
 
   if (toolkit_views) {
     deps += [
-      "//crux/browser/ui/darker_theme",
       "//crux/browser/ui/tabs:tabs_public",
       "//crux/components/crux_news/common/buildflags",
       "//crux/components/sidebar/browser",

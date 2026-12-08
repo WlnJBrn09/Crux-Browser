@@ -32,15 +32,11 @@ if (!is_android) {
     ]
 
     deps = [
-      ":themes",
       "//base",
-      "//crux/components/constants",
-      "//chrome/browser:browser_process",
       "//chrome/browser/profiles:profile",
+      "//chrome/common:constants",
+      "//crux/ui/color:system_palette",
+      "//ui/color:color_headers",
     ]
-
-    if (toolkit_views) {
-      deps += [ "//crux/browser/ui/darker_theme" ]
-    }
   }
 }

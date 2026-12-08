@@ -347,13 +347,16 @@ source_set("browser_tests") {
   sources = [ "crux_tab_menu_browsertest.cc" ]
 
   deps = [
+    "//chrome/test:test_support",
+    "//components/bookmarks/browser",
+    "//components/bookmarks/test",
+    "//content/public/browser",
+    "//content/test:test_support",
+    "//crux/app:crux_generated_resources_grit",
     "//crux/browser/ui",
     "//crux/browser/ui/tabs:tabs_public",
     "//crux/components/containers/buildflags",
     "//crux/components/resources:strings_grit",
-    "//chrome/test:test_support",
-    "//content/public/browser",
-    "//content/test:test_support",
     "//testing/gmock",
     "//testing/gtest",
     "//ui/base",

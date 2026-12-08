@@ -19,6 +19,30 @@ source_set("nala_color_id") {
   deps = [ ":copy_nala_files" ]
 }
 
+# The desktop palette Crux paints its UI with. A component so its one global
+# is shared by the color mixers and the browser in component builds.
+component("system_palette") {
+  sources = [
+    "crux_system_palette.cc",
+    "crux_system_palette.h",
+  ]
+  defines = [ "IS_CRUX_SYSTEM_PALETTE_IMPL" ]
+  public_deps = [
+    "//base",
+    "//skia",
+  ]
+  deps = [ "//ui/gfx:color_utils" ]
+}
+
+source_set("unit_tests") {
+  testonly = true
+  sources = [ "crux_system_palette_unittest.cc" ]
+  deps = [
+    ":system_palette",
+    "//testing/gtest",
+  ]
+}
+
 source_set("crux_color_mixers") {
   sources = [
     "$target_gen_dir/nala/nala_color_mixer.cc",
@@ -30,6 +54,7 @@ source_set("crux_color_mixers") {
   deps = [
     ":copy_nala_files",
     ":nala_color_id",
+    ":system_palette",
     "//ui/color",
     "//ui/color:color_headers",
     "//ui/color:color_provider_key",

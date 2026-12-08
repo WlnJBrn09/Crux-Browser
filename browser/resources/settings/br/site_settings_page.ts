@@ -6,10 +6,8 @@
 import './config.js'
 
 import {
-  RegisterPolymerComponentReplacement,
-  RegisterPolymerTemplateModifications
+  RegisterPolymerComponentReplacement
 } from 'chrome://resources/crux/polymer_overriding.js'
-import {getTrustedHTML} from 'chrome://resources/js/static_types.js'
 
 import {loadTimeData} from '../i18n_setup.js'
 import {routes} from '../route.js'
@@ -27,35 +25,6 @@ const CONTENT_ADVANCED_REMOVE_IDS = [
   ContentSettingsTypes.ANTI_ABUSE,
   ContentSettingsTypes.PERFORMANCE,
 ]
-
-RegisterPolymerTemplateModifications({
-  'settings-site-settings-page': (templateContent) => {
-    const allSites = templateContent.querySelector('#allSites')
-    if (!allSites) {
-      console.error('[Settings] Could not find all sites list')
-      return
-    }
-    allSites.insertAdjacentHTML(
-      'afterend',
-      getTrustedHTML`
-        <div class="cr-row first line-only">
-          <h2 id="cruxShields"></h2>
-        </div>
-        <settings-site-settings-list id="basicShieldsList"
-          category-list="[[lists_.shieldsBasic]]"
-          focus-config="[[focusConfig]]">
-        </settings-site-settings-list>
-      `)
-    const siteSettingsShieldsTitle =
-      templateContent.getElementById('cruxShields')
-    if (!siteSettingsShieldsTitle) {
-      console.error('[Settings] Couldn\'t find shields title')
-    } else {
-      siteSettingsShieldsTitle.textContent =
-          loadTimeData.getString('siteSettingsShields')
-    }
-  }
-})
 
 RegisterPolymerComponentReplacement(
   'settings-site-settings-page',
@@ -128,17 +97,6 @@ RegisterPolymerComponentReplacement(
             }
           }
         }
-        ;(lists as unknown as {shieldsBasic: unknown[]}).shieldsBasic = [
-          {
-            route: routes.SITE_SETTINGS_SHIELDS_STATUS,
-            id: ContentSettingsTypes.CRUX_SHIELDS,
-            label: 'siteSettingsShieldsStatus',
-            icon: 'shield-done',
-            enabledLabel: 'siteSettingsShieldsDescription',
-            disabledLabel: 'siteSettingsShieldsDown'
-          }
-        ]
-
         return lists
       }
       return properties

@@ -5,37 +5,77 @@
 
 #include "crux/browser/ui/tabs/crux_tab_menu_model.h"
 
-#include <algorithm>
+#include <memory>
+#include <optional>
+#include <string>
+#include <utility>
 #include <vector>
 
 #include "base/check.h"
-#include "base/feature_list.h"
-#include "crux/browser/containers/containers_service_factory.h"
-#include "crux/browser/ui/browser_commands.h"
-#include "crux/browser/ui/sidebar/sidebar_utils.h"
-#include "crux/browser/ui/tabs/crux_split_tab_menu_model.h"
-#include "crux/browser/ui/tabs/crux_tab_strip_model.h"
-#include "crux/browser/ui/tabs/public/vertical_tab_controller.h"
-#include "crux/grit/crux_generated_resources.h"
-#include "chrome/app/vector_icons/vector_icons.h"
+#include "base/location.h"
+#include "base/memory/raw_ptr.h"
+#include "chrome/browser/bookmarks/bookmark_model_factory.h"
+#include "chrome/browser/favicon/favicon_utils.h"
 #include "chrome/browser/profiles/profile.h"
-#include "chrome/browser/sessions/tab_restore_service_factory.h"
+#include "chrome/browser/ui/bookmarks/bookmark_utils.h"
+#include "chrome/browser/ui/browser_commands.h"
+#include "chrome/browser/ui/browser_window.h"
 #include "chrome/browser/ui/browser_window/public/browser_window_interface.h"
-#include "chrome/browser/ui/tabs/features.h"
+#include "chrome/browser/ui/tabs/split_tab_menu_model.h"
 #include "chrome/browser/ui/tabs/tab_menu_model_delegate.h"
 #include "chrome/browser/ui/tabs/tab_strip_model.h"
+#include "chrome/browser/ui/tabs/tab_strip_model_delegate.h"
 #include "chrome/grit/generated_resources.h"
-#include "components/grit/crux_components_strings.h"
-#include "components/sessions/core/tab_restore_service.h"
+#include "components/bookmarks/browser/bookmark_client.h"
+#include "components/bookmarks/browser/bookmark_model.h"
+#include "components/bookmarks/browser/bookmark_node.h"
+#include "components/bookmarks/browser/bookmark_utils.h"
+#include "components/bookmarks/common/bookmark_metrics.h"
 #include "components/tabs/public/tab_interface.h"
+#include "content/public/browser/web_contents.h"
+#include "crux/browser/ui/sidebar/sidebar_utils.h"
+#include "crux/browser/ui/tabs/crux_split_tab_menu_model.h"
+#include "crux/grit/crux_generated_resources.h"
+#include "ui/base/interaction/element_identifier.h"
 #include "ui/base/l10n/l10n_util.h"
+#include "ui/base/models/image_model.h"
 #include "ui/menus/simple_menu_model.h"
+#include "url/gurl.h"
 
-#if BUILDFLAG(ENABLE_CONTAINERS)
-#include "crux/browser/ui/tabs/containers_tab_menu_model_delegate.h"
-#include "crux/components/containers/core/browser/containers_service.h"
-#include "crux/components/containers/core/common/features.h"
-#endif  // BUILDFLAG(ENABLE_CONTAINERS)
+namespace {
+
+struct SplitEntry {
+  int command_id = 0;
+  std::u16string label;
+  ui::ImageModel icon;
+  bool enabled = true;
+  ui::ElementIdentifier element_id;
+  raw_ptr<ui::MenuModel> submenu = nullptr;
+};
+
+std::vector<const bookmarks::BookmarkNode*> GetBookmarkBarNodesForURL(
+    bookmarks::BookmarkModel* model,
+    const GURL& url) {
+  std::vector<const bookmarks::BookmarkNode*> bar_nodes;
+  if (!model || !model->loaded() || !url.is_valid()) {
+    return bar_nodes;
+  }
+  const bookmarks::BookmarkNode* local_bar = model->bookmark_bar_node();
+  const bookmarks::BookmarkNode* account_bar =
+      model->account_bookmark_bar_node();
+  for (const bookmarks::BookmarkNode* node : model->GetNodesByURL(url)) {
+    if (model->client()->IsNodeManaged(node)) {
+      continue;
+    }
+    const bookmarks::BookmarkNode* parent = node->parent();
+    if (parent && (parent == local_bar || parent == account_bar)) {
+      bar_nodes.push_back(node);
+    }
+  }
+  return bar_nodes;
+}
+
+}  // namespace
 
 CruxTabMenuModel::CruxTabMenuModel(
     ui::SimpleMenuModel::Delegate* delegate,
@@ -48,239 +88,240 @@ CruxTabMenuModel::CruxTabMenuModel(
   auto* browser_window = tab->GetBrowserWindowInterface();
   CHECK(browser_window);
 
-  restore_service_ =
-      TabRestoreServiceFactory::GetForProfile(browser_window->GetProfile());
-
-  vertical_tab_controller_ = VerticalTabController::From(browser_window);
-
-  auto* model = static_cast<CruxTabStripModel*>(tab_strip_model);
-  auto indices = model->GetTabIndicesForCommandAt(index);
-  all_muted_ = model->GetAllTabsMuted(indices);
-  Build(browser_window, tab_strip_model, index, indices);
+  if (!tab_strip_model->delegate()->IsForWebApp()) {
+    Build(browser_window, tab_strip_model, index);
+  }
 }
 
 CruxTabMenuModel::~CruxTabMenuModel() = default;
 
-int CruxTabMenuModel::GetRestoreTabCommandStringId() const {
-  int id = IDS_RESTORE_TAB;
-
-  if (!restore_service_) {
-    return id;
-  }
-
-  if (!restore_service_->IsLoaded() || restore_service_->entries().empty()) {
-    return id;
-  }
-
-  if (restore_service_->entries().front()->type ==
-      sessions::tab_restore::WINDOW) {
-    id = IDS_RESTORE_WINDOW;
-  }
-
-  return id;
+bool CruxTabMenuModel::IsCruxTabCommand(int command_id) const {
+  return command_id == kCommandBookmarkTab ||
+         command_id == kCommandToggleFavoriteTab;
 }
 
-std::u16string CruxTabMenuModel::GetLabelAt(size_t index) const {
-  if (!vertical_tab_controller_->ShouldShowCruxVerticalTabs()) {
-    return TabMenuModel::GetLabelAt(index);
+bool CruxTabMenuModel::IsItemCheckedAt(size_t index) const {
+  if (IsCruxTabCommand(GetCommandIdAt(index))) {
+    return false;
   }
+  return TabMenuModel::IsItemCheckedAt(index);
+}
 
-  if (auto command_id = GetCommandIdAt(index);
-      command_id == TabStripModel::CommandNewTabToRight) {
-    return l10n_util::GetStringUTF16(
-        IDS_TAB_CXMENU_NEWTABTORIGHT_VERTICAL_TABS);
-  } else if (command_id == TabStripModel::CommandCloseTabsToRight) {
-    return l10n_util::GetStringUTF16(
-        IDS_TAB_CXMENU_CLOSETABSTORIGHT_VERTICAL_TABS);
+bool CruxTabMenuModel::IsEnabledAt(size_t index) const {
+  if (IsCruxTabCommand(GetCommandIdAt(index))) {
+    return CanBookmarkTab();
   }
+  return TabMenuModel::IsEnabledAt(index);
+}
 
-  return TabMenuModel::GetLabelAt(index);
+bool CruxTabMenuModel::IsVisibleAt(size_t index) const {
+  if (IsCruxTabCommand(GetCommandIdAt(index))) {
+    return true;
+  }
+  return TabMenuModel::IsVisibleAt(index);
+}
+
+bool CruxTabMenuModel::IsAlertedAt(size_t index) const {
+  if (IsCruxTabCommand(GetCommandIdAt(index))) {
+    return false;
+  }
+  return TabMenuModel::IsAlertedAt(index);
+}
+
+void CruxTabMenuModel::ActivatedAt(size_t index) {
+  ActivatedAt(index, 0);
+}
+
+void CruxTabMenuModel::ActivatedAt(size_t index, int event_flags) {
+  const int command_id = GetCommandIdAt(index);
+  if (command_id == kCommandBookmarkTab) {
+    BookmarkTab();
+    return;
+  }
+  if (command_id == kCommandToggleFavoriteTab) {
+    ToggleFavoriteTab();
+    return;
+  }
+  TabMenuModel::ActivatedAt(index, event_flags);
 }
 
 void CruxTabMenuModel::Build(BrowserWindowInterface* browser_window,
-                              TabStripModel* tab_strip_model,
-                              int selected_index,
-                              const std::vector<int>& indices) {
-  auto selected_tab_count = indices.size();
-
-  AddSeparator(ui::NORMAL_SEPARATOR);
-  auto mute_site_index =
-      GetIndexOfCommandId(TabStripModel::CommandToggleSiteMuted);
-
-  auto toggle_tab_mute_label = l10n_util::GetPluralStringFUTF16(
-      all_muted_ ? IDS_TAB_CXMENU_SOUND_UNMUTE_TAB
-                 : IDS_TAB_CXMENU_SOUND_MUTE_TAB,
-      selected_tab_count);
-  InsertItemAt(mute_site_index.value_or(GetItemCount()),
-               TabStripModel::CommandToggleTabMuted, toggle_tab_mute_label);
-
-  AddItemWithStringId(TabStripModel::CommandRestoreTab,
-                      GetRestoreTabCommandStringId());
-  AddItemWithStringId(TabStripModel::CommandBookmarkAllTabs,
-                      IDS_TAB_CXMENU_BOOKMARK_ALL_TABS);
-
-  if (crux::CanBringAllTabs(browser_window)) {
-    AddItemWithStringId(TabStripModel::CommandBringAllTabsToThisWindow,
-                        IDS_TAB_CXMENU_BRING_ALL_TABS_TO_THIS_WINDOW);
-  }
-
-  AddSeparator(ui::NORMAL_SEPARATOR);
-
-  if (vertical_tab_controller_->SupportsCruxVerticalTabs()) {
-    // Upstream unconditionally adds its own "Show/Switch to Vertical Tab" item
-    // (TabStripModel::CommandToggleVertical) to the menu built by the base
-    // class constructor above. Remove it here (and the separator before it) so
-    // it doesn't duplicate the CommandShowVerticalTabs item we add below.
-    if (auto toggle_vertical_index =
-            GetIndexOfCommandId(TabStripModel::CommandToggleVertical)) {
-      size_t index = *toggle_vertical_index;
-      RemoveItemAt(index);
-      if (index > 0 &&
-          GetTypeAt(index - 1) == ui::MenuModel::TYPE_SEPARATOR) {
-        RemoveItemAt(index - 1);
-      }
-    }
-
-    AddCheckItemWithStringId(TabStripModel::CommandShowVerticalTabs,
-                             IDS_TAB_CXMENU_SHOW_VERTICAL_TABS);
-  }
-
-  auto close_other_tabs_index =
-      GetIndexOfCommandId(TabStripModel::CommandCloseOtherTabs);
-  InsertItemWithStringIdAt(close_other_tabs_index.value_or(GetItemCount()),
-                           TabStripModel::CommandCloseDuplicateTabs,
-                           IDS_TAB_CXMENU_CLOSE_DUPLICATE_TABS);
-
-#if BUILDFLAG(ENABLE_CONTAINERS)
-  if (base::FeatureList::IsEnabled(containers::features::kContainers)) {
-    BuildItemForContainers(browser_window, tab_strip_model, indices);
-  }
-#endif  // BUILDFLAG(ENABLE_CONTAINERS)
-
-  // Reorder the split tab entry to the last position of the first section.
-  // For CommandArrangeSplit, also replaces upstream's SplitTabMenuModel with
-  // CruxSplitTabMenuModel.
-  BuildSplitTabEntry(tab_strip_model, selected_index);
-}
-
-void CruxTabMenuModel::BuildSplitTabEntry(TabStripModel* tab_strip_model,
-                                           int selected_index) {
-  // Find whichever split-related command is present in the menu.
-  std::optional<int> split_cmd;
-  size_t split_index = 0;
+                             TabStripModel* tab_strip_model,
+                             int selected_index) {
+  // Capture upstream's split-view item before rebuilding the menu.
+  std::optional<SplitEntry> split_entry;
+  auto* tab = tab_strip_model->GetTabAtIndex(selected_index);
+  CHECK(tab);
   for (int cmd :
        {TabStripModel::CommandArrangeSplit, TabStripModel::CommandAddToSplit,
         TabStripModel::CommandSwapWithActiveSplit}) {
-    if (auto index = GetIndexOfCommandId(cmd)) {
-      split_cmd = cmd;
-      split_index = *index;
+    if (auto idx = GetIndexOfCommandId(cmd)) {
+      // The web panel's tab is a plain pinned tab and must never join a split.
+      if (cmd != TabStripModel::CommandArrangeSplit &&
+          (sidebar::IsWebPanelTab(tab) ||
+           sidebar::IsWebPanelTabActive(browser_window))) {
+        break;
+      }
+      SplitEntry entry;
+      entry.command_id = cmd;
+      entry.label =
+          cmd == TabStripModel::CommandAddToSplit
+              ? l10n_util::GetStringUTF16(IDS_CRUX_TAB_CXMENU_OPEN_SPLIT_VIEW)
+              : GetLabelAt(*idx);
+      entry.icon = GetIconAt(*idx);
+      entry.enabled = IsEnabledAt(*idx);
+      entry.element_id = GetElementIdentifierAt(*idx);
+      if (GetTypeAt(*idx) == ui::MenuModel::TYPE_SUBMENU) {
+        entry.submenu = GetSubmenuModelAt(*idx);
+      }
+      split_entry = std::move(entry);
       break;
     }
   }
-  if (!split_cmd) {
-    return;
-  }
 
-  // The web panel's tab is a plain pinned tab, so upstream offers to split it
-  // like any other. It must never join a split. Drop the entry both when the
-  // panel is the clicked tab and when it's the active tab, because
-  // CommandAddToSplit pairs the clicked tab with the active one.
-  // CommandArrangeSplit is exempt: it only rearranges an existing split and
-  // never adds a tab, so it has to keep working on a real split tab while the
-  // panel is open beside it.
-  auto* tab = tab_strip_model->GetTabAtIndex(selected_index);
-  if (*split_cmd != TabStripModel::CommandArrangeSplit &&
-      (sidebar::IsWebPanelTab(tab) ||
-       sidebar::IsWebPanelTabActive(tab->GetBrowserWindowInterface()))) {
-    RemoveItemAt(split_index);
-    return;
-  }
+  Clear();
 
-  // Capture item properties before removal so we can re-insert at the target.
-  const auto label = GetLabelAt(split_index);
-  const auto icon = GetIconAt(split_index);
-  const bool is_submenu = GetTypeAt(split_index) == ui::MenuModel::TYPE_SUBMENU;
-  const bool enabled = IsEnabledAt(split_index);
-  const auto element_id = GetElementIdentifierAt(split_index);
-  ui::MenuModel* submenu =
-      is_submenu ? GetSubmenuModelAt(split_index) : nullptr;
+  AddItemWithStringId(TabStripModel::CommandNewTabToRight,
+                      IDS_CRUX_TAB_CXMENU_NEW_TAB);
+  SetElementIdentifierAt(GetItemCount() - 1, kAddNewTabAdjacentMenuItem);
 
-  RemoveItemAt(split_index);
-  // Find the first separator which marks the end of the first section.
-  // If no separator exists, append at the end.
-  size_t insert_index = GetItemCount();
-  for (size_t i = 0; i < GetItemCount(); i++) {
-    if (GetTypeAt(i) == ui::MenuModel::TYPE_SEPARATOR) {
-      insert_index = i;
-      break;
-    }
-  }
-  if (*split_cmd == TabStripModel::CommandArrangeSplit) {
-    arrange_split_view_submenu_ = std::make_unique<CruxSplitTabMenuModel>(
-        tab_strip_model, SplitTabMenuModel::MenuSource::kTabContextMenu,
-        selected_index);
-    InsertSubMenuWithStringIdAt(
-        insert_index, TabStripModel::CommandArrangeSplit,
-        IDS_TAB_CXMENU_ARRANGE_SPLIT, arrange_split_view_submenu_.get());
-  } else {
-    if (submenu) {
-      InsertSubMenuAt(insert_index, *split_cmd, label, submenu);
+  AddItemWithStringId(TabStripModel::CommandCloseTab,
+                      IDS_CRUX_TAB_CXMENU_CLOSE_TAB);
+
+  if (split_entry) {
+    if (split_entry->command_id == TabStripModel::CommandArrangeSplit) {
+      arrange_split_view_submenu_ = std::make_unique<CruxSplitTabMenuModel>(
+          tab_strip_model, SplitTabMenuModel::MenuSource::kTabContextMenu,
+          selected_index);
+      AddSubMenuWithStringId(TabStripModel::CommandArrangeSplit,
+                             IDS_TAB_CXMENU_ARRANGE_SPLIT,
+                             arrange_split_view_submenu_.get());
+    } else if (split_entry->submenu) {
+      AddSubMenu(split_entry->command_id, split_entry->label,
+                 split_entry->submenu);
     } else {
-      InsertItemAt(insert_index, *split_cmd, label);
+      AddItem(split_entry->command_id, split_entry->label);
+    }
+    const size_t split_idx = GetItemCount() - 1;
+    SetEnabledAt(split_idx, split_entry->enabled);
+    SetIcon(split_idx, split_entry->icon);
+    if (split_entry->element_id) {
+      SetElementIdentifierAt(split_idx, split_entry->element_id);
     }
   }
-  SetEnabledAt(insert_index, enabled);
-  SetIcon(insert_index, icon);
-  if (element_id) {
-    SetElementIdentifierAt(insert_index, element_id);
+
+  AddSeparator(ui::NORMAL_SEPARATOR);
+
+  AddItemWithStringId(TabStripModel::CommandReload, IDS_TAB_CXMENU_RELOAD);
+
+  AddItemWithStringId(TabStripModel::CommandDuplicate,
+                      IDS_TAB_CXMENU_DUPLICATE);
+  SetElementIdentifierAt(GetItemCount() - 1, kDuplicateMenuItem);
+
+  const bool will_pin = tab_strip_model->WillContextMenuPin(tab->GetHandle());
+  AddItemWithStringId(
+      TabStripModel::CommandTogglePinned,
+      will_pin ? IDS_TAB_CXMENU_PIN_TAB : IDS_TAB_CXMENU_UNPIN_TAB);
+
+  AddItemWithStringId(kCommandBookmarkTab, IDS_CRUX_TAB_CXMENU_BOOKMARK_TAB);
+
+  AddItemWithStringId(kCommandToggleFavoriteTab,
+                      IsTabFavorited() ? IDS_CRUX_TAB_CXMENU_UNFAVORITE_TAB
+                                       : IDS_CRUX_TAB_CXMENU_FAVORITE_TAB);
+}
+
+bool CruxTabMenuModel::CanBookmarkTab() const {
+  if (!tab_interface_) {
+    return false;
+  }
+  auto* browser_window = tab_interface_->GetBrowserWindowInterface();
+  if (!browser_window || !chrome::CanBookmarkCurrentTab(browser_window)) {
+    return false;
+  }
+  content::WebContents* web_contents = tab_interface_->GetContents();
+  if (!web_contents) {
+    return false;
+  }
+  GURL url;
+  std::u16string title;
+  return chrome::GetURLAndTitleToBookmark(web_contents, &url, &title);
+}
+
+bool CruxTabMenuModel::IsTabFavorited() const {
+  if (!tab_interface_) {
+    return false;
+  }
+  auto* browser_window = tab_interface_->GetBrowserWindowInterface();
+  content::WebContents* web_contents = tab_interface_->GetContents();
+  if (!browser_window || !web_contents) {
+    return false;
+  }
+  auto* model =
+      BookmarkModelFactory::GetForBrowserContext(browser_window->GetProfile());
+  GURL url;
+  std::u16string title;
+  if (!chrome::GetURLAndTitleToBookmark(web_contents, &url, &title)) {
+    return false;
+  }
+  return !GetBookmarkBarNodesForURL(model, url).empty();
+}
+
+void CruxTabMenuModel::BookmarkTab() {
+  if (!CanBookmarkTab()) {
+    return;
+  }
+  auto* browser_window = tab_interface_->GetBrowserWindowInterface();
+  content::WebContents* web_contents = tab_interface_->GetContents();
+  auto* model =
+      BookmarkModelFactory::GetForBrowserContext(browser_window->GetProfile());
+  GURL url;
+  std::u16string title;
+  if (!chrome::GetURLAndTitleToBookmark(web_contents, &url, &title)) {
+    return;
+  }
+  if (!model->IsBookmarked(url) &&
+      web_contents->GetBrowserContext()->IsOffTheRecord()) {
+    favicon::SaveFaviconEvenIfInIncognito(web_contents);
+  }
+  const bool was_bookmarked_by_user = bookmarks::IsBookmarkedByUser(model, url);
+  bookmarks::AddIfNotBookmarked(model, url, title);
+  const bool is_bookmarked_by_user = bookmarks::IsBookmarkedByUser(model, url);
+  if (browser_window->IsActive() && is_bookmarked_by_user) {
+    BrowserWindow::FromBrowser(browser_window)
+        ->ShowBookmarkBubble(url, was_bookmarked_by_user);
   }
 }
 
-#if BUILDFLAG(ENABLE_CONTAINERS)
-void CruxTabMenuModel::BuildItemForContainers(
-    BrowserWindowInterface* browser_window,
-    TabStripModel* tab_strip_model,
-    const std::vector<int>& selected_tab_indices) {
-  auto* service =
-      ContainersServiceFactory::GetForProfile(browser_window->GetProfile());
-  if (!service) {
+void CruxTabMenuModel::ToggleFavoriteTab() {
+  if (!CanBookmarkTab()) {
+    return;
+  }
+  auto* browser_window = tab_interface_->GetBrowserWindowInterface();
+  content::WebContents* web_contents = tab_interface_->GetContents();
+  auto* model =
+      BookmarkModelFactory::GetForBrowserContext(browser_window->GetProfile());
+  GURL url;
+  std::u16string title;
+  if (!chrome::GetURLAndTitleToBookmark(web_contents, &url, &title)) {
     return;
   }
 
-  if (!service->ShouldShowContainerControls()) {
-    return;
-  }
-
-  // There are multiple command ids that could be used to find the right
-  // insertion point for the containers submenu. The command ids could be absent
-  // depending on the tab state. So we check for multiple commands.
-  std::optional<size_t> index;
-  for (const auto& command_id : {
-           TabStripModel::CommandMoveTabsToNewWindow,
-           TabStripModel::CommandMoveToExistingWindow,
-       }) {
-    if (auto cmd_index = GetIndexOfCommandId(command_id)) {
-      index = *cmd_index;
-      break;
+  std::vector<const bookmarks::BookmarkNode*> bar_nodes =
+      GetBookmarkBarNodesForURL(model, url);
+  if (!bar_nodes.empty()) {
+    for (const bookmarks::BookmarkNode* node : bar_nodes) {
+      model->Remove(node, bookmarks::metrics::BookmarkEditSource::kUser,
+                    FROM_HERE);
     }
-  }
-  CHECK(index.has_value());
-  index = *index + 1;
-
-  std::vector<tabs::TabHandle> selected_tab_handles;
-  for (auto selected_tab_index : selected_tab_indices) {
-    auto* tab = tab_strip_model->GetTabAtIndex(selected_tab_index);
-    CHECK(tab);
-    selected_tab_handles.push_back(tab->GetHandle());
+    return;
   }
 
-  containers_menu_delegate_ =
-      std::make_unique<crux::ContainersTabMenuModelDelegate>(
-          browser_window, selected_tab_handles);
-  containers_submenu_ = std::make_unique<containers::ContainersMenuModel>(
-      *containers_menu_delegate_, *service);
-  InsertSubMenuWithStringIdAt(*index, TabStripModel::CommandOpenInContainer,
-                              IDS_CXMENU_OPEN_IN_CONTAINER,
-                              containers_submenu_.get());
+  if (!model->IsBookmarked(url) &&
+      web_contents->GetBrowserContext()->IsOffTheRecord()) {
+    favicon::SaveFaviconEvenIfInIncognito(web_contents);
+  }
+  const bookmarks::BookmarkNode* bar = model->bookmark_bar_node();
+  if (bar) {
+    model->AddNewURL(bar, bar->children().size(), title, url);
+  }
 }
-#endif  // BUILDFLAG(ENABLE_CONTAINERS)

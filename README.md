@@ -7,7 +7,8 @@
 Crux Browser is a debloated, keyboard-first, distraction-free Chromium browser
 (Chromium 159) for **Arch Linux / Wayland**. It strips out crypto, ads, AI
 assistants, news feeds, VPN/Talk/Tor/Rewards services, and telemetry at compile
-time, and replaces the default chrome with a minimalist obsidian workspace.
+time, and paints itself with your desktop's theme: square, monospace and in
+your colors.
 
 This repository **is** the browser source: build config, UI, components,
 branding, Chromium patches, localization, and tests live at the root. Upstream
@@ -75,32 +76,55 @@ Attempting to override any of these flags back to `true` fails `gn gen`
 immediately.
 
 ### Zen Chrome, Tab Modes & Keyboard-First UX
-- **Obsidian theme by default:** Dark mode (`#0E0F11` dark canvas / `#F5F5F3`
-  light canvas), `kCruxDarkerMode = true`, `BrowserColorScheme::kDark` on new
-  profiles.
-- **Five configurable Tab Modes** (`crux.tabs.crux_tab_mode`, localized under
-  *Settings → Appearance → Tabs*):
-  1. **Crux Vertical** *(default)* — auto-hiding vertical tab rail on left,
-     collapsed & hidden completely when idle, expands on hover.
-  2. **Crux Horizontal** — classic horizontal strip with focus-mode auto-hide.
-  3. **Safari** — compact horizontal tab strip.
-  4. **Classic** — standard horizontal tabs.
-  5. **Classic Vertical** — always-visible vertical tab rail.
+- **Your desktop's theme:** Crux has no themes of its own. It reads
+  `~/.config/crux-browser/colors.toml`, or else Omarchy's current theme
+  (`~/.local/state/omarchy/current/theme/colors.toml`), and repaints live when
+  it changes: the background, foreground and accent land exactly on the UI's
+  page, text and interactive colors, and the light/dark `mode` sets the color
+  scheme for the UI and for web pages. Without either file it follows the
+  desktop's light/dark setting and accent color (xdg-desktop-portal). The
+  format is Omarchy's: `key = "#rrggbb"` lines for at least `background`,
+  `foreground` and `accent` (or `blue`), plus optional `mode = "dark"`.
+- **Square and monospace:** no rounded corners anywhere (menus, bubbles, tabs,
+  fields, web contents); a hairline frame around the address bar that turns
+  the accent color while editing; the active tab carries an accent bar. All UI
+  text, including settings and internal pages, is set in
+  [OpenMono Kinky](https://github.com/anomalyco/openmono) (SIL OFL), bundled
+  with the browser.
+- **Six tab layouts** (`crux.tabs.crux_tab_mode`), switched with **`Ctrl+L`**
+  (a menu: arrows move, even with Ctrl still held; Enter picks) or under
+  *Settings → Appearance → Tab layout*:
+  1. **Horizontal** — always-visible horizontal tab strip.
+  2. **Crux Horizontal** — horizontal strip and toolbar hidden until the
+     pointer reaches the top (focus mode).
+  3. **Vertical** — always-visible vertical tab rail.
+  4. **Crux Vertical** *(default)* — vertical rail on the left, hidden until the
+     pointer reaches the edge.
+  5. **Safari** — toolbar on top, then the bookmarks bar, then the tabs: they
+     share the full window width, with the favicon and title centered and the
+     close button at the leading edge.
+  6. **Crux Safari** — the Safari layout, hidden until the pointer reaches the
+     top.
 - **Minimal Toolbar & Bookmark Bar:** Extensions puzzle button hidden from the
   top toolbar (accessible via Settings), share/bookmarks/side-panel buttons
-  hidden, sidebar set to `kShowNever`, wide location bar enabled, and bookmark
-  bar set to `BookmarkBarVisibilityState::kAlwaysHide` via a tracked Chromium
-  patch (`patches/components-bookmarks-browser-bookmark_utils.cc.patch`).
+  hidden, no sidebar, wide location bar enabled, and the bookmark bar shown by
+  default (`BookmarkBarVisibilityState::kAlwaysShow`, via
+  `patches/components-bookmarks-browser-bookmark_utils.cc.patch`).
+- **Fixed content blocking:** there is no Shields button or settings page.
+  Ads and trackers are blocked at the standard level, fingerprinting and
+  cross-site cookies at their defaults, and embedded Facebook and LinkedIn
+  posts are blocked while X posts are allowed. Per-site exceptions from older
+  versions are cleared.
 - **Zen New Tab Page:** Centered monospace date/clock, full-width search/URL
-  box, keyboard shortcut bar, and top sites (no news feed, stats, rewards, or
-  sponsored backgrounds). All UI text goes through GRDP localization
+  box and keyboard shortcut bar (no suggested sites, news feed, stats,
+  rewards, or sponsored backgrounds). All UI text goes through GRDP localization
   (`crux_settings_strings.grdp` and `crux_new_tab_page_strings.grdp`).
 - **Keyboard Accelerators:**
   - `Ctrl+Alt+Space` — Command Palette (`IDC_COMMANDER`)
-  - `Ctrl+L` — Focus URL bar
+  - `Ctrl+L` — Tab layout menu (`IDC_SHOW_TAB_LAYOUT_MENU`)
+  - `Alt+D` / `F6` — Focus URL bar
   - `Ctrl+Alt+T` — Split View (`IDC_NEW_SPLIT_TAB`)
   - `Ctrl+Alt+V` — Toggle Vertical Tab Rail (`IDC_TOGGLE_VERTICAL_TABS_EXPANDED`)
-  - `Ctrl+B` — Toggle Sidebar
   - `Ctrl+M` — Mute Tab
   - `Ctrl+Shift+S` — Screenshot
 
@@ -175,7 +199,8 @@ cargo run --release --quiet --manifest-path tools/crux_tools/Cargo.toml -- versi
    ```
 2. **Compiled C++ Unit Tests (`crux_defaults_unittests`):**
    Verifies all 16 buildflag `static_assert` invariants, live runtime pref /
-   feature / theme / bookmark defaults, and the Crux Mouse defaults plus its
+   feature / bookmark defaults, the desktop palette parser, and the Crux Mouse
+   defaults plus its
    motion, clamping, drag state machine, click counting and arrow-scroll ramp.
 3. **CI:** `.github/workflows/crux-verify.yml` runs the verification suite and
    a packaging lint on pushes and pull requests.

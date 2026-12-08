@@ -16,17 +16,13 @@ source_set("frame") {
 
   public_deps = [
     "//base",
-    "//crux/browser/ui/views/frame/edge_reveal",
     "//chrome/browser/ui/views/frame:browser_view_header",
     "//components/tabs:public",
+    "//crux/browser/ui/views/frame/edge_reveal",
     "//ui/views",
   ]
 
   deps = [
-    "//crux/browser/ui:crux_tab_prefs",
-    "//crux/browser/ui/tabs:tabs_public",
-    "//crux/browser/ui/views:layout_provider",
-    "//crux/browser/ui/views/sidebar",
     "//chrome/browser/ui/exclusive_access",
     "//chrome/browser/ui/views/bookmarks",
     "//chrome/browser/ui/views/frame:browser_frame_view",
@@ -38,6 +34,11 @@ source_set("frame") {
     "//chrome/browser/ui/views/frame:top_container_view",
     "//chrome/browser/ui/views/frame:vertical_tab_strip_region_view",
     "//chrome/browser/ui/views/infobars",
+    "//crux/browser/ui:crux_tab_mode",
+    "//crux/browser/ui:crux_tab_prefs",
+    "//crux/browser/ui/tabs:tabs_public",
+    "//crux/browser/ui/views:layout_provider",
+    "//crux/browser/ui/views/sidebar",
     "//ui/compositor",
   ]
 }
@@ -51,9 +52,6 @@ source_set("frame_impl") {
 
   deps = [
     ":frame",
-    "//crux/browser/ui/focus_mode",
-    "//crux/browser/ui/tabs:tabs_public",
-    "//crux/browser/ui/views/frame/vertical_tabs",
     "//chrome/browser/profiles:profile",
     "//chrome/browser/ui:tab_ui_helper",
     "//chrome/browser/ui/browser_window",
@@ -63,6 +61,9 @@ source_set("frame_impl") {
     "//chrome/common:constants",
     "//components/prefs",
     "//components/split_tabs",
+    "//crux/browser/ui/focus_mode",
+    "//crux/browser/ui/tabs:tabs_public",
+    "//crux/browser/ui/views/frame/vertical_tabs",
   ]
 }
 
@@ -81,8 +82,6 @@ source_set("unit_tests") {
     "//base",
     "//base/i18n:test_support",
     "//base/test:test_support",
-    "//crux/browser/ui/views:layout_provider",
-    "//crux/browser/ui/views/frame/split_view",
     "//chrome/browser/ui:tab_ui_helper",
     "//chrome/browser/ui/views:layout_provider",
     "//chrome/browser/ui/views/frame:browser_view_layout_delegate",
@@ -92,6 +91,8 @@ source_set("unit_tests") {
     "//components/split_tabs",
     "//components/tabs:test_support",
     "//content/test:test_support",
+    "//crux/browser/ui/views:layout_provider",
+    "//crux/browser/ui/views/frame/split_view",
     "//testing/gmock",
     "//testing/gtest",
     "//ui/base",
@@ -127,20 +128,6 @@ source_set("browser_tests") {
     ":frame_impl",
     "//base",
     "//base/test:test_support",
-    "//crux/browser/infobars",
-    "//crux/browser/ui",
-    "//crux/browser/ui:crux_tab_prefs",
-    "//crux/browser/ui/focus_mode",
-    "//crux/browser/ui/sidebar:sidebar_impl",
-    "//crux/browser/ui/tabs:tabs_public",
-    "//crux/browser/ui/views:layout_provider",
-    "//crux/browser/ui/views/frame/split_view",
-    "//crux/browser/ui/views/frame/vertical_tabs",
-    "//crux/browser/ui/views/sidebar",
-    "//crux/browser/ui/views/toolbar:screenshot",
-    "//crux/components/crux_origin/buildflags",
-    "//crux/components/constants",
-    "//crux/components/infobars/core",
     "//chrome/browser",
     "//chrome/browser/infobars",
     "//chrome/browser/profiles:profile",
@@ -165,6 +152,20 @@ source_set("browser_tests") {
     "//components/infobars/content",
     "//components/prefs",
     "//content/test:test_support",
+    "//crux/browser/infobars",
+    "//crux/browser/ui",
+    "//crux/browser/ui:crux_tab_prefs",
+    "//crux/browser/ui/focus_mode",
+    "//crux/browser/ui/sidebar:sidebar_impl",
+    "//crux/browser/ui/tabs:tabs_public",
+    "//crux/browser/ui/views:layout_provider",
+    "//crux/browser/ui/views/frame/split_view",
+    "//crux/browser/ui/views/frame/vertical_tabs",
+    "//crux/browser/ui/views/sidebar",
+    "//crux/browser/ui/views/toolbar:screenshot",
+    "//crux/components/constants",
+    "//crux/components/crux_origin/buildflags",
+    "//crux/components/infobars/core",
     "//testing/gmock",
     "//ui/views",
   ]
@@ -174,7 +175,6 @@ source_set("browser_tests") {
 
     deps += [
       "//base/test:test_support",
-      "//crux/browser/ui:crux_tab_prefs",
       "//chrome/browser/themes",
       "//chrome/browser/ui:layout_constants",
       "//chrome/browser/ui/tabs:features",
@@ -182,6 +182,7 @@ source_set("browser_tests") {
       "//chrome/browser/ui/views/frame:custom_corners_background",
       "//chrome/browser/ui/views/frame:top_container_view",
       "//components/prefs",
+      "//crux/browser/ui:crux_tab_prefs",
       "//ui/linux:test_support",
       "//ui/native_theme",
     ]
@@ -192,11 +193,11 @@ source_set("browser_tests") {
 
     deps += [
       "//base/test:test_support",
-      "//crux/browser/ui:crux_tab_prefs",
       "//chrome/browser/ui/tabs:features",
       "//chrome/browser/ui/views/frame",
       "//chrome/browser/ui/views/frame:browser_caption_button_container_win",
       "//chrome/browser/ui/views/frame:browser_frame_view_win",
+      "//crux/browser/ui:crux_tab_prefs",
     ]
   }
 

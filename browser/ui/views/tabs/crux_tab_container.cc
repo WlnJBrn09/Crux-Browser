@@ -443,9 +443,10 @@ void CruxTabContainer::UpdateLayoutOrientation() {
     GetTabAtModelIndex(i)->UpdateInsets();
   }
 
-  if (enabled) {
-    scroll_offset_ = 0;
-  } else {
+  scroll_offset_ = 0;
+  last_layout_size_.reset();
+
+  if (!enabled) {
     // Resets clip paths of tabs and group views.
     for (int i = layout_helper_->GetPinnedTabCount(); i < GetTabCount(); ++i) {
       UpdateClipPathForChildren(GetTabAtModelIndex(i), 0);
@@ -467,6 +468,7 @@ void CruxTabContainer::UpdateLayoutOrientation() {
 
   UpdateScrollBarVisibility();
 
+  InvalidateIdealBounds();
   InvalidateLayout();
 }
 

@@ -6,13 +6,26 @@
 #include "crux/common/importer/chrome_importer_utils.h"
 
 #include "base/base_paths.h"
+#include "base/environment.h"
 #include "base/files/file_path.h"
+#include "base/nix/xdg_util.h"
 #include "base/path_service.h"
+
+namespace {
+
+base::FilePath GetConfigFolder() {
+  auto env = base::Environment::Create();
+  return base::nix::GetXDGDirectory(env.get(), base::nix::kXdgConfigHomeEnvVar,
+                                    ".config");
+}
+
+}  // namespace
 
 base::FilePath GetChromeUserDataFolder() {
   base::FilePath result;
-  if (!base::PathService::Get(base::DIR_HOME, &result))
+  if (!base::PathService::Get(base::DIR_HOME, &result)) {
     return base::FilePath();
+  }
 
   result = result.Append(".config");
   result = result.Append("google-chrome");
@@ -22,8 +35,9 @@ base::FilePath GetChromeUserDataFolder() {
 
 base::FilePath GetChromeBetaUserDataFolder() {
   base::FilePath result;
-  if (!base::PathService::Get(base::DIR_HOME, &result))
+  if (!base::PathService::Get(base::DIR_HOME, &result)) {
     return base::FilePath();
+  }
 
   result = result.Append(".config");
   result = result.Append("google-chrome-beta");
@@ -33,8 +47,9 @@ base::FilePath GetChromeBetaUserDataFolder() {
 
 base::FilePath GetChromeDevUserDataFolder() {
   base::FilePath result;
-  if (!base::PathService::Get(base::DIR_HOME, &result))
+  if (!base::PathService::Get(base::DIR_HOME, &result)) {
     return base::FilePath();
+  }
 
   result = result.Append(".config");
   result = result.Append("google-chrome-unstable");
@@ -44,16 +59,18 @@ base::FilePath GetChromeDevUserDataFolder() {
 
 base::FilePath GetVivaldiUserDataFolder() {
   base::FilePath result;
-  if (!base::PathService::Get(base::DIR_HOME, &result))
+  if (!base::PathService::Get(base::DIR_HOME, &result)) {
     return base::FilePath();
+  }
 
   return result.Append(".config").Append("vivaldi");
 }
 
 base::FilePath GetChromiumUserDataFolder() {
   base::FilePath result;
-  if (!base::PathService::Get(base::DIR_HOME, &result))
+  if (!base::PathService::Get(base::DIR_HOME, &result)) {
     return base::FilePath();
+  }
 
   result = result.Append(".config");
   result = result.Append("chromium");
@@ -62,20 +79,37 @@ base::FilePath GetChromiumUserDataFolder() {
 }
 
 base::FilePath GetEdgeUserDataFolder() {
-  base::FilePath result;
-  if (!base::PathService::Get(base::DIR_HOME, &result))
-    return base::FilePath();
+  return GetConfigFolder().Append("microsoft-edge");
+}
 
-  result = result.Append(".config");
-  result = result.Append("microsoft-edge");
-
-  return result;
+std::vector<ChromiumImportSource> GetAdditionalChromiumImportSources() {
+  const auto config = GetConfigFolder();
+  const auto flatpak =
+      base::PathService::CheckedGet(base::DIR_HOME).Append(".var/app");
+  // These sources share the Chromium bookmark/history and extension formats.
+  return {
+      {config.Append("BraveSoftware/Brave-Browser"), "Brave",
+       user_data_importer::TYPE_CHROME},
+      {config.Append("BraveSoftware/Brave-Browser-Beta"), "Brave Beta",
+       user_data_importer::TYPE_CHROME},
+      {config.Append("BraveSoftware/Brave-Browser-Nightly"), "Brave Nightly",
+       user_data_importer::TYPE_CHROME},
+      {flatpak.Append("com.brave.Browser/config/BraveSoftware/Brave-Browser"),
+       "Brave (Flatpak)", user_data_importer::TYPE_CHROME},
+      {config.Append("microsoft-edge-beta"), "Microsoft Edge Beta",
+       user_data_importer::TYPE_EDGE_CHROMIUM},
+      {config.Append("microsoft-edge-dev"), "Microsoft Edge Dev",
+       user_data_importer::TYPE_EDGE_CHROMIUM},
+      {flatpak.Append("com.microsoft.Edge/config/microsoft-edge"),
+       "Microsoft Edge (Flatpak)", user_data_importer::TYPE_EDGE_CHROMIUM},
+  };
 }
 
 base::FilePath GetOperaUserDataFolder() {
   base::FilePath result;
-  if (!base::PathService::Get(base::DIR_HOME, &result))
+  if (!base::PathService::Get(base::DIR_HOME, &result)) {
     return base::FilePath();
+  }
 
   result = result.Append(".config");
   result = result.Append("opera");
@@ -85,8 +119,9 @@ base::FilePath GetOperaUserDataFolder() {
 
 base::FilePath GetOperaSnapUserDataFolder() {
   base::FilePath result;
-  if (!base::PathService::Get(base::DIR_HOME, &result))
+  if (!base::PathService::Get(base::DIR_HOME, &result)) {
     return base::FilePath();
+  }
 
   result = result.Append("snap");
   result = result.Append("opera");
@@ -99,8 +134,9 @@ base::FilePath GetOperaSnapUserDataFolder() {
 
 base::FilePath GetYandexUserDataFolder() {
   base::FilePath result;
-  if (!base::PathService::Get(base::DIR_HOME, &result))
+  if (!base::PathService::Get(base::DIR_HOME, &result)) {
     return base::FilePath();
+  }
 
   result = result.Append(".config");
   result = result.Append("yandex-browser");
@@ -110,8 +146,9 @@ base::FilePath GetYandexUserDataFolder() {
 
 base::FilePath GetWhaleUserDataFolder() {
   base::FilePath result;
-  if (!base::PathService::Get(base::DIR_HOME, &result))
+  if (!base::PathService::Get(base::DIR_HOME, &result)) {
     return base::FilePath();
+  }
 
   result = result.Append(".config");
   result = result.Append("naver-whale");

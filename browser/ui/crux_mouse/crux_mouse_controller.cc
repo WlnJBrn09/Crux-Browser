@@ -10,12 +10,12 @@
 
 #include "base/auto_reset.h"
 #include "base/logging.h"
-
-#include "crux/browser/ui/crux_mouse/crux_mouse_prefs.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/ui/browser_window/public/browser_window_interface.h"
 #include "chrome/browser/ui/browser_window/public/global_browser_collection.h"
 #include "components/prefs/pref_service.h"
+#include "crux/browser/ui/crux_mouse/crux_mouse_prefs.h"
+#include "crux/browser/ui/crux_mouse/crux_mouse_suspend.h"
 #include "ui/aura/env.h"
 #include "ui/aura/window.h"
 #include "ui/aura/window_tree_host.h"
@@ -47,6 +47,8 @@ constexpr base::TimeDelta kPendingButtonTimeout = base::Milliseconds(500);
 constexpr base::TimeDelta kModifierStripTime = base::Milliseconds(400);
 constexpr int kStrippedModifiers = ui::EF_CONTROL_DOWN | ui::EF_ALT_DOWN |
                                    ui::EF_SHIFT_DOWN | ui::EF_ALTGR_DOWN;
+// ~250 ms for the compositor to hand pointer focus back after a wake.
+constexpr int kMaxWakeTicks = 30;
 // Fallback double-click detection.
 constexpr base::TimeDelta kDoubleClickInterval = base::Milliseconds(500);
 constexpr float kDoubleClickDistance = 4.f;
@@ -217,6 +219,10 @@ void CruxMouseController::OnKeyEvent(ui::KeyEvent* event) {
     if (!relevant && !GestureActive()) {
       return;  // Fast path: nothing of ours.
     }
+    if (IsSuspended()) {
+      CancelGesture();
+      return;
+    }
     PrefService* prefs = GetPrefs();
     if (!prefs || !prefs->GetBoolean(kEnabled)) {
       CancelGesture();
@@ -225,9 +231,22 @@ void CruxMouseController::OnKeyEvent(ui::KeyEvent* event) {
     motion_settings_ = GetMotionSettings(*prefs);
 
     bool active = false;
+    bool woke = false;
     if (relevant) {
       target_ = FindFocusedTarget(&state);
-      active = target_ && state.keyboard_focused && state.pointer_inside;
+      if (target_ && state.keyboard_focused && !state.pointer_inside &&
+          !GestureActive()) {
+        // The compositor took pointer focus away (cursor hidden on a key
+        // press, or not moved since the window opened): get it back.
+        woke = target_->extension->CruxWakePointer();
+      } else if (target_ && state.keyboard_focused && !event->is_repeat()) {
+        // This key press hid the cursor (Hyprland's
+        // cursor:hide_on_key_press) and warps don't show it again; motion
+        // does.
+        target_->extension->CruxWakePointer();
+      }
+      active = target_ && state.keyboard_focused &&
+               (state.pointer_inside || woke || GestureActive());
       if (IsArrow(key) && !state.can_warp) {
         active = false;
       }
@@ -235,7 +254,8 @@ void CruxMouseController::OnKeyEvent(ui::KeyEvent* event) {
     VLOG(1) << "relevant=" << relevant << " target=" << target_.has_value()
             << " kb=" << state.keyboard_focused
             << " ptr=" << state.pointer_inside << " warp=" << state.can_warp
-            << " buttons=" << state.can_press_buttons << " active=" << active;
+            << " buttons=" << state.can_press_buttons << " woke=" << woke
+            << " active=" << active;
     const bool was_moving = keys_.moving();
     result = keys_.OnKeyPressed(key, modifiers, event->is_repeat(), active);
     if (!was_moving && keys_.moving()) {
@@ -245,8 +265,15 @@ void CruxMouseController::OnKeyEvent(ui::KeyEvent* event) {
       last_observed_.reset();
       recent_warps_.clear();
       unconfirmed_ticks_ = 0;
-      // A tap moves at least one pixel, however short it is.
-      Nudge(state);
+      wake_ticks_ = 0;
+      // A tap moves at least one pixel, however short it is. Without pointer
+      // focus yet, the first tick that has it does that.
+      if (state.pointer_inside) {
+        pending_nudge_.reset();
+        Nudge(keys_.direction(), state);
+      } else {
+        pending_nudge_ = keys_.direction();
+      }
     }
   } else if (event->type() == ui::EventType::kKeyReleased) {
     if (!GestureActive() && key != Key::kSpace && !IsArrow(key)) {
@@ -457,7 +484,7 @@ void CruxMouseController::DispatchFallback(ui::EventType type,
 }
 
 void CruxMouseController::UpdateTimer() {
-  if (GestureActive()) {
+  if (GestureActive() || pending_nudge_) {
     if (!timer_.IsRunning()) {
       last_tick_ = base::TimeTicks::Now();
       timer_.Start(FROM_HERE, kTickInterval, this,
@@ -478,6 +505,8 @@ void CruxMouseController::CancelGesture() {
   cursor_.reset();
   last_observed_.reset();
   recent_warps_.clear();
+  pending_nudge_.reset();
+  wake_ticks_ = 0;
 }
 
 void CruxMouseController::OnChordLost() {
@@ -497,15 +526,32 @@ void CruxMouseController::OnTick() {
     return;
   }
   ui::CruxPointerState state;
-  if (!RefreshTarget(&state) || !state.keyboard_focused ||
-      !state.pointer_inside) {
-    // Focus lost or pointer left the window: drop immediately.
+  if (!RefreshTarget(&state) || !state.keyboard_focused) {
+    // Focus lost: drop immediately.
     CancelGesture();
     return;
   }
   const base::TimeTicks now = base::TimeTicks::Now();
   const base::TimeDelta dt = now - last_tick_;
   last_tick_ = now;
+  if (!state.pointer_inside) {
+    // Still waiting for the compositor to answer a wake; past that, the
+    // pointer really left the window.
+    if (++wake_ticks_ > kMaxWakeTicks) {
+      CancelGesture();
+    }
+    return;
+  }
+  wake_ticks_ = 0;
+  if (pending_nudge_) {
+    const gfx::Vector2dF direction = *pending_nudge_;
+    pending_nudge_.reset();
+    hold_start_ = now;
+    integrator_.Reset();
+    Nudge(direction, state);
+    UpdateTimer();
+    return;
+  }
   if (!keys_.moving() || !state.can_warp) {
     return;
   }
@@ -539,11 +585,11 @@ void CruxMouseController::OnTick() {
   MoveBy(step, state);
 }
 
-void CruxMouseController::Nudge(const ui::CruxPointerState& state) {
+void CruxMouseController::Nudge(const gfx::Vector2dF& direction,
+                                const ui::CruxPointerState& state) {
   if (!target_ || !state.can_warp || !state.pointer_inside) {
     return;
   }
-  const gfx::Vector2dF direction = keys_.direction();
   const gfx::Vector2d step((direction.x() > 0) - (direction.x() < 0),
                            (direction.y() > 0) - (direction.y() < 0));
   if (step.IsZero()) {

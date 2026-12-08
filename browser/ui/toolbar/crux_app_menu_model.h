@@ -13,8 +13,8 @@
 #include <vector>
 
 #include "base/gtest_prod_util.h"
-#include "crux/components/crux_vpn/common/buildflags/buildflags.h"
 #include "chrome/browser/ui/toolbar/app_menu_model.h"
+#include "crux/components/crux_vpn/common/buildflags/buildflags.h"
 #include "ui/menus/simple_menu_model.h"
 
 #if defined(TOOLKIT_VIEWS)
@@ -30,9 +30,9 @@ class ButtonMenuItemModel;
 class CruxAppMenuModel : public AppMenuModel {
  public:
   CruxAppMenuModel(ui::AcceleratorProvider* provider,
-                    BrowserWindowInterface* browser,
-                    AppMenuIconController* app_menu_icon_controller = nullptr,
-                    AlertMenuItem alert_item = AlertMenuItem::kNone);
+                   BrowserWindowInterface* browser,
+                   AppMenuIconController* app_menu_icon_controller = nullptr,
+                   AlertMenuItem alert_item = AlertMenuItem::kNone);
   ~CruxAppMenuModel() override;
 
   CruxAppMenuModel(const CruxAppMenuModel&) = delete;
@@ -49,6 +49,7 @@ class CruxAppMenuModel : public AppMenuModel {
 
   // AppMenuModel overrides:
   void Build() override;
+  void BuildRequestedMenu();
   void ExecuteCommand(int id, int event_flags) override;
   bool IsCommandIdEnabled(int id) const override;
 

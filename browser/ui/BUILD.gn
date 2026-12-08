@@ -3,10 +3,16 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
+import("//build/config/features.gni")
+import("//build/config/ozone.gni")
+import("//chrome/common/features.gni")
+import("//components/gcm_driver/config.gni")
 import("//crux/browser/shell_integrations/buildflags/buildflags.gni")
 import("//crux/browser/ui/config.gni")
 import("//crux/browser/updater/buildflags.gni")
 import("//crux/build/config.gni")
+import("//crux/components/commander/common/buildflags/buildflags.gni")
+import("//crux/components/containers/buildflags/buildflags.gni")
 import("//crux/components/crux_ads/buildflags/buildflags.gni")
 import("//crux/components/crux_education/buildflags.gni")
 import("//crux/components/crux_news/common/buildflags/buildflags.gni")
@@ -16,8 +22,6 @@ import("//crux/components/crux_talk/buildflags/buildflags.gni")
 import("//crux/components/crux_vpn/common/buildflags/buildflags.gni")
 import("//crux/components/crux_wallet/common/buildflags/buildflags.gni")
 import("//crux/components/crux_wayback_machine/buildflags/buildflags.gni")
-import("//crux/components/commander/common/buildflags/buildflags.gni")
-import("//crux/components/containers/buildflags/buildflags.gni")
 import("//crux/components/email_aliases/buildflags/buildflags.gni")
 import("//crux/components/local_ai/buildflags/buildflags.gni")
 import("//crux/components/ntp_background_images/buildflags/buildflags.gni")
@@ -30,10 +34,6 @@ import("//crux/components/tor/buildflags/buildflags.gni")
 import("//crux/components/traffic_control/buildflags/buildflags.gni")
 import("//crux/components/web_discovery/buildflags/buildflags.gni")
 import("//crux/ui/webui/custom_profile_image/buildflags/buildflags.gni")
-import("//build/config/features.gni")
-import("//build/config/ozone.gni")
-import("//chrome/common/features.gni")
-import("//components/gcm_driver/config.gni")
 import("//mojo/public/tools/bindings/mojom.gni")
 import("//third_party/widevine/cdm/widevine.gni")
 
@@ -43,12 +43,12 @@ source_set("ui") {
     ":unit_tests",
     "//crux/browser:core",
     "//crux/browser/ai_chat:browser_tests",
+    "//crux/browser/containers:browser_tests",
     "//crux/browser/crux_adaptive_captcha:impl",
     "//crux/browser/crux_rewards/test:browser_tests",
-    "//crux/browser/crux_wallet:crux_wallet_delegate",
     "//crux/browser/crux_wallet:browser_tests",
+    "//crux/browser/crux_wallet:crux_wallet_delegate",
     "//crux/browser/crux_wallet/notifications",
-    "//crux/browser/containers:browser_tests",
     "//crux/browser/email_aliases:browser_tests",
     "//crux/browser/infobars:impl",
     "//crux/browser/playlist/test:browser_tests",
@@ -56,12 +56,11 @@ source_set("ui") {
     "//crux/browser/psst:browser_tests",
     "//crux/browser/speedreader:browser_tests",
     "//crux/browser/tor/test:browser_tests",
-    "//crux/browser/ui/crux_rewards:unit_tests",
     "//crux/browser/ui/commander:browser_tests",
     "//crux/browser/ui/commander:interactive_ui_tests",
     "//crux/browser/ui/commander:unit_tests",
     "//crux/browser/ui/commands:unit_tests",
-    "//crux/browser/ui/darker_theme:browser_tests",
+    "//crux/browser/ui/crux_rewards:unit_tests",
     "//crux/browser/ui/geolocation:browser_tests",
     "//crux/browser/ui/sidebar:browser_tests",
     "//crux/browser/ui/sidebar:interactive_ui_tests",
@@ -90,14 +89,13 @@ source_set("ui") {
     "//crux/browser/widevine:browser_tests",
 
     # Covers the Android test() subtargets, e.g. JNI registration.
-    "//crux/test:*",
     "//chrome/browser/ui/webui:configs",
+    "//crux/test:*",
   ]
 
   deps = [
     ":crux_tab_prefs",
     ":ui_features",
-    "//crux/crux_domains",
     "//crux/browser:crux_browser_features",
     "//crux/browser/crux_adaptive_captcha",
     "//crux/browser/crux_origin",
@@ -108,6 +106,7 @@ source_set("ui") {
     "//crux/browser/ui/webui/crux_account",
     "//crux/components/ai_chat/core/common/buildflags",
     "//crux/components/local_ai/buildflags",
+    "//crux/crux_domains",
 
     # Unconditional for gn check as the NTP WebUI always needs the mojom
     # types since typescript cannnot yet conditionally import during typecheck.
@@ -119,15 +118,6 @@ source_set("ui") {
 
     # Unconditional for gn check since the mojom header is included
     # in crux_new_tab_ui.h (guarded by ENABLE_CRUX_NEWS buildflag).
-    "//crux/components/crux_news/common:mojom",
-    "//crux/components/crux_news/common/buildflags",
-    "//crux/components/crux_origin",
-    "//crux/components/crux_private_cdn",
-    "//crux/components/crux_rewards/core/buildflags",
-    "//crux/components/crux_shields/core/browser",
-    "//crux/components/crux_wallet/common/buildflags",
-    "//crux/components/webcompat/core/common",
-    "//crux/ui/webui/custom_profile_image/buildflags",
     "//chrome/browser:command_updater_impl",
     "//chrome/browser:defaults",
     "//chrome/browser:file_select_helper",
@@ -143,19 +133,28 @@ source_set("ui") {
     "//chrome/browser/ui/tabs:tabs_public",
     "//chrome/browser/ui/toolbar",
     "//chrome/browser/ui/webui:chrome_web_ui_controller_factory",
+    "//crux/components/crux_news/common:mojom",
+    "//crux/components/crux_news/common/buildflags",
+    "//crux/components/crux_origin",
+    "//crux/components/crux_private_cdn",
+    "//crux/components/crux_rewards/core/buildflags",
+    "//crux/components/crux_shields/core/browser",
+    "//crux/components/crux_wallet/common/buildflags",
+    "//crux/components/webcompat/core/common",
+    "//crux/ui/webui/custom_profile_image/buildflags",
     "//media",
     "//ui/base/unowned_user_data",
   ]
 
   if (toolkit_views) {
     deps += [
-      "//crux/browser/translate",
       "//chrome/browser/ui/views/extensions:extensions_menu_button",
       "//chrome/browser/ui/views/frame:browser_frame_view",
       "//chrome/browser/ui/views/frame:opaque_browser_frame_view_layout",
       "//chrome/browser/ui/views/frame:top_container_view",
       "//chrome/browser/ui/views/frame:vertical_tab_strip_region_view",
       "//chrome/browser/ui/views/tabs/hovercard",
+      "//crux/browser/translate",
     ]
   }
 
@@ -245,6 +244,9 @@ source_set("ui") {
       ]
 
       deps += [
+        "//chrome/browser/picture_in_picture",
+        "//chrome/browser/ui:browser_window_header",
+        "//chrome/browser/ui/views/frame:top_container_view",
         "//crux/browser/crux_wallet",
         "//crux/browser/crux_wallet:tab_helper",
         "//crux/browser/ui/crux_wallet",
@@ -252,9 +254,6 @@ source_set("ui") {
         "//crux/browser/ui/webui/crux_wallet/polkadot",
         "//crux/browser/ui/webui/crux_wallet/trezor",
         "//crux/browser/ui/webui/crux_wallet/wallet_panel",
-        "//chrome/browser/picture_in_picture",
-        "//chrome/browser/ui:browser_window_header",
-        "//chrome/browser/ui/views/frame:top_container_view",
       ]
 
       if (enable_snap) {
@@ -276,11 +275,11 @@ source_set("ui") {
 
   if (enable_crux_rewards) {
     deps += [
+      "//chrome/browser:flags",
+      "//chrome/browser/lifetime",
       "//crux/browser/crux_rewards",
       "//crux/browser/crux_rewards:tab_helper",
       "//crux/browser/ui/webui/crux_rewards:rewards_page_handler",
-      "//chrome/browser:flags",
-      "//chrome/browser/lifetime",
     ]
 
     public_deps += [ "//chrome/browser/ui/webui:favicon_source" ]
@@ -346,10 +345,10 @@ source_set("ui") {
 
   if (is_android) {
     deps += [
+      "//chrome/browser/ui/android/tab_model",
       "//crux/browser/ui/android/ai_chat",
       "//crux/browser/ui/webui/new_tab_takeover/android:new_tab_takeover",
       "//crux/build/android:jni_headers",
-      "//chrome/browser/ui/android/tab_model",
     ]
 
     if (enable_crux_rewards) {
@@ -386,6 +385,15 @@ source_set("ui") {
       "bookmark/bookmark_helper.h",
       "bookmark/crux_bookmark_prefs.cc",
       "bookmark/crux_bookmark_prefs.h",
+      "browser_commands.cc",
+      "browser_commands.h",
+      "browser_dialogs.h",
+      "content_settings/crux_autoplay_blocked_image_model.cc",
+      "content_settings/crux_autoplay_blocked_image_model.h",
+      "content_settings/crux_autoplay_content_setting_bubble_model.cc",
+      "content_settings/crux_autoplay_content_setting_bubble_model.h",
+      "content_settings/crux_content_setting_image_models.cc",
+      "content_settings/crux_content_setting_image_models.h",
       "crux_browser_actions.cc",
       "crux_browser_actions.h",
       "crux_browser_command_controller.cc",
@@ -401,15 +409,6 @@ source_set("ui") {
       "crux_tab_strip_model_delegate.cc",
       "crux_tab_strip_model_delegate.h",
       "crux_view_ids.h",
-      "browser_commands.cc",
-      "browser_commands.h",
-      "browser_dialogs.h",
-      "content_settings/crux_autoplay_blocked_image_model.cc",
-      "content_settings/crux_autoplay_blocked_image_model.h",
-      "content_settings/crux_autoplay_content_setting_bubble_model.cc",
-      "content_settings/crux_autoplay_content_setting_bubble_model.h",
-      "content_settings/crux_content_setting_image_models.cc",
-      "content_settings/crux_content_setting_image_models.h",
       "omnibox/crux_omnibox_client_impl.cc",
       "omnibox/crux_omnibox_client_impl.h",
       "session_crashed_bubble_crux.cc",
@@ -429,6 +428,8 @@ source_set("ui") {
       "toolbar/app_menu_icons.h",
       "toolbar/crux_app_menu_model.cc",
       "toolbar/crux_app_menu_model.h",
+      "views/autofill/personal_details_dialog.cc",
+      "views/autofill/personal_details_dialog.h",
       "toolbar/crux_bookmark_context_menu_controller.cc",
       "toolbar/crux_bookmark_context_menu_controller.h",
       "toolbar/crux_recent_tabs_sub_menu_model.h",
@@ -499,46 +500,6 @@ source_set("ui") {
 
     deps += [
       "//base",
-      "//crux/browser/crux_account",
-      "//crux/browser/debounce",
-      "//crux/browser/gcm_driver",
-      "//crux/browser/metrics",
-      "//crux/browser/new_tab",
-      "//crux/browser/ntp_background",
-      "//crux/browser/profiles:util",
-      "//crux/browser/search_engines",
-      "//crux/browser/sessions",
-      "//crux/browser/ui/omnibox:clean_link",
-      "//crux/browser/ui/sidebar:sidebar_impl",
-      "//crux/browser/ui/split_view",
-      "//crux/browser/ui/tabs:tab_menu",
-      "//crux/browser/ui/tabs:tab_model",
-      "//crux/browser/ui/tabs:tab_strip",
-      "//crux/browser/ui/tabs:tabs_public",
-      "//crux/browser/ui/webui:crux_sanitized_image_source",
-      "//crux/browser/ui/webui/crux_new_tab_page_refresh",
-      "//crux/browser/ui/webui/crux_shields",
-      "//crux/browser/ui/webui/crux_welcome_page",
-      "//crux/browser/url_sanitizer",
-      "//crux/browser/webcompat_reporter",
-      "//crux/browser/workspaces",
-      "//crux/common",
-      "//crux/components/crux_account",
-      "//crux/components/crux_account:features",
-      "//crux/components/crux_account/mojom",
-      "//crux/components/crux_education",
-      "//crux/components/crux_education:buildflags",
-      "//crux/components/crux_wayback_machine/buildflags",
-      "//crux/components/constants",
-      "//crux/components/email_aliases/buildflags",
-      "//crux/components/extension_malware_blocklist/common",
-      "//crux/components/misc_metrics",
-      "//crux/components/sidebar/browser",
-      "//crux/components/sidebar/common",
-      "//crux/components/speedreader/common/buildflags",
-      "//crux/components/tabs",
-      "//crux/ui/color:crux_color_mixers",
-      "//crux/ui/webui/crux_color_change_listener",
       "//chrome/app:generated_resources",
       "//chrome/browser/app_mode",
       "//chrome/browser/content_settings:content_settings_factory",
@@ -600,6 +561,46 @@ source_set("ui") {
       "//components/user_prefs",
       "//content/public/browser",
       "//content/public/common",
+      "//crux/browser/crux_account",
+      "//crux/browser/debounce",
+      "//crux/browser/gcm_driver",
+      "//crux/browser/metrics",
+      "//crux/browser/new_tab",
+      "//crux/browser/ntp_background",
+      "//crux/browser/profiles:util",
+      "//crux/browser/search_engines",
+      "//crux/browser/sessions",
+      "//crux/browser/ui/omnibox:clean_link",
+      "//crux/browser/ui/sidebar:sidebar_impl",
+      "//crux/browser/ui/split_view",
+      "//crux/browser/ui/tabs:tab_menu",
+      "//crux/browser/ui/tabs:tab_model",
+      "//crux/browser/ui/tabs:tab_strip",
+      "//crux/browser/ui/tabs:tabs_public",
+      "//crux/browser/ui/webui:crux_sanitized_image_source",
+      "//crux/browser/ui/webui/crux_new_tab_page_refresh",
+      "//crux/browser/ui/webui/crux_shields",
+      "//crux/browser/ui/webui/crux_welcome_page",
+      "//crux/browser/url_sanitizer",
+      "//crux/browser/webcompat_reporter",
+      "//crux/browser/workspaces",
+      "//crux/common",
+      "//crux/components/constants",
+      "//crux/components/crux_account",
+      "//crux/components/crux_account:features",
+      "//crux/components/crux_account/mojom",
+      "//crux/components/crux_education",
+      "//crux/components/crux_education:buildflags",
+      "//crux/components/crux_wayback_machine/buildflags",
+      "//crux/components/email_aliases/buildflags",
+      "//crux/components/extension_malware_blocklist/common",
+      "//crux/components/misc_metrics",
+      "//crux/components/sidebar/browser",
+      "//crux/components/sidebar/common",
+      "//crux/components/speedreader/common/buildflags",
+      "//crux/components/tabs",
+      "//crux/ui/color:crux_color_mixers",
+      "//crux/ui/webui/crux_color_change_listener",
       "//extensions/buildflags",
       "//extensions/common:extension_features",
       "//skia",
@@ -661,8 +662,8 @@ source_set("ui") {
       ]
 
       deps += [
-        "//crux/browser/extensions/manifest_v2",
         "//chrome/browser/extensions",
+        "//crux/browser/extensions/manifest_v2",
         "//extensions/browser",
         "//extensions/common",
       ]
@@ -744,6 +745,8 @@ source_set("ui") {
       "views/tabs/crux_tab_group_underline.h",
       "views/tabs/crux_tab_hover_card_controller.cc",
       "views/tabs/crux_tab_hover_card_controller.h",
+      "views/tabs/crux_tab_layout_menu.cc",
+      "views/tabs/crux_tab_layout_menu.h",
       "views/tabs/crux_tab_strip.cc",
       "views/tabs/crux_tab_strip.h",
       "views/tabs/crux_tab_strip_layout_helper.cc",
@@ -769,17 +772,7 @@ source_set("ui") {
     ]
 
     deps += [
-      "//crux/browser/resources/tab_strip:tab_strip_resources",
-      "//crux/browser/ui/darker_theme",
-      "//crux/browser/ui/focus_mode",
-      "//crux/browser/ui/side_panel",
-      "//crux/browser/ui/views:layout_provider",
-      "//crux/browser/ui/views/frame:frame_impl",
-      "//crux/browser/ui/views/location_bar",
-      "//crux/browser/ui/views/page_action",
-      "//crux/browser/ui/views/tabs/accent_color",
-      "//crux/browser/ui/views/workspaces",
-      "//crux/browser/ui/window_closing_confirm",
+      ":crux_tab_mode",
       "//chrome/browser:shell_integration",
       "//chrome/browser/devtools",
       "//chrome/browser/enterprise/watermark:watermark_lib",
@@ -819,6 +812,17 @@ source_set("ui") {
       "//chrome/browser/ui/views/web_apps/frame_toolbar:web_app_frame_toolbar_utils",
       "//components/bookmarks/browser",
       "//components/browser_apis/ui_controllers/bookmark_bar",
+      "//crux/browser/resources/tab_strip:tab_strip_resources",
+      "//crux/browser/ui/crux_mouse:suspend",
+      "//crux/browser/ui/focus_mode",
+      "//crux/browser/ui/side_panel",
+      "//crux/browser/ui/views:layout_provider",
+      "//crux/browser/ui/views/frame:frame_impl",
+      "//crux/browser/ui/views/location_bar",
+      "//crux/browser/ui/views/page_action",
+      "//crux/browser/ui/views/tabs/accent_color",
+      "//crux/browser/ui/views/workspaces",
+      "//crux/browser/ui/window_closing_confirm",
     ]
 
     if (enable_crux_vpn) {
@@ -911,9 +915,9 @@ source_set("ui") {
     ]
 
     deps += [
-      "//crux/components/tor/buildflags",
       "//chrome/browser/ui/views/profiles:incognito_menu_view",
       "//chrome/browser/ui/views/profiles:profile_menu_view",
+      "//crux/components/tor/buildflags",
     ]
 
     if (enable_tor) {
@@ -964,9 +968,9 @@ source_set("ui") {
     }
 
     deps += [
-      "//crux/browser/infobars",
       "//chrome/browser/infobars",
       "//chrome/browser/obsolete_system",
+      "//crux/browser/infobars",
     ]
   }
 
@@ -981,8 +985,49 @@ source_set("ui") {
 
     # //chrome/browser/ui depends on //crux/browser/ui, add this target here
     # to pull in dependencies needed for the overwrite codes in chromium_src.
+    "//chrome/app:command_ids",
+    "//chrome/app/vector_icons",
+    "//chrome/browser:browser_process",
+    "//chrome/browser/bitmap_fetcher",
+    "//chrome/browser/media/router:media_router_feature",
+    "//chrome/browser/profiles:profile",
+    "//chrome/browser/search_engines",
+    "//chrome/browser/ui/color:color_headers",
+    "//chrome/browser/ui/color:mixers",
+    "//chrome/browser/ui/search_engines",
+    "//chrome/browser/ui/webui",
+    "//chrome/common",
+    "//components/bookmarks/common",
+    "//components/content_settings/browser",
+    "//components/country_codes",
+    "//components/favicon/content",
+    "//components/favicon/core",
+    "//components/gcm_driver:gcm_buildflags",
+    "//components/image_fetcher/core",
+    "//components/infobars/content",
+    "//components/language/core/browser",
+    "//components/omnibox/browser:vector_icons",
+    "//components/optimization_guide/core:features",
+    "//components/optimization_guide/optimization_guide_internals/webui:url_constants",
+    "//components/prefs",
+    "//components/os_crypt/async/browser",
+    "//components/os_crypt/async/common",
+    "//crux/browser/autofill:personal_details",
+    "//components/qr_code_generator:bitmap_generator",
+    "//components/resources:components_resources_grit",
+    "//components/search_engines",
+    "//components/strings:components_strings",
+    "//components/tab_groups",
+    "//components/update_client",
+    "//components/user_prefs",
+    "//components/webui/flags",
+    "//content/public/browser",
+    "//content/public/common",
     "//crux/chromium_src/chrome/browser/ui",
     "//crux/common",
+    "//crux/components/constants",
+    "//crux/components/containers/buildflags",
+    "//crux/components/cosmetic_filters/resources/data:generated_resources",
     "//crux/components/crux_adaptive_captcha",
     "//crux/components/crux_adblock_ui:generated_resources",
     "//crux/components/crux_adblock_ui/adblock_internals:generated_resources",
@@ -999,9 +1044,6 @@ source_set("ui") {
     "//crux/components/crux_sync:time_limited_codes",
     "//crux/components/crux_talk/buildflags",
     "//crux/components/crux_vpn/common/buildflags",
-    "//crux/components/constants",
-    "//crux/components/containers/buildflags",
-    "//crux/components/cosmetic_filters/resources/data:generated_resources",
     "//crux/components/de_amp/common",
     "//crux/components/debounce/core/browser",
     "//crux/components/debounce/core/common",
@@ -1028,41 +1070,6 @@ source_set("ui") {
     "//crux/components/vector_icons",
     "//crux/components/web_discovery/buildflags",
     "//crux/components/webui",
-    "//chrome/app:command_ids",
-    "//chrome/app/vector_icons",
-    "//chrome/browser:browser_process",
-    "//chrome/browser/bitmap_fetcher",
-    "//chrome/browser/media/router:media_router_feature",
-    "//chrome/browser/profiles:profile",
-    "//chrome/browser/search_engines",
-    "//chrome/browser/ui/color:color_headers",
-    "//chrome/browser/ui/color:mixers",
-    "//chrome/browser/ui/search_engines",
-    "//chrome/browser/ui/webui",
-    "//chrome/common",
-    "//components/bookmarks/common",
-    "//components/content_settings/browser",
-    "//components/country_codes",
-    "//components/favicon/content",
-    "//components/favicon/core",
-    "//components/gcm_driver:gcm_buildflags",
-    "//components/image_fetcher/core",
-    "//components/infobars/content",
-    "//components/language/core/browser",
-    "//components/omnibox/browser:vector_icons",
-    "//components/optimization_guide/core:features",
-    "//components/optimization_guide/optimization_guide_internals/webui:url_constants",
-    "//components/prefs",
-    "//components/qr_code_generator:bitmap_generator",
-    "//components/resources:components_resources_grit",
-    "//components/search_engines",
-    "//components/strings:components_strings",
-    "//components/tab_groups",
-    "//components/update_client",
-    "//components/user_prefs",
-    "//components/webui/flags",
-    "//content/public/browser",
-    "//content/public/common",
     "//mojo/public/cpp/bindings",
     "//services/network/public/cpp",
     "//services/resource_coordinator/public/cpp/memory_instrumentation:browser",
@@ -1131,12 +1138,12 @@ source_set("ui") {
       "views/page_action/crux_news_page_action_controller.h",
     ]
     deps += [
-      "//crux/browser/ui/views/side_panel/crux_news",
-      "//crux/components/crux_news/browser",
       "//chrome/browser/ui/actions",
       "//chrome/browser/ui/page_action",
       "//chrome/browser/ui/views/frame:toolbar_button_provider",
       "//components/tabs:public",
+      "//crux/browser/ui/views/side_panel/crux_news",
+      "//crux/components/crux_news/browser",
       "//ui/actions",
       "//ui/base/metadata",
     ]
@@ -1259,15 +1266,15 @@ source_set("ui") {
 
   if (toolkit_views) {
     deps += [
-      "//crux/browser/ui/sidebar",
-      "//crux/browser/ui/views/side_panel",
-      "//crux/browser/ui/views/sidebar",
-      "//crux/components/sidebar/browser",
       "//chrome/app:generated_resources",
       "//chrome/browser/ui:browser_window_header",
       "//chrome/browser/ui:singleton_tabs",
       "//chrome/browser/ui/views",
       "//components/favicon_base",
+      "//crux/browser/ui/sidebar",
+      "//crux/browser/ui/views/side_panel",
+      "//crux/browser/ui/views/sidebar",
+      "//crux/components/sidebar/browser",
     ]
 
     sources += [
@@ -1295,9 +1302,15 @@ source_set("ui") {
 
   if (!is_android) {
     deps += [
+      "//chrome/app:branded_strings",
+      "//chrome/browser/ui/tabs:tab_enums",
+      "//chrome/browser/ui/webui/top_chrome",
+      "//components/input",
+      "//components/sync_device_info",
       "//crux/app:crux_generated_resources_grit",
       "//crux/browser/resources/settings:resources",
       "//crux/common/importer",
+      "//crux/components/commands/common",
       "//crux/components/crux_new_tab_ui:generated_resources",
       "//crux/components/crux_new_tab_ui:mojom",
       "//crux/components/crux_private_new_tab_ui/common",
@@ -1309,13 +1322,7 @@ source_set("ui") {
       "//crux/components/crux_sync:sync_service_impl_helper",
       "//crux/components/crux_welcome/common",
       "//crux/components/crux_welcome_ui:generated_resources",
-      "//crux/components/commands/common",
       "//crux/components/version_info",
-      "//chrome/app:branded_strings",
-      "//chrome/browser/ui/tabs:tab_enums",
-      "//chrome/browser/ui/webui/top_chrome",
-      "//components/input",
-      "//components/sync_device_info",
       "//mojo/public/cpp/bindings",
       "//third_party/blink/public/common",
       "//ui/color",
@@ -1344,11 +1351,11 @@ source_set("ui") {
     ]
 
     deps += [
-      "//crux/browser/ui/views/crux_actions",
       "//chrome/browser/ui/views:layout_provider",
       "//chrome/browser/ui/views/profiles:avatar_toolbar_button",
       "//chrome/browser/ui/views/tabs:new_tab_button",
       "//chrome/browser/ui/views/tabs:tab_strip_button",
+      "//crux/browser/ui/views/crux_actions",
     ]
 
     if (enable_crux_rewards) {
@@ -1366,8 +1373,8 @@ source_set("ui") {
       ]
 
       deps += [
-        "//crux/browser/extensions:component_loader",
         "//chrome/browser:flags",
+        "//crux/browser/extensions:component_loader",
         "//extensions/browser:webstore_installer",
         "//third_party/widevine/cdm:buildflags",
       ]
@@ -1388,14 +1395,14 @@ source_set("ui") {
 
     deps += [
       # "//crux/browser/extensions",
+      "//chrome/browser/extensions",
+      "//chrome/browser/ui/exclusive_access",
+      "//components/sessions",
       "//crux/components/crux_extension:generated_resources",
       "//crux/components/crux_extension:static_resources",
       "//crux/components/crux_origin/buildflags",
       "//crux/components/resources:static_resources",
       "//crux/components/resources:strings_grit",
-      "//chrome/browser/extensions",
-      "//chrome/browser/ui/exclusive_access",
-      "//components/sessions",
       "//extensions/browser",
       "//extensions/common:common_constants",
       "//ui/base/dragdrop:types",
@@ -1452,11 +1459,11 @@ source_set("ui") {
       "commands/default_accelerators.h",
     ]
     deps += [
+      "//components/permissions",
+      "//components/pref_registry",
       "//crux/components/commands/browser",
       "//crux/components/constants",
       "//crux/components/resources:strings_grit",
-      "//components/permissions",
-      "//components/pref_registry",
       "//mojo/public/cpp/bindings",
     ]
 
@@ -1515,9 +1522,6 @@ source_set("ui") {
       "webui/playlist_ui.h",
     ]
     deps += [
-      "//crux/browser/ui/tabs:tabs_public",
-      "//crux/components/playlist/content/browser",
-      "//crux/components/playlist/content/browser/resources:generated_resources",
       "//chrome/browser/picture_in_picture",
       "//chrome/browser/ui:singleton_tabs",
       "//chrome/browser/ui/actions",
@@ -1526,13 +1530,16 @@ source_set("ui") {
       "//chrome/browser/ui/views/frame:toolbar_button_provider",
       "//components/tabs:public",
       "//components/user_prefs",
+      "//crux/browser/ui/tabs:tabs_public",
+      "//crux/components/playlist/content/browser",
+      "//crux/components/playlist/content/browser/resources:generated_resources",
     ]
   }
 
   if (toolkit_views) {
     deps += [
-      "//crux/browser/ui/screenshot",
       "//components/constrained_window",
+      "//crux/browser/ui/screenshot",
       "//ui/events",
       "//ui/views",
     ]
@@ -1593,14 +1600,30 @@ source_set("crux_tab_prefs") {
     "tabs/crux_tab_prefs.h",
   ]
   deps = [
-    "//crux/browser/ui/tabs:tabs_public",
-    "//crux/components/constants",
     "//chrome/common:constants",
     "//components/prefs",
+    "//crux/browser/ui/tabs:tabs_public",
+    "//crux/components/constants",
   ]
 
   if (!is_android) {
     deps += [ "//chrome/browser/ui/tabs:features" ]
+  }
+}
+
+if (!is_android) {
+  source_set("crux_tab_mode") {
+    sources = [
+      "tabs/crux_tab_mode.cc",
+      "tabs/crux_tab_mode.h",
+    ]
+    public_deps = [ ":crux_tab_prefs" ]
+    deps = [
+      "//chrome/browser/ui/tabs:features",
+      "//chrome/common:constants",
+      "//components/prefs",
+      "//crux/browser/ui/focus_mode",
+    ]
   }
 }
 
@@ -1620,9 +1643,6 @@ source_set("unit_tests") {
       ":ui",
       ":ui_features",
       "//base/test:test_support",
-      "//crux/browser/ui/tabs:tabs_public",
-      "//crux/components/constants",
-      "//crux/components/l10n/common:test_support",
       "//chrome/browser/ui:layout_constants",
       "//chrome/browser/ui/tabs:features",
       "//chrome/common:constants",
@@ -1630,6 +1650,9 @@ source_set("unit_tests") {
       "//components/policy/core/common",
       "//components/policy/core/common:common_constants",
       "//components/prefs:test_support",
+      "//crux/browser/ui/tabs:tabs_public",
+      "//crux/components/constants",
+      "//crux/components/l10n/common:test_support",
       "//testing/gmock",
       "//testing/gtest",
       "//ui/base:test_support",
@@ -1640,16 +1663,16 @@ source_set("unit_tests") {
       sources += [ "views/toolbar/crux_vpn_button_unittest.cc" ]
       deps += [
         "//base",
-        "//crux/app/vector_icons",
-        "//crux/browser/crux_vpn",
-        "//crux/components/crux_vpn/browser",
-        "//crux/components/skus/browser",
         "//chrome/browser/prefs",
         "//chrome/browser/themes",
         "//chrome/browser/ui/views:layout_provider",
         "//chrome/test:test_support",
         "//chrome/test/base:test_browser_window",
         "//chrome/test/base:testing_browser_process",
+        "//crux/app/vector_icons",
+        "//crux/browser/crux_vpn",
+        "//crux/components/crux_vpn/browser",
+        "//crux/components/skus/browser",
         "//skia",
         "//third_party/abseil-cpp:absl",
       ]
@@ -1678,11 +1701,6 @@ source_set("browser_tests") {
     deps = [
       ":crux_tab_prefs",
       ":ui",
-      "//crux/app:command_ids",
-      "//crux/browser/ui/sidebar",
-      "//crux/browser/ui/window_closing_confirm",
-      "//crux/components/constants",
-      "//crux/components/sidebar/browser",
       "//chrome/browser",
       "//chrome/browser/devtools:test_support",
       "//chrome/browser/first_run:test_support",
@@ -1703,6 +1721,11 @@ source_set("browser_tests") {
       "//components/optimization_guide/optimization_guide_internals/webui:url_constants",
       "//components/prefs",
       "//content/test:test_support",
+      "//crux/app:command_ids",
+      "//crux/browser/ui/sidebar",
+      "//crux/browser/ui/window_closing_confirm",
+      "//crux/components/constants",
+      "//crux/components/sidebar/browser",
       "//ui/actions",
     ]
 
@@ -1715,11 +1738,11 @@ source_set("browser_tests") {
       sources += [ "views/side_panel/playlist/playlist_side_panel_coordinator_browsertest.cc" ]
 
       deps += [
-        "//crux/browser/ui/sidebar",
-        "//crux/components/playlist/core/common",
         "//chrome/browser/ui/browser_window",
         "//chrome/browser/ui/views/frame:browser_view_header",
         "//chrome/browser/web_applications:web_applications_test_support",
+        "//crux/browser/ui/sidebar",
+        "//crux/components/playlist/core/common",
       ]
     }
 
@@ -1727,12 +1750,12 @@ source_set("browser_tests") {
       sources += [ "views/side_panel/wallet/wallet_side_panel_browsertest.cc" ]
 
       deps += [
-        "//crux/browser/ui/sidebar",
-        "//crux/components/crux_wallet/browser:utils",
-        "//crux/components/crux_wallet/common",
         "//chrome/browser/ui/side_panel",
         "//chrome/browser/ui/side_panel:side_panel_views_dependent",
         "//components/tabs:public",
+        "//crux/browser/ui/sidebar",
+        "//crux/components/crux_wallet/browser:utils",
+        "//crux/components/crux_wallet/common",
       ]
     }
 

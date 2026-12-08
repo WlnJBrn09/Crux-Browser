@@ -6,9 +6,10 @@
 import { mangle } from 'lit_mangler'
 
 // Removes rows Crux either doesn't want, or already shows elsewhere (its own
-// toolbar settings, side panel section, or the Tabs settings page), and
-// appends <settings-crux-appearance-toolbar>, which holds the settings that
-// used to live inline here (e.g. "Use wide address bar").
+// toolbar and tab settings), puts <settings-crux-appearance-tabs> (Tab layout
+// and the tab options) first, and appends <settings-crux-appearance-toolbar>,
+// which holds the settings that used to live inline here (e.g. "Use wide
+// address bar").
 mangle((root) => {
   const removeElementWithId = (id: string) => {
     const elem = root.getElementById(id)
@@ -17,6 +18,10 @@ mangle((root) => {
     }
     elem.remove()
   }
+
+  // Crux follows the desktop's theme, so there are no browser themes to pick
+  // (web store themes, GTK, Qt or the default).
+  removeElementWithId('themeRow')
 
   // Home button toggle & its options are shown in
   // <settings-crux-appearance-toolbar> instead. The two `div.hr` separators
@@ -104,6 +109,9 @@ mangle((root) => {
     throw new Error(
       `[Settings] Appearance page: couldn't find settings-section`)
   }
+  section.insertAdjacentHTML(
+    'afterbegin',
+    '<settings-crux-appearance-tabs></settings-crux-appearance-tabs>')
   section.insertAdjacentHTML(
     'beforeend',
     '<settings-crux-appearance-toolbar></settings-crux-appearance-toolbar>')

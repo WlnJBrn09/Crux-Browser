@@ -19,4 +19,8 @@ bool WaylandToplevelExtension::CruxPointerButton(int button, bool pressed) {
   return false;
 }
 
+bool WaylandToplevelExtension::CruxWakePointer() {
+  return false;
+}
+
 }  // namespace ui

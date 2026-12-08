@@ -97,15 +97,12 @@ BASE_FEATURE(kBlockAllCookiesToggle,
 #else
              base::FEATURE_DISABLED_BY_DEFAULT);
 #endif
-// when enabled, allow to select and block HTML elements
-BASE_FEATURE(kCruxShieldsElementPicker, base::FEATURE_ENABLED_BY_DEFAULT);
+// when enabled, allow to select and block HTML elements. Off in Crux, which
+// has no Shields UI.
+BASE_FEATURE(kCruxShieldsElementPicker, base::FEATURE_DISABLED_BY_DEFAULT);
 
-BASE_FEATURE(kAdblockOnlyMode,
-#if BUILDFLAG(IS_IOS) || BUILDFLAG(IS_ANDROID)
-             base::FEATURE_DISABLED_BY_DEFAULT);
-#else
-             base::FEATURE_ENABLED_BY_DEFAULT);
-#endif  // BUILDFLAG(IS_IOS) || BUILDFLAG(IS_ANDROID)
+// Off in Crux: Shields settings are fixed, with full protections.
+BASE_FEATURE(kAdblockOnlyMode, base::FEATURE_DISABLED_BY_DEFAULT);
 
 // Enables extra TRACE_EVENTs in content filter js. The feature is
 // primary designed for local debugging.

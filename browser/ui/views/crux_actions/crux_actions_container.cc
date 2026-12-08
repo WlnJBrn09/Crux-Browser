@@ -10,10 +10,7 @@
 
 #include "base/feature_list.h"
 #include "base/functional/bind.h"
-#include "crux/browser/ui/page_info/features.h"
-#include "crux/browser/ui/views/crux_actions/crux_shields_action_view.h"
 #include "crux/browser/ui/views/rounded_separator.h"
-#include "crux/browser/ui/webui/crux_shields/shields_panel_ui.h"
 #include "crux/components/crux_rewards/core/buildflags/buildflags.h"
 #include "crux/components/constants/pref_names.h"
 #include "crux/ui/color/nala/nala_color_id.h"
@@ -22,6 +19,7 @@
 #include "chrome/browser/ui/layout_constants.h"
 #include "components/prefs/pref_service.h"
 #include "ui/base/metadata/metadata_impl_macros.h"
+#include "ui/views/border.h"
 #include "ui/views/layout/box_layout.h"
 #include "ui/views/view.h"
 
@@ -69,7 +67,6 @@ void CruxActionsContainer::Init() {
 #if BUILDFLAG(ENABLE_CRUX_REWARDS)
   AddActionViewForRewards();
 #endif
-  AddActionViewForShields();
   AddChildViewAt(crux_button_separator, 0);
 
 #if BUILDFLAG(ENABLE_CRUX_REWARDS)
@@ -101,21 +98,6 @@ bool CruxActionsContainer::ShouldShowCruxRewardsAction() const {
 }
 #endif
 
-void CruxActionsContainer::AddActionViewForShields() {
-  // Do not create the shields button if the shields UI is displayed in the Page
-  // Info bubble.
-  if (page_info::features::IsShowCruxShieldsInPageInfoEnabled()) {
-    return;
-  }
-  shields_action_btn_ = AddChildViewAt(
-      std::make_unique<CruxShieldsActionView>(
-          browser_window_interface_,
-          base::BindRepeating(&WebUIBubbleManager::Create<ShieldsPanelUI>)),
-      0);
-  shields_action_btn_->SetPreferredSize(GetActionSize());
-  shields_action_btn_->Init();
-}
-
 #if BUILDFLAG(ENABLE_CRUX_REWARDS)
 void CruxActionsContainer::AddActionViewForRewards() {
   auto button =
@@ -128,10 +110,6 @@ void CruxActionsContainer::AddActionViewForRewards() {
 #endif
 
 void CruxActionsContainer::Update() {
-  if (shields_action_btn_) {
-    shields_action_btn_->Update();
-  }
-
 #if BUILDFLAG(ENABLE_CRUX_REWARDS)
   if (rewards_action_btn_) {
     rewards_action_btn_->Update();
@@ -144,10 +122,6 @@ void CruxActionsContainer::Update() {
 
 void CruxActionsContainer::UpdateVisibility() {
   bool can_show = false;
-
-  if (shields_action_btn_) {
-    can_show = shields_action_btn_->GetVisible();
-  }
 
 #if BUILDFLAG(ENABLE_CRUX_REWARDS)
   if (rewards_action_btn_) {

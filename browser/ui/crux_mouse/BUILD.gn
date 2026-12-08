@@ -15,6 +15,14 @@ source_set("prefs") {
   ]
 }
 
+source_set("suspend") {
+  sources = [
+    "crux_mouse_suspend.cc",
+    "crux_mouse_suspend.h",
+  ]
+  deps = [ "//base" ]
+}
+
 if (is_linux) {
   source_set("crux_mouse") {
     sources = [
@@ -23,6 +31,7 @@ if (is_linux) {
     ]
     public_deps = [
       ":prefs",
+      ":suspend",
       "//base",
       "//ui/events",
     ]

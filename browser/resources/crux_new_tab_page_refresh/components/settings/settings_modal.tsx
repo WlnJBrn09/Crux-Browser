@@ -67,6 +67,9 @@ export function SettingsModal(props: Props) {
         return searchFeatureEnabled
       case 'news':
         return newsFeatureEnabled
+      case 'top-sites':
+        // Crux's new tab page has no suggested sites.
+        return false
       default:
         return true
     }

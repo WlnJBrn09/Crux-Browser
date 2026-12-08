@@ -7,10 +7,6 @@
 
 #include "chrome/browser/ui/webui/side_panel/customize_chrome/customize_chrome_ui.h"
 
-#if defined(TOOLKIT_VIEWS)
-#include "crux/browser/ui/darker_theme/pref_names.h"
-#endif  // defined(TOOLKIT_VIEWS)
-
 #define CustomizeChromePageHandler CustomizeChromePageHandler_Chromium
 
 #include <chrome/browser/ui/webui/side_panel/customize_chrome/customize_chrome_page_handler.cc>
@@ -30,15 +26,7 @@ CustomizeChromePageHandler::CustomizeChromePageHandler(
                                           ntp_custom_background_service,
                                           web_contents,
                                           module_id_details,
-                                          open_url_callback) {
-#if defined(TOOLKIT_VIEWS)
-  pref_change_registrar_.Add(
-      darker_theme::prefs::kCruxDarkerMode,
-      base::BindRepeating(
-          &CustomizeChromePageHandler::NotifyUseDarkerThemeChanged,
-          base::Unretained(this)));
-#endif  // defined(TOOLKIT_VIEWS)
-}
+                                          open_url_callback) {}
 
 CustomizeChromePageHandler::~CustomizeChromePageHandler() = default;
 
@@ -50,28 +38,10 @@ void CustomizeChromePageHandler::ClosePanel() {
   close_panel.Run();
 }
 
+// Crux has no darker theme; the mojo interface keeps the calls.
 void CustomizeChromePageHandler::GetUseDarkerTheme(
     GetUseDarkerThemeCallback callback) {
-#if defined(TOOLKIT_VIEWS)
-  const bool use_darker_theme =
-      profile_->GetPrefs()->GetBoolean(darker_theme::prefs::kCruxDarkerMode);
-  std::move(callback).Run(use_darker_theme);
-#else
   std::move(callback).Run(false);
-#endif  // defined(TOOLKIT_VIEWS)
 }
 
-void CustomizeChromePageHandler::SetUseDarkerTheme(bool use_darker_theme) {
-#if defined(TOOLKIT_VIEWS)
-  profile_->GetPrefs()->SetBoolean(darker_theme::prefs::kCruxDarkerMode,
-                                   use_darker_theme);
-#endif  // defined(TOOLKIT_VIEWS)
-}
-
-#if defined(TOOLKIT_VIEWS)
-void CustomizeChromePageHandler::NotifyUseDarkerThemeChanged() {
-  const bool use_darker_theme =
-      profile_->GetPrefs()->GetBoolean(darker_theme::prefs::kCruxDarkerMode);
-  page_->OnUseDarkerThemeChanged(use_darker_theme);
-}
-#endif  // defined(TOOLKIT_VIEWS)
+void CustomizeChromePageHandler::SetUseDarkerTheme(bool use_darker_theme) {}

@@ -6,25 +6,33 @@
 #include "crux/browser/ui/views/bookmarks/bookmark_bar_instructions_view.h"
 
 #include <algorithm>
+#include <memory>
 
-#include "crux/browser/ui/crux_view_ids.h"
-#include "crux/browser/ui/color/crux_color_id.h"
-#include "crux/browser/ui/color/color_palette.h"
-#include "crux/grit/crux_generated_resources.h"
+#include "base/functional/bind.h"
 #include "chrome/browser/defaults.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/themes/theme_properties.h"
 #include "chrome/browser/ui/browser_window/public/browser_window_interface.h"
 #include "chrome/browser/ui/chrome_pages.h"
 #include "chrome/browser/ui/color/chrome_color_id.h"
+#include "components/prefs/pref_service.h"
+#include "crux/browser/ui/color/color_palette.h"
+#include "crux/browser/ui/color/crux_color_id.h"
+#include "crux/browser/ui/crux_view_ids.h"
+#include "crux/components/constants/pref_names.h"
+#include "crux/components/vector_icons/vector_icons.h"
+#include "crux/grit/crux_generated_resources.h"
 #include "ui/accessibility/ax_node_data.h"
 #include "ui/base/l10n/l10n_util.h"
 #include "ui/base/metadata/metadata_impl_macros.h"
+#include "ui/base/models/image_model.h"
 #include "ui/color/color_id.h"
 #include "ui/color/color_provider.h"
 #include "ui/events/event.h"
 #include "ui/gfx/color_utils.h"
 #include "ui/native_theme/native_theme.h"
+#include "ui/strings/grit/ui_strings.h"
+#include "ui/views/controls/button/image_button.h"
 #include "ui/views/controls/label.h"
 #include "ui/views/controls/link.h"
 
@@ -66,7 +74,21 @@ BookmarkBarInstructionsView::BookmarkBarInstructionsView(
     import_link_->SetHorizontalAlignment(gfx::ALIGN_LEFT);
     AddChildView(import_link_.get());
   }
+
+  dismiss_button_ =
+      AddChildView(std::make_unique<views::ImageButton>(base::BindRepeating(
+          &BookmarkBarInstructionsView::Dismiss, base::Unretained(this))));
+  dismiss_button_->SetTooltipText(l10n_util::GetStringUTF16(IDS_APP_CLOSE));
+  dismiss_button_->SetPreferredSize(gfx::Size(24, 24));
+  pref_change_registrar_.Init(browser_->GetProfile()->GetPrefs());
+  pref_change_registrar_.Add(
+      kShowBookmarkBarInstructions,
+      base::BindRepeating(
+          &BookmarkBarInstructionsView::OnInstructionsPreferenceChanged,
+          base::Unretained(this)));
 }
+
+BookmarkBarInstructionsView::~BookmarkBarInstructionsView() = default;
 
 gfx::Size BookmarkBarInstructionsView::CalculatePreferredSize(
     const views::SizeBounds& available_size) const {
@@ -82,14 +104,21 @@ gfx::Size BookmarkBarInstructionsView::CalculatePreferredSize(
 }
 
 void BookmarkBarInstructionsView::Layout(PassKey) {
-  int remaining_width = width();
+  const int close_width =
+      std::min(width(), dismiss_button_->GetPreferredSize().width());
+  const int text_width = std::max(0, width() - close_width - GetViewPadding());
+  dismiss_button_->SetBounds(width() - close_width, 0, close_width, height());
+  int remaining_width = text_width;
   int x = 0;
   for (views::View* view : children()) {
+    if (view == dismiss_button_) {
+      continue;
+    }
     gfx::Size pref = view->GetPreferredSize();
     int view_width = std::min(remaining_width, pref.width());
     view->SetBounds(x, 0, view_width, height());
     x += view_width + GetViewPadding();
-    remaining_width = std::max(0, width() - x);
+    remaining_width = std::max(0, text_width - x);
   }
 }
 
@@ -102,6 +131,18 @@ void BookmarkBarInstructionsView::LinkClicked() {
   chrome::ShowImportDialog(browser_);
 }
 
+void BookmarkBarInstructionsView::Dismiss() {
+  browser_->GetProfile()->GetPrefs()->SetBoolean(kShowBookmarkBarInstructions,
+                                                 false);
+}
+
+void BookmarkBarInstructionsView::OnInstructionsPreferenceChanged() {
+  if (!browser_->GetProfile()->GetPrefs()->GetBoolean(
+          kShowBookmarkBarInstructions)) {
+    SetVisible(false);
+  }
+}
+
 void BookmarkBarInstructionsView::ShowContextMenuForViewImpl(
     views::View* source,
     const gfx::Point& point,
@@ -111,8 +152,9 @@ void BookmarkBarInstructionsView::ShowContextMenuForViewImpl(
 }
 
 SkColor BookmarkBarInstructionsView::GetInstructionsTextColor() {
-  if (const ui::ColorProvider* color_provider = GetColorProvider())
+  if (const ui::ColorProvider* color_provider = GetColorProvider()) {
     return color_provider->GetColor(kColorBookmarkBarInstructionsText);
+  }
 
   return gfx::kPlaceholderColor;
 }
@@ -121,6 +163,10 @@ void BookmarkBarInstructionsView::UpdateColors() {
   instructions_->SetEnabledColor(GetInstructionsTextColor());
 
   const ui::ColorProvider* cp = GetColorProvider();
+  dismiss_button_->SetImageModel(
+      views::Button::STATE_NORMAL,
+      ui::ImageModel::FromVectorIcon(kLeoCloseIcon,
+                                     kColorBookmarkBarInstructionsText, 16));
   if (cp && import_link_) {
     import_link_->SetEnabledColor(
         cp->GetColor(kColorBookmarkBarInstructionsLink));

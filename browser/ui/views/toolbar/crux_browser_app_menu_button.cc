@@ -5,12 +5,9 @@
 
 #include "crux/browser/ui/views/toolbar/crux_browser_app_menu_button.h"
 
+#include <memory>
+
 #include "base/check_deref.h"
-#include "crux/browser/ui/color/crux_color_id.h"
-#include "crux/browser/ui/page_info/features.h"
-#include "crux/browser/ui/toolbars_small_icons.h"
-#include "crux/common/pref_names.h"
-#include "crux/components/vector_icons/vector_icons.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/ui/browser_window/public/browser_window_interface.h"
 #include "chrome/browser/ui/color/chrome_color_id.h"
@@ -18,6 +15,12 @@
 #include "chrome/browser/ui/toolbar/app_menu_icon_controller.h"
 #include "chrome/browser/ui/views/toolbar/toolbar_view.h"
 #include "components/prefs/pref_service.h"
+#include "crux/browser/ui/color/crux_color_id.h"
+#include "crux/browser/ui/page_info/features.h"
+#include "crux/browser/ui/toolbar/crux_app_menu_model.h"
+#include "crux/browser/ui/toolbars_small_icons.h"
+#include "crux/common/pref_names.h"
+#include "crux/components/vector_icons/vector_icons.h"
 #include "ui/base/metadata/metadata_impl_macros.h"
 #include "ui/base/models/image_model.h"
 #include "ui/color/color_provider.h"
@@ -59,8 +62,20 @@ CruxBrowserAppMenuButton::CruxBrowserAppMenuButton(ToolbarView* toolbar_view)
 
 CruxBrowserAppMenuButton::~CruxBrowserAppMenuButton() = default;
 
-std::optional<SkColor> CruxBrowserAppMenuButton::GetHighlightTextColor()
-    const {
+void CruxBrowserAppMenuButton::ShowMenuWithFlags(int run_types) {
+  if (IsMenuShowing()) {
+    return;
+  }
+  // The action-based upstream menu does not use CruxAppMenuModel.
+  auto* browser = toolbar_view_->browser();
+  RunMenu(
+      std::make_unique<CruxAppMenuModel>(
+          &*toolbar_view_, browser, toolbar_view_->app_menu_icon_controller(),
+          CruxAppMenuModel::GetAlertItemForRunningTutorial(browser)),
+      browser, run_types);
+}
+
+std::optional<SkColor> CruxBrowserAppMenuButton::GetHighlightTextColor() const {
   return std::nullopt;
 }
 
@@ -131,7 +146,7 @@ void CruxBrowserAppMenuButton::UpdateIcon() {
 
   auto* prefs = toolbar_view_->browser()->GetProfile()->GetPrefs();
   auto& icon = prefs->GetBoolean(kCruxSubtleAppMenuLogo) ? kAppMenuOutlineIcon
-                                                          : kAppMenuColorIcon;
+                                                         : kAppMenuColorIcon;
   for (auto state : kButtonStates) {
     SetImageModel(
         state, ui::ImageModel::FromVectorIcon(icon, GetForegroundColor(state),

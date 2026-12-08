@@ -22,6 +22,29 @@
   </message>
 
   <!-- Settings / Get started -->
+  <message name="IDS_CRUX_APP_MENU_GUEST" desc="Main menu command to open a guest browser profile">Open Guest Profile</message>
+  <message name="IDS_CRUX_APP_MENU_MANAGE_PROFILES" desc="Main menu command to manage or create local browser profiles">Manage Profiles</message>
+  <message name="IDS_CRUX_APP_MENU_PRIVATE_TAB" desc="Main menu command to open a tab in a private browser window">New Private Tab</message>
+  <message name="IDS_CRUX_APP_MENU_TAB_LAYOUT" desc="Main menu command to choose a tab layout">Tab Layout</message>
+  <message name="IDS_CRUX_APP_MENU_AUTOFILL" desc="Main menu submenu for locally saved personal details and passwords">Autofill</message>
+  <message name="IDS_CRUX_APP_MENU_BOOKMARKS" desc="Main menu submenu for bookmarks">Bookmarks</message>
+  <message name="IDS_CRUX_PERSONAL_DETAILS" desc="Menu item and dialog title for editing locally encrypted autofill contact details">Personal details</message>
+  <message name="IDS_CRUX_FILL_PERSONAL_DETAILS" desc="Menu command to fill the current form using locally saved contact details">Fill personal details</message>
+  <message name="IDS_CRUX_ACCOUNTS_AND_PASSWORDS" desc="Autofill submenu command to open the local password manager">Account names and passwords</message>
+  <message name="IDS_CRUX_DETAILS_LOCAL_NOTE" desc="Explanation in the personal details dialog of encryption, multiple contacts and user-initiated filling">Saved only on this device, encrypted with your system keyring. Separate phone numbers and emails with semicolons. Use Autofill → Fill personal details to fill empty fields in the current form.</message>
+  <message name="IDS_CRUX_DETAILS_LOCKED" desc="Personal details dialog message when the system encryption key or saved record cannot be opened">Your saved details could not be unlocked. Unlock your system keyring and try again. Existing data has not been changed.</message>
+  <message name="IDS_CRUX_DETAILS_SAVE_ERROR" desc="Validation or encryption failure displayed when personal details could not be saved">Could not save. Use a valid date in YYYY-MM-DD format and keep each field under 4,096 characters. Your system keyring must be unlocked.</message>
+  <message name="IDS_CRUX_DETAILS_NAME" desc="Personal details field label for the user's full name">Full name</message>
+  <message name="IDS_CRUX_DETAILS_DOB" desc="Personal details field label for an ISO date of birth">Date of birth (YYYY-MM-DD)</message>
+  <message name="IDS_CRUX_DETAILS_ADDRESS1" desc="Personal details field label for a street address">Street address</message>
+  <message name="IDS_CRUX_DETAILS_ADDRESS2" desc="Personal details field label for the second address line">Apartment, suite, or unit</message>
+  <message name="IDS_CRUX_DETAILS_CITY" desc="Personal details field label for a city or town">City or town</message>
+  <message name="IDS_CRUX_DETAILS_REGION" desc="Personal details field label for a state or province">State or province</message>
+  <message name="IDS_CRUX_DETAILS_POSTAL" desc="Personal details field label for a postal code">Postal code</message>
+  <message name="IDS_CRUX_DETAILS_COUNTRY" desc="Personal details field label for a country">Country</message>
+  <message name="IDS_CRUX_DETAILS_PHONES" desc="Personal details field label for one or more telephone numbers">Phone number(s)</message>
+  <message name="IDS_CRUX_DETAILS_EMAILS" desc="Personal details field label for one or more email addresses">Email address(es)</message>
+  <message name="IDS_CRUX_DETAILS_DELETE" desc="Button in the personal details editor to delete the locally encrypted record">Delete saved details</message>
   <message name="IDS_SETTINGS_CRUX_START_PAGE_TITLE" desc="The title of the settings section, and its menu item, that holds the default browser, what opens at startup and the new tab page settings">
     Startup
   </message>
@@ -240,25 +263,28 @@
     </message>
   </if>
   <message name="IDS_SETTINGS_APPEARANCE_SETTINGS_CRUX_TAB_MODE" desc="The label for selecting the Crux browser tab layout mode">
-    Tab mode
+    Tab layout
   </message>
   <message name="IDS_SETTINGS_APPEARANCE_SETTINGS_CRUX_TAB_MODE_DESC" desc="Description of available Crux browser tab layout modes">
-    Crux Vertical (default), Crux Horizontal, Safari, Classic, or Classic Vertical
+    Where tabs sit, and whether they hide until you need them. Ctrl+L switches.
   </message>
-  <message name="IDS_SETTINGS_APPEARANCE_SETTINGS_CRUX_TAB_MODE_VERTICAL" desc="Label for the Crux Vertical auto-hiding left tab strip mode">
-    Crux Vertical (auto-hide on left)
+  <message name="IDS_SETTINGS_APPEARANCE_SETTINGS_CRUX_TAB_MODE_VERTICAL" desc="Label for the tab layout with a vertical tab strip on the left that hides until the pointer reaches it">
+    Crux Vertical
   </message>
-  <message name="IDS_SETTINGS_APPEARANCE_SETTINGS_CRUX_TAB_MODE_HORIZONTAL" desc="Label for the Crux Horizontal auto-hiding top tab strip mode">
-    Crux Horizontal (auto-hide on top)
+  <message name="IDS_SETTINGS_APPEARANCE_SETTINGS_CRUX_TAB_MODE_HORIZONTAL" desc="Label for the tab layout with a horizontal tab strip and toolbar that hide until the pointer reaches the top">
+    Crux Horizontal
   </message>
-  <message name="IDS_SETTINGS_APPEARANCE_SETTINGS_CRUX_TAB_MODE_SAFARI" desc="Label for the Safari compact horizontal tab strip mode">
-    Safari (compact horizontal)
+  <message name="IDS_SETTINGS_APPEARANCE_SETTINGS_CRUX_TAB_MODE_SAFARI" desc="Label for the tab layout modelled on Safari: tabs below the toolbar, sharing the full window width">
+    Safari
   </message>
-  <message name="IDS_SETTINGS_APPEARANCE_SETTINGS_CRUX_TAB_MODE_CLASSIC" desc="Label for the Classic horizontal tab strip mode">
-    Classic (horizontal)
+  <message name="IDS_SETTINGS_APPEARANCE_SETTINGS_CRUX_TAB_MODE_CRUX_SAFARI" desc="Label for the Safari tab layout with the toolbar and tabs hidden until the pointer reaches the top">
+    Crux Safari
   </message>
-  <message name="IDS_SETTINGS_APPEARANCE_SETTINGS_CRUX_TAB_MODE_CLASSIC_VERTICAL" desc="Label for the Classic Vertical always-visible tab strip mode">
-    Classic Vertical (always visible)
+  <message name="IDS_SETTINGS_APPEARANCE_SETTINGS_CRUX_TAB_MODE_CLASSIC" desc="Label for the tab layout with an always-visible horizontal tab strip">
+    Horizontal
+  </message>
+  <message name="IDS_SETTINGS_APPEARANCE_SETTINGS_CRUX_TAB_MODE_CLASSIC_VERTICAL" desc="Label for the tab layout with an always-visible vertical tab strip">
+    Vertical
   </message>
   <message name="IDS_SETTINGS_APPEARANCE_SETTINGS_CRUX_EXTENSIONS_LABEL" desc="Label for the Settings row that opens extensions management">
     Extensions &amp; Plugins

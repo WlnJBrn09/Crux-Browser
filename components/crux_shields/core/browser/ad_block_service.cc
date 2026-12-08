@@ -463,7 +463,7 @@ void RegisterPrefsForAdBlockService(PrefRegistrySimple* registry) {
   registry->RegisterBooleanPref(prefs::kAdBlockOnlyModeEnabled, false);
   registry->RegisterBooleanPref(
       prefs::kAdBlockOnlyModeWasEnabledForSupportedLocale, false);
-  registry->RegisterBooleanPref(prefs::kFBEmbedControlType, true);
+  registry->RegisterBooleanPref(prefs::kFBEmbedControlType, false);
   registry->RegisterBooleanPref(prefs::kTwitterEmbedControlType, true);
   registry->RegisterBooleanPref(prefs::kLinkedInEmbedControlType, false);
   registry->RegisterBooleanPref(prefs::kAdBlockDebugMode, false);
@@ -479,6 +479,14 @@ void RegisterPrefsForAdBlockServiceForMigration(PrefRegistrySimple* registry) {
 void MigrateObsoletePrefsForAdBlockService(PrefService* local_state) {
   // Added 2025-07-11
   local_state->ClearPref(prefs::kAdBlockCookieListOptInShown);
+
+  // Crux has no Shields UI and fixes these at their registered defaults
+  // (social embeds: X allowed, Facebook and LinkedIn blocked).
+  for (const char* pref :
+       {prefs::kAdBlockOnlyModeEnabled, prefs::kFBEmbedControlType,
+        prefs::kTwitterEmbedControlType, prefs::kLinkedInEmbedControlType}) {
+    local_state->ClearPref(pref);
+  }
 }
 
 AdBlockDefaultResourceProvider* AdBlockService::default_resource_provider() {

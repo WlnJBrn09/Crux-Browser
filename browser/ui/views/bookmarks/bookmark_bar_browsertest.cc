@@ -5,9 +5,6 @@
 
 #include "base/run_loop.h"
 #include "base/scoped_observation.h"
-#include "crux/browser/ui/crux_view_ids.h"
-#include "crux/browser/ui/browser_commands.h"
-#include "crux/browser/ui/views/bookmarks/bookmark_bar_instructions_view.h"
 #include "chrome/app/chrome_command_ids.h"
 #include "chrome/browser/bookmarks/bookmark_model_factory.h"
 #include "chrome/browser/profiles/profile.h"
@@ -19,7 +16,13 @@
 #include "components/bookmarks/common/bookmark_pref_names.h"
 #include "components/prefs/pref_service.h"
 #include "content/public/test/browser_test.h"
+#include "crux/browser/ui/browser_commands.h"
+#include "crux/browser/ui/crux_view_ids.h"
+#include "crux/browser/ui/views/bookmarks/bookmark_bar_instructions_view.h"
+#include "crux/components/constants/pref_names.h"
+#include "ui/views/controls/button/image_button.h"
 #include "ui/views/controls/button/menu_button.h"
+#include "ui/views/test/button_test_api.h"
 #include "ui/views/view_observer.h"
 #include "url/gurl.h"
 
@@ -106,6 +109,42 @@ IN_PROC_BROWSER_TEST_F(BookmarkBarTest, InstructionsViewTest) {
   model->AddURL(model->bookmark_bar_node(), 0, u"bookmark",
                 GURL("http://example.com"));
   observer.Wait();
+  EXPECT_FALSE(GetInstructionView()->GetVisible());
+}
+
+IN_PROC_BROWSER_TEST_F(BookmarkBarTest, PRE_DismissInstructions) {
+  auto* instructions = GetInstructionView();
+  ASSERT_TRUE(instructions);
+  ASSERT_TRUE(instructions->GetVisible());
+  auto* close =
+      views::AsViewClass<views::ImageButton>(instructions->children().back());
+  ASSERT_TRUE(close);
+  views::test::ButtonTestApi(close).NotifyDefaultMouseClick();
+  EXPECT_FALSE(instructions->GetVisible());
+  EXPECT_FALSE(browser()->GetProfile()->GetPrefs()->GetBoolean(
+      kShowBookmarkBarInstructions));
+
+  auto* model =
+      BookmarkModelFactory::GetForBrowserContext(browser()->GetProfile());
+  const auto* node = model->AddURL(model->bookmark_bar_node(), 0, u"bookmark",
+                                   GURL("https://example.com"));
+  model->Remove(node, bookmarks::metrics::BookmarkEditSource::kOther,
+                FROM_HERE);
+  EXPECT_FALSE(instructions->GetVisible());
+}
+
+IN_PROC_BROWSER_TEST_F(BookmarkBarTest, DismissInstructions) {
+  EXPECT_FALSE(browser()->GetProfile()->GetPrefs()->GetBoolean(
+      kShowBookmarkBarInstructions));
+  EXPECT_TRUE(!GetInstructionView() || !GetInstructionView()->GetVisible());
+}
+
+IN_PROC_BROWSER_TEST_F(BookmarkBarTest, DismissInstructionsInOtherWindows) {
+  BookmarkBarInstructionsView other(browser());
+  other.SetVisible(true);
+  browser()->GetProfile()->GetPrefs()->SetBoolean(kShowBookmarkBarInstructions,
+                                                  false);
+  EXPECT_FALSE(other.GetVisible());
   EXPECT_FALSE(GetInstructionView()->GetVisible());
 }
 

@@ -88,7 +88,7 @@ std::optional<int> GetCruxLayoutConstant(LayoutConstant constant) {
       return std::nullopt;
     }
     case LayoutConstant::kLocationBarChildCornerRadius:
-      return 6;
+      return 0;
     // Uniform padding keeps the LHS camera/mic chip square. Match site-info
     // width in normal (16 + 2*6 = 28); use 4 in compact so the chip fits
     // location_height (16 + 2*4 = 24 ≤ 26).
@@ -114,7 +114,7 @@ std::optional<int> GetCruxLayoutConstant(LayoutConstant constant) {
       }
       break;
     case LayoutConstant::kToolbarCornerRadius:
-      return 8;
+      return 0;
 
     case LayoutConstant::kLocationBarHeight:
       // Consider adjust below element padding also when this height is changed.

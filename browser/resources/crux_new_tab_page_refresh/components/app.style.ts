@@ -13,24 +13,15 @@ export const horizontalContentPadding = 24
 export const style = scoped.css`
   & {
     --search-transition-duration: 120ms;
-    --zen-bg: #f5f5f3;
-    --zen-fg: #141518;
-    --zen-muted: rgba(20, 21, 24, 0.54);
-    --zen-hairline: rgba(20, 21, 24, 0.1);
-    --zen-hairline-strong: rgba(20, 21, 24, 0.24);
-    --zen-surface: rgba(20, 21, 24, 0.04);
-    --zen-input-bg: #ffffff;
-
-    @media (prefers-color-scheme: dark) {
-      color-scheme: dark;
-      --zen-bg: #0e0f11;
-      --zen-fg: #eceef2;
-      --zen-muted: rgba(236, 238, 242, 0.48);
-      --zen-hairline: rgba(236, 238, 242, 0.1);
-      --zen-hairline-strong: rgba(236, 238, 242, 0.24);
-      --zen-surface: rgba(236, 238, 242, 0.05);
-      --zen-input-bg: #15171b;
-    }
+    color-scheme: light dark;
+    /* The desktop theme's colors, via the Nala tokens. */
+    --zen-bg: ${color.page.background};
+    --zen-fg: ${color.text.primary};
+    --zen-muted: ${color.text.tertiary};
+    --zen-hairline: ${color.divider.subtle};
+    --zen-hairline-strong: ${color.divider.strong};
+    --zen-surface: ${color.container.highlight};
+    --zen-input-bg: ${color.container.background};
   }
 
   .zen-canvas {
@@ -167,18 +158,6 @@ export const style = scoped.css`
       font-family: inherit;
       font-size: 10px;
       line-height: 1.2;
-    }
-  }
-
-  .topsites-container {
-    width: 100%;
-    padding-top: 12px;
-    border-top: 1px solid var(--zen-hairline);
-    display: flex;
-    justify-content: center;
-
-    &:empty {
-      display: none;
     }
   }
 `

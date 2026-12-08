@@ -10,7 +10,6 @@ source_set("unit_tests") {
 
   deps = [
     "//base/test:test_support",
-    "//crux/browser/ui/darker_theme",
     "//crux/ui/color:nala_color_id",
     "//chrome/browser/ui/color:color_headers",
     "//chrome/browser/ui/color:mixers",

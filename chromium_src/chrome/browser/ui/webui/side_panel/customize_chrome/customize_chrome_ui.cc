@@ -11,10 +11,6 @@
 #include "content/public/browser/web_ui_data_source.h"
 #include "ui/webui/webui_util.h"
 
-#if defined(TOOLKIT_VIEWS)
-#include "crux/browser/ui/darker_theme/features.h"
-#endif  // defined(TOOLKIT_VIEWS)
-
 // Add Crux-specific strings to the WebUI data source.
 #define AddLocalizedStrings(...)                                      \
   AddLocalizedStrings(__VA_ARGS__);                                   \
@@ -31,19 +27,13 @@
 #define IDS_NTP_CUSTOMIZE_APPEARANCE_LABEL \
   IDS_CRUX_NTP_CUSTOMIZE_APPEARANCE_LABEL
 
-#if defined(TOOLKIT_VIEWS)
-// Add a boolean data for DarkerTheme mode to WebUI data source.
-#define kNtpFooter kNtpFooter));     \
-  source->AddBoolean(                \
-      "shouldShowDarkerThemeToggle", \
-      base::FeatureList::IsEnabled(darker_theme::features::kCruxDarkerTheme
-#endif  // defined(TOOLKIT_VIEWS)
+// The Crux side panel reads this; Crux has no darker theme.
+#define kNtpFooter kNtpFooter)); \
+  source->AddBoolean("shouldShowDarkerThemeToggle", (false
 
 #include <chrome/browser/ui/webui/side_panel/customize_chrome/customize_chrome_ui.cc>
 
-#if defined(TOOLKIT_VIEWS)
 #undef kNtpFooter
-#endif  // defined(TOOLKIT_VIEWS)
 #undef IDS_NTP_CUSTOMIZE_APPEARANCE_LABEL
 #undef CreatePageHandler
 #undef SetupWebUIDataSource

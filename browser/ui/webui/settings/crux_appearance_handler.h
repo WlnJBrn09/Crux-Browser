@@ -39,6 +39,7 @@ class CruxAppearanceHandler : public settings::SettingsPageUIHandler {
   void GetIsVerticalTabsToggleEnabled(const base::ListValue& args);
   bool IsVerticalTabsToggleEnabled();
   void ToggleVerticalTabs(const base::ListValue& args);
+  void SetCruxTabMode(const base::ListValue& args);
 
   // Compact mode is incompatible with immersive fullscreen (see
   // WindowFeatureController::UsesImmersiveFullscreenMode()), so the compact

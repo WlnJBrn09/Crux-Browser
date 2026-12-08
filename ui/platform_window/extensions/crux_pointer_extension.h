@@ -46,6 +46,9 @@ struct CruxPointerState {
   virtual bool CruxWarpPointer(const ::gfx::PointF& location);                \
   /* Presses/releases a real button through the compositor. `button` is       \
    * ui::EF_LEFT_MOUSE_BUTTON or ui::EF_RIGHT_MOUSE_BUTTON. */                \
-  virtual bool CruxPointerButton(int button, bool pressed);
+  virtual bool CruxPointerButton(int button, bool pressed);                  \
+  /* Nudges the real pointer so the compositor shows it again and gives      \
+   * pointer focus back to the surface under it. */                          \
+  virtual bool CruxWakePointer();
 
 #endif  // CRUX_UI_PLATFORM_WINDOW_EXTENSIONS_CRUX_POINTER_EXTENSION_H_

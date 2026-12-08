@@ -46,7 +46,6 @@ mangle((root) => {
            'settings-crux-profiles-page-index')
     + view('content', 'content', 'CRUX_CONTENT',
            'settings-crux-content-page-index')
-    + view('shields', 'shields', 'SHIELDS', 'settings-shields-page-index')
     + view('cruxMouse', 'cruxMouse', 'CRUX_MOUSE', 'settings-crux-mouse-page',
            'cr-centered-card-container'))
 

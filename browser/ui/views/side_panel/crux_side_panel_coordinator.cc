@@ -124,17 +124,20 @@ void CruxSidePanelCoordinator::Show(
 
   // SidebarContainerView does not monitor panel show/hide events, so the
   // coordinator must update the active item state directly here.
+  // Crux windows have no sidebar, so this is null there.
   auto* controller =
       sidebar::SidebarController::From(base::to_address(browser_));
-  CHECK(controller);
 
   // The sidebar owns the surfaces this panel is mutually exclusive with, so it
   // decides whether the transition into this panel should animate.
   const bool suppress =
-      suppress_animations || controller->ShouldSuppressSidePanelOpenAnimation();
+      suppress_animations ||
+      (controller && controller->ShouldSuppressSidePanelOpenAnimation());
   SidePanelCoordinator::Show(entry, open_trigger, suppress);
 
-  controller->HandleSidePanelOpened(entry.key.id());
+  if (controller) {
+    controller->HandleSidePanelOpened(entry.key.id());
+  }
 }
 
 void CruxSidePanelCoordinator::Close(SidePanelEntryHideReason hide_reason,

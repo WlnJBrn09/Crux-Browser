@@ -25,10 +25,6 @@
 #include "ui/color/color_transform.h"
 #include "ui/gfx/color_utils.h"
 
-#if defined(TOOLKIT_VIEWS)
-#include "crux/browser/ui/darker_theme/darker_theme_color_transform_factory.h"
-#include "crux/browser/ui/darker_theme/features.h"
-#endif  // defined(TOOLKIT_VIEWS)
 
 namespace tabs {
 
@@ -215,8 +211,6 @@ void AddCruxTabThemeColorMixer(ui::ColorProvider* provider,
                            0xFF * 0.7);  // 70% opacity of the input
       });
 
-  // Note that this opacity adjustment will be overriden when darker theme
-  // is applied.
   postprocessing_mixer[kColorTabForegroundInactiveFrameActive] =
       ui::ColorTransform(apply_opacity_for_inactive_tab_foreground);
   postprocessing_mixer[kColorTabForegroundInactiveFrameInactive] =
@@ -227,95 +221,6 @@ void AddCruxTabThemeColorMixer(ui::ColorProvider* provider,
       ui::ColorTransform(apply_opacity_for_inactive_tab_foreground);
   postprocessing_mixer[kColorTabForegroundInactiveHoverFrameInactive] =
       ui::ColorTransform(apply_opacity_for_inactive_tab_foreground);
-
-#if defined(TOOLKIT_VIEWS)
-  if (!base::FeatureList::IsEnabled(
-          darker_theme::features::kCruxDarkerTheme) ||
-      key.custom_theme ||
-      key.scheme_variant != ui::ColorProviderKey::SchemeVariant::kDarker) {
-    return;
-  }
-
-  // Tab background
-  // : active/inactive tab X active/inactive frame
-  postprocessing_mixer[kColorTabBackgroundActiveFrameActive] =
-      darker_theme::ApplyDarknessFromColor(nala::kColorPrimitiveNeutral20);
-  postprocessing_mixer[kColorTabBackgroundActiveFrameInactive] =
-      darker_theme::ApplyDarknessFromColor(nala::kColorPrimitiveNeutral20);
-  postprocessing_mixer[kColorTabBackgroundInactiveFrameActive] = {
-      ui::kColorFrameActive};
-  postprocessing_mixer[kColorTabBackgroundInactiveFrameInactive] = {
-      ui::kColorFrameInactive};
-
-  // Tab foreground - such as title text
-  // : active/inactive tab X active/inactive frame
-  postprocessing_mixer[kColorTabForegroundActiveFrameActive] =
-      darker_theme::ApplyDarknessFromColor(nala::kColorPrimitiveNeutral90);
-  postprocessing_mixer[kColorTabForegroundActiveFrameInactive] = {
-      kColorTabForegroundActiveFrameActive};
-  postprocessing_mixer[kColorTabForegroundInactiveFrameActive] =
-      darker_theme::ApplyDarknessFromColor(nala::kColorPrimitiveNeutral60);
-  postprocessing_mixer[kColorTabForegroundInactiveFrameInactive] =
-      darker_theme::ApplyDarknessFromColor(nala::kColorPrimitiveNeutral60);
-  postprocessing_mixer[kColorTabForegroundInactiveHoverFrameActive] =
-      darker_theme::ApplyDarknessFromColor(nala::kColorPrimitiveNeutral60);
-  postprocessing_mixer[kColorTabForegroundInactiveHoverFrameInactive] =
-      darker_theme::ApplyDarknessFromColor(nala::kColorPrimitiveNeutral60);
-
-  // Tab hovered background
-  postprocessing_mixer[kColorTabBackgroundInactiveHoverFrameActive] =
-      darker_theme::ApplyDarknessFromColor(nala::kColorPrimitiveNeutral10);
-
-  // Split view tile background - horizontal/vertical
-  postprocessing_mixer[kColorCruxSplitViewTileBackgroundHorizontal] =
-      darker_theme::ApplyDarknessFromColor(nala::kColorPrimitiveNeutral5);
-  postprocessing_mixer[kColorCruxSplitViewTileBackgroundVertical] =
-      darker_theme::ApplyDarknessFromColor(nala::kColorPrimitiveNeutral0);
-
-  // NewTabButton
-  postprocessing_mixer[kColorNewTabButtonForegroundFrameActive] = {
-      kColorTabForegroundActiveFrameActive};
-  postprocessing_mixer[kColorNewTabButtonForegroundFrameInactive] = {
-      kColorTabForegroundActiveFrameInactive};
-  postprocessing_mixer[kColorNewTabButtonBackgroundFrameActive] = {
-      ui::kColorFrameActive};
-  postprocessing_mixer[kColorNewTabButtonBackgroundFrameInactive] = {
-      ui::kColorFrameInactive};
-
-  // Tab-strip control / combo-button icons (tab search, horizontal +,
-  // workspaces, scroll chevrons, vertical-tab toolbar search). Chromium maps
-  // these CR color IDs through regular-mixer ColorId references, which cannot
-  // see this postprocessing mixer's overrides of tab-foreground colors — so
-  // without an explicit recipe here the icons keep the regular dark-theme
-  // (near-white) color. Match toolbar icons instead.
-  const SkColor toolbar_icon =
-      postprocessing_mixer.GetResultColor(kColorToolbarButtonIcon);
-  const SkColor toolbar_icon_inactive =
-      postprocessing_mixer.GetResultColor(kColorToolbarButtonIconInactive);
-  postprocessing_mixer[kColorNewTabButtonCRForegroundFrameActive] = {
-      toolbar_icon};
-  postprocessing_mixer[kColorNewTabButtonCRForegroundFrameInactive] = {
-      toolbar_icon_inactive};
-  postprocessing_mixer[kColorTabSearchButtonCRForegroundFrameActive] = {
-      toolbar_icon};
-  postprocessing_mixer[kColorTabSearchButtonCRForegroundFrameInactive] = {
-      toolbar_icon_inactive};
-
-  // Vertical tabs
-  postprocessing_mixer[kColorCruxVerticalTabActiveBackground] =
-      darker_theme::ApplyDarknessFromColor(nala::kColorPrimitiveNeutral20);
-  postprocessing_mixer[kColorCruxVerticalTabHoveredBackground] =
-      darker_theme::ApplyDarknessFromColor(nala::kColorPrimitiveNeutral10);
-  postprocessing_mixer[kColorCruxVerticalTabInactiveBackground] = {
-      kColorToolbar};
-  postprocessing_mixer[kColorCruxVerticalTabSeparator] = {
-      nala::kColorPrimitiveNeutral15};
-
-  postprocessing_mixer[kColorCruxVerticalTabNTBIconColor] = {toolbar_icon};
-  postprocessing_mixer[kColorCruxVerticalTabNTBTextColor] = {toolbar_icon};
-  postprocessing_mixer[kColorCruxVerticalTabNTBShortcutTextColor] = {
-      toolbar_icon};
-#endif  // defined(TOOLKIT_VIEWS)
 }
 
 void AddCruxTabPrivateThemeColorMixer(ui::ColorProvider* provider,

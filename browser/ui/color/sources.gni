@@ -43,6 +43,3 @@ if (!is_android) {
   }
 }
 
-if (toolkit_views) {
-  crux_browser_ui_color_mixers_deps += [ "//crux/browser/ui/darker_theme" ]
-}

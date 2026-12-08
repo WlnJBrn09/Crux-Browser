@@ -4,18 +4,12 @@
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
 #include <memory>
+#include <vector>
 
-#include "base/command_line.h"
-#include "base/test/scoped_feature_list.h"
-#include "crux/browser/ui/tabs/crux_tab_menu_model.h"
-#include "crux/browser/ui/tabs/public/switches.h"
-#include "crux/browser/ui/views/tabs/crux_browser_tab_strip_controller.h"
-#include "crux/components/containers/buildflags/buildflags.h"
+#include "chrome/browser/bookmarks/bookmark_model_factory.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/ui/browser_commands.h"
 #include "chrome/browser/ui/browser_tabstrip.h"
-#include "chrome/browser/ui/browser_window/public/browser_window_features.h"
-#include "chrome/browser/ui/tabs/features.h"
 #include "chrome/browser/ui/tabs/split_tab_menu_model.h"
 #include "chrome/browser/ui/tabs/split_tab_metrics.h"
 #include "chrome/browser/ui/tabs/tab_menu_model_delegate.h"
@@ -23,18 +17,20 @@
 #include "chrome/browser/ui/views/tabs/browser_tab_strip_controller.h"
 #include "chrome/browser/ui/views/tabs/tab/tab_context_menu_controller.h"
 #include "chrome/browser/ui/views/tabs/tab_strip.h"
+#include "chrome/grit/generated_resources.h"
 #include "chrome/test/base/in_process_browser_test.h"
 #include "chrome/test/base/ui_test_utils.h"
+#include "components/bookmarks/browser/bookmark_model.h"
+#include "components/bookmarks/browser/bookmark_utils.h"
+#include "components/bookmarks/test/bookmark_test_helpers.h"
 #include "components/grit/crux_components_strings.h"
 #include "content/public/test/browser_test.h"
+#include "crux/browser/ui/tabs/crux_tab_menu_model.h"
+#include "crux/browser/ui/views/tabs/crux_browser_tab_strip_controller.h"
+#include "crux/grit/crux_generated_resources.h"
 #include "testing/gmock/include/gmock/gmock.h"
 #include "ui/base/l10n/l10n_util.h"
 #include "url/gurl.h"
-
-#if BUILDFLAG(ENABLE_CONTAINERS)
-#include "crux/components/containers/core/browser/containers_test_utils.h"
-#include "crux/components/containers/core/common/features.h"
-#endif  // BUILDFLAG(ENABLE_CONTAINERS)
 
 class CruxTabMenuBrowserTest : public InProcessBrowserTest {
  public:
@@ -49,11 +45,9 @@ class CruxTabMenuBrowserTest : public InProcessBrowserTest {
             ->horizontal_tab_strip_for_testing()
             ->controller());
 
-    auto context_menu_controller = std::make_unique<TabContextMenuController>(
+    return std::make_unique<TabContextMenuController>(
         browser()->tab_strip_model()->GetTabAtIndex(tab_index)->GetHandle(),
         controller);
-
-    return context_menu_controller;
   }
 
   ui::SimpleMenuModel* CreateMenuModelAt(
@@ -64,169 +58,117 @@ class CruxTabMenuBrowserTest : public InProcessBrowserTest {
         browser()->tab_strip_model(), tab_index);
 
     auto* model_ptr = model.get();
-    context_menu_controller->LoadModel(std::move(model));
+    context_menu_controller->LoadModel(std::move(model), model_ptr);
 
     return model_ptr;
   }
-
-  BrowserWindowInterface* CreateBrowser(bool incognito) {
-    if (incognito) {
-      return chrome::OpenEmptyWindow(
-          browser()->GetProfile()->GetPrimaryOTRProfile(
-              /*create_if_needed=*/true),
-          /*should_trigger_session_restore=*/false);
-    }
-    return chrome::OpenEmptyWindow(browser()->GetProfile(),
-                                   /*should_trigger_session_restore=*/false);
-  }
-
-  void AddTabs(BrowserWindowInterface* browser,
-               int new_tab_count,
-               int pinned_tab_count) {
-    std::vector expected = {browser->GetTabStripModel()->GetWebContentsAt(0)};
-    for (int i = 0; i < new_tab_count; ++i) {
-      expected.push_back(chrome::AddAndReturnTabAt(browser, GURL(),
-                                                   /*index=*/-1,
-                                                   /*foreground=*/false));
-    }
-    for (int i = 0; i < pinned_tab_count; ++i) {
-      browser->GetTabStripModel()->SetTabPinned(i, true);
-    }
-  }
-
-  std::vector<content::WebContents*> GetWebContentses(
-      BrowserWindowInterface* browser) {
-    std::vector<content::WebContents*> web_contentses;
-    const auto count = browser->GetTabStripModel()->count();
-    for (int i = 0; i < count; i++) {
-      web_contentses.push_back(
-          browser->GetTabStripModel()->GetWebContentsAt(i));
-    }
-    return web_contentses;
-  }
 };
 
-IN_PROC_BROWSER_TEST_F(CruxTabMenuBrowserTest, Basics) {
+IN_PROC_BROWSER_TEST_F(CruxTabMenuBrowserTest, RequestedMenuOrderAndLabels) {
+  auto* model =
+      BookmarkModelFactory::GetForBrowserContext(browser()->GetProfile());
+  bookmarks::test::WaitForBookmarkModelToLoad(model);
+
   auto menu = CreateMenuControllerAt(0);
-  CreateMenuModelAt(menu.get(), 0);
+  auto* menu_model = CreateMenuModelAt(menu.get(), 0);
 
-  // All items are disable state when there is only one tab.
-  EXPECT_FALSE(menu->IsCommandIdEnabled(TabStripModel::CommandRestoreTab));
-  EXPECT_FALSE(menu->IsCommandIdEnabled(TabStripModel::CommandBookmarkAllTabs));
+  ASSERT_EQ(9u, menu_model->GetItemCount());
 
-  chrome::NewTab(browser(), NewTabTypes::kNewTabCommand);
-  // Still restore tab menu is disabled because there is no closed tab.
-  EXPECT_FALSE(menu->IsCommandIdEnabled(TabStripModel::CommandRestoreTab));
-  // Bookmark all tabs item is enabled if the number of tabs are 2 or more.
-  EXPECT_TRUE(menu->IsCommandIdEnabled(TabStripModel::CommandBookmarkAllTabs));
+  EXPECT_EQ(TabStripModel::CommandNewTabToRight, menu_model->GetCommandIdAt(0));
+  EXPECT_EQ(l10n_util::GetStringUTF16(IDS_CRUX_TAB_CXMENU_NEW_TAB),
+            menu_model->GetLabelAt(0));
 
-  // When a tab is closed, restore tab menu item is enabled.
-  ASSERT_TRUE(
-      ui_test_utils::NavigateToURL(browser(), GURL("crux://version/")));
-  chrome::CloseTab(browser());
-  EXPECT_TRUE(menu->IsCommandIdEnabled(TabStripModel::CommandRestoreTab));
-  EXPECT_FALSE(menu->IsCommandIdEnabled(TabStripModel::CommandBookmarkAllTabs));
+  EXPECT_EQ(TabStripModel::CommandCloseTab, menu_model->GetCommandIdAt(1));
+  EXPECT_EQ(l10n_util::GetStringUTF16(IDS_CRUX_TAB_CXMENU_CLOSE_TAB),
+            menu_model->GetLabelAt(1));
+
+  EXPECT_EQ(TabStripModel::CommandAddToSplit, menu_model->GetCommandIdAt(2));
+  EXPECT_EQ(l10n_util::GetStringUTF16(IDS_CRUX_TAB_CXMENU_OPEN_SPLIT_VIEW),
+            menu_model->GetLabelAt(2));
+
+  EXPECT_EQ(ui::MenuModel::TYPE_SEPARATOR, menu_model->GetTypeAt(3));
+
+  EXPECT_EQ(TabStripModel::CommandReload, menu_model->GetCommandIdAt(4));
+  EXPECT_EQ(l10n_util::GetStringUTF16(IDS_TAB_CXMENU_RELOAD),
+            menu_model->GetLabelAt(4));
+
+  EXPECT_EQ(TabStripModel::CommandDuplicate, menu_model->GetCommandIdAt(5));
+  EXPECT_EQ(l10n_util::GetStringUTF16(IDS_TAB_CXMENU_DUPLICATE),
+            menu_model->GetLabelAt(5));
+
+  EXPECT_EQ(TabStripModel::CommandTogglePinned, menu_model->GetCommandIdAt(6));
+  EXPECT_EQ(l10n_util::GetStringUTF16(IDS_TAB_CXMENU_PIN_TAB),
+            menu_model->GetLabelAt(6));
+
+  EXPECT_EQ(CruxTabMenuModel::kCommandBookmarkTab,
+            menu_model->GetCommandIdAt(7));
+  EXPECT_EQ(l10n_util::GetStringUTF16(IDS_CRUX_TAB_CXMENU_BOOKMARK_TAB),
+            menu_model->GetLabelAt(7));
+
+  EXPECT_EQ(CruxTabMenuModel::kCommandToggleFavoriteTab,
+            menu_model->GetCommandIdAt(8));
+  EXPECT_EQ(l10n_util::GetStringUTF16(IDS_CRUX_TAB_CXMENU_FAVORITE_TAB),
+            menu_model->GetLabelAt(8));
 }
 
-IN_PROC_BROWSER_TEST_F(CruxTabMenuBrowserTest,
-                       BringAllTabsToThisWindow_VisibleWhenOtherBrowserExists) {
-  auto is_command_visible = [&]() {
+IN_PROC_BROWSER_TEST_F(CruxTabMenuBrowserTest, BookmarkAndFavoriteActions) {
+  auto* bookmark_model =
+      BookmarkModelFactory::GetForBrowserContext(browser()->GetProfile());
+  bookmarks::test::WaitForBookmarkModelToLoad(bookmark_model);
+
+  const GURL url_a("https://example.com/a");
+  const GURL url_b("https://example.com/b");
+  ASSERT_TRUE(ui_test_utils::NavigateToURL(browser(), url_a));
+  chrome::AddTabAt(browser(), url_b, -1, /*foreground=*/false);
+  ASSERT_EQ(0, browser()->tab_strip_model()->active_index());
+
+  // Bookmark inactive tab (index 1).
+  {
+    auto menu = CreateMenuControllerAt(1);
+    auto* menu_model = CreateMenuModelAt(menu.get(), 1);
+    auto idx =
+        menu_model->GetIndexOfCommandId(CruxTabMenuModel::kCommandBookmarkTab);
+    ASSERT_TRUE(idx.has_value());
+    EXPECT_TRUE(menu_model->IsEnabledAt(*idx));
+    menu_model->ActivatedAt(*idx);
+    EXPECT_TRUE(bookmarks::IsBookmarkedByUser(bookmark_model, url_b));
+  }
+
+  // Favorite active tab (index 0) -> added to bookmarks bar.
+  {
     auto menu = CreateMenuControllerAt(0);
     auto* menu_model = CreateMenuModelAt(menu.get(), 0);
-    return menu_model
-        ->GetIndexOfCommandId(TabStripModel::CommandBringAllTabsToThisWindow)
-        .has_value();
-  };
+    auto idx = menu_model->GetIndexOfCommandId(
+        CruxTabMenuModel::kCommandToggleFavoriteTab);
+    ASSERT_TRUE(idx.has_value());
+    EXPECT_EQ(l10n_util::GetStringUTF16(IDS_CRUX_TAB_CXMENU_FAVORITE_TAB),
+              menu_model->GetLabelAt(*idx));
+    EXPECT_TRUE(menu_model->IsEnabledAt(*idx));
+    menu_model->ActivatedAt(*idx);
+    ASSERT_EQ(1u, bookmark_model->bookmark_bar_node()->children().size());
+    EXPECT_EQ(url_a, bookmark_model->bookmark_bar_node()->children()[0]->url());
+  }
 
-  // No other browser exists, so the command is not visible.
-  EXPECT_FALSE(is_command_visible());
+  // Also keep a bookmark in Other Bookmarks; Unfavorite should only remove the
+  // Bookmarks Bar entry.
+  bookmark_model->AddNewURL(bookmark_model->other_node(), 0, u"Other A", url_a);
 
-  // Open a new browser and the command becomes visible.
-  auto* new_browser = CreateBrowser(/*incognito=*/false);
-  ASSERT_FALSE(new_browser->GetTabStripModel()->empty());
-  EXPECT_TRUE(is_command_visible());
-
-  // Close the new browser and the command becomes invisible again.
-  CloseBrowserSynchronously(new_browser);
-  EXPECT_FALSE(is_command_visible());
-
-  // New incognito window shouldn't affect the visibility of the command.
-  new_browser = CreateBrowser(/*incognito=*/true);
-  ASSERT_FALSE(new_browser->GetTabStripModel()->empty());
-  EXPECT_FALSE(is_command_visible());
-}
-
-IN_PROC_BROWSER_TEST_F(CruxTabMenuBrowserTest,
-                       BringAllTabsToThisWindow_TabsInOrder) {
-  // Prepare a new browser with multiple tabs.
-  auto* new_browser = CreateBrowser(/*incognito=*/false);
-  constexpr auto kNewTabCount = 4;
-  constexpr auto kPinnedTabCount = 2;
-  AddTabs(new_browser, kNewTabCount, kPinnedTabCount);
-  ASSERT_EQ(new_browser->GetTabStripModel()->count(), kNewTabCount + 1);
-  ASSERT_EQ(new_browser->GetTabStripModel()->IndexOfFirstNonPinnedTab(),
-            kPinnedTabCount);
-  auto expected = GetWebContentses(new_browser);
-
-  auto* tab_strip_model = browser()->GetTabStripModel();
-  AddTabs(browser(), /*new_tab_count*/ 1, /*pinned_tab*/ 1);
-  ASSERT_EQ(tab_strip_model->count(), 2);
-  ASSERT_TRUE(tab_strip_model->IsTabPinned(0));
-  ASSERT_FALSE(tab_strip_model->IsTabPinned(1));
-
-  // All other unpinned tab should be appended after the existing tabs.
-  expected.insert(expected.begin() + kPinnedTabCount,
-                  tab_strip_model->GetWebContentsAt(1));
-  expected.insert(expected.begin(), tab_strip_model->GetWebContentsAt(0));
-
-  // Bring all tabs to this browser
-  auto menu = CreateMenuControllerAt(0);
-  auto* menu_model = CreateMenuModelAt(menu.get(), 0);
-  ASSERT_TRUE(
-      menu_model
-          ->GetIndexOfCommandId(TabStripModel::CommandBringAllTabsToThisWindow)
-          .has_value());
-  menu->ExecuteCommand(TabStripModel::CommandBringAllTabsToThisWindow,
-                       /*event_flags=*/0);
-
-  // The tabs should be moved to the current browser in the order.
-  EXPECT_EQ(tab_strip_model->IndexOfFirstNonPinnedTab(), kPinnedTabCount + 1);
-  EXPECT_THAT(GetWebContentses(browser()), testing::ElementsAreArray(expected));
-}
-
-IN_PROC_BROWSER_TEST_F(CruxTabMenuBrowserTest,
-                       BringAllTabsToThisWindow_MultipleWindows) {
-  auto* new_browser_1 = CreateBrowser(/*incognito=*/false);
-  AddTabs(new_browser_1, /*new_tab_count=*/2, /*pinned_tab_count=*/0);
-  auto tab_count = new_browser_1->GetTabStripModel()->count();
-
-  auto* new_browser_2 = CreateBrowser(/*incognito=*/false);
-  AddTabs(new_browser_2, /*new_tab_count=*/3, /*pinned_tab_count=*/0);
-  tab_count += new_browser_2->GetTabStripModel()->count();
-
-  auto* incognito_browser = CreateBrowser(/*incognito=*/true);
-  AddTabs(incognito_browser, /*new_tab_count=*/4, /*pinned_tab_count=*/0);
-  const auto incognito_tab_count =
-      incognito_browser->GetTabStripModel()->count();
-
-  auto menu = CreateMenuControllerAt(0);
-  auto* menu_model = CreateMenuModelAt(menu.get(), 0);
-  ASSERT_TRUE(
-      menu_model
-          ->GetIndexOfCommandId(TabStripModel::CommandBringAllTabsToThisWindow)
-          .has_value());
-  menu->ExecuteCommand(TabStripModel::CommandBringAllTabsToThisWindow,
-                       /*event_flags=*/0);
-
-  EXPECT_EQ(browser()->tab_strip_model()->count(), tab_count + 1);
-  EXPECT_EQ(incognito_browser->GetTabStripModel()->count(),
-            incognito_tab_count);
+  {
+    auto menu = CreateMenuControllerAt(0);
+    auto* menu_model = CreateMenuModelAt(menu.get(), 0);
+    auto idx = menu_model->GetIndexOfCommandId(
+        CruxTabMenuModel::kCommandToggleFavoriteTab);
+    ASSERT_TRUE(idx.has_value());
+    EXPECT_EQ(l10n_util::GetStringUTF16(IDS_CRUX_TAB_CXMENU_UNFAVORITE_TAB),
+              menu_model->GetLabelAt(*idx));
+    menu_model->ActivatedAt(*idx);
+    EXPECT_TRUE(bookmark_model->bookmark_bar_node()->children().empty());
+    EXPECT_TRUE(bookmarks::IsBookmarkedByUser(bookmark_model, url_a));
+  }
 }
 
 IN_PROC_BROWSER_TEST_F(CruxTabMenuBrowserTest,
                        SplitViewMenuCustomizationTest) {
-  // Smoke test for normal tab closing to verify split view's tab closing
-  // customization doesn't affect original tab closing behavior.
   auto* tab_strip_model = browser()->tab_strip_model();
 
   // Create another normal tab.
@@ -236,8 +178,6 @@ IN_PROC_BROWSER_TEST_F(CruxTabMenuBrowserTest,
   EXPECT_EQ(2, tab_strip_model->count());
   EXPECT_EQ(1, tab_strip_model->active_index());
   {
-    // Cache tab at 0's handle to check it's not closed when closing active tab
-    // at 1 via tab context menu.
     auto tab0_handle = tab_strip_model->GetTabAtIndex(0)->GetHandle();
     auto menu = CreateMenuControllerAt(1);
     CreateMenuModelAt(menu.get(), 1);
@@ -255,8 +195,6 @@ IN_PROC_BROWSER_TEST_F(CruxTabMenuBrowserTest,
   EXPECT_EQ(2, tab_strip_model->count());
   EXPECT_EQ(0, tab_strip_model->active_index());
   {
-    // Cache tab at 0's handle to check it's not closed when closing inactive
-    // tab at 1 via tab context menu.
     auto tab0_handle = tab_strip_model->GetTabAtIndex(0)->GetHandle();
     auto menu = CreateMenuControllerAt(1);
     CreateMenuModelAt(menu.get(), 1);
@@ -303,8 +241,6 @@ IN_PROC_BROWSER_TEST_F(CruxTabMenuBrowserTest,
     ASSERT_TRUE(index.has_value());
     EXPECT_FALSE(menu_model->IsNewFeatureAt(*index));
 
-    // Execute close tab menu on tab at 2 and check only that active tab is
-    // closed from split tab.
     auto tab1_handle = tab_strip_model->GetTabAtIndex(1)->GetHandle();
     menu->ExecuteCommand(TabStripModel::CommandCloseTab,
                          /*event_flags=*/0);
@@ -317,17 +253,13 @@ IN_PROC_BROWSER_TEST_F(CruxTabMenuBrowserTest,
   chrome::NewSplitTab(browser(), split_tabs::SplitTabLayout::kSideBySide,
                       split_tabs::SplitTabCreatedSource::kTabContextMenu);
 
-  // Now we have one normal tab at 0 and split tab at 1 and 2.
   EXPECT_EQ(3, tab_strip_model->count());
   EXPECT_EQ(2, tab_strip_model->active_index());
 
-  // split tab's context menu has arrange command.
   {
     auto tab2_handle = tab_strip_model->GetTabAtIndex(2)->GetHandle();
     auto menu = CreateMenuControllerAt(1);
     CreateMenuModelAt(menu.get(), 1);
-    // Execute close tab menu on tab at 1 and check only that inactive tab is
-    // closed from split tab.
     menu->ExecuteCommand(TabStripModel::CommandCloseTab,
                          /*event_flags=*/0);
     EXPECT_EQ(2, tab_strip_model->count());
@@ -339,12 +271,9 @@ IN_PROC_BROWSER_TEST_F(CruxTabMenuBrowserTest,
   chrome::NewSplitTab(browser(), split_tabs::SplitTabLayout::kSideBySide,
                       split_tabs::SplitTabCreatedSource::kTabContextMenu);
 
-  // Now we have one normal tab at 0 and split tab at 1 and 2.
   EXPECT_EQ(3, tab_strip_model->count());
   EXPECT_EQ(2, tab_strip_model->active_index());
 
-  // Close normal tab when split tab is active and check only that normal tab is
-  // closed.
   {
     auto normal_tab_handle = tab_strip_model->GetTabAtIndex(0)->GetHandle();
     auto menu = CreateMenuControllerAt(0);
@@ -356,18 +285,14 @@ IN_PROC_BROWSER_TEST_F(CruxTabMenuBrowserTest,
               tab_strip_model->GetTabAtIndex(0)->GetHandle());
     EXPECT_NE(normal_tab_handle,
               tab_strip_model->GetTabAtIndex(1)->GetHandle());
-    // Now we have one split view at tab 0 and 1.
   }
 
   // Create another normal tab at 0.
   chrome::AddTabAt(browser(), GURL(), 0, /*foreground*/ true);
 
-  // Now we have one normal tab at 0 and split tab at 1 and 2.
   EXPECT_EQ(3, tab_strip_model->count());
   EXPECT_EQ(0, tab_strip_model->active_index());
 
-  // Close normal tab when split tab is active and check only that normal tab is
-  // closed.
   {
     auto normal_tab_handle = tab_strip_model->GetTabAtIndex(0)->GetHandle();
     auto menu = CreateMenuControllerAt(0);
@@ -378,14 +303,12 @@ IN_PROC_BROWSER_TEST_F(CruxTabMenuBrowserTest,
               tab_strip_model->GetTabAtIndex(0)->GetHandle());
     EXPECT_NE(normal_tab_handle,
               tab_strip_model->GetTabAtIndex(1)->GetHandle());
-    // Now we have one split view at tab 0 and 1.
   }
 
   // Create another normal tab at 0.
   chrome::AddTabAt(browser(), GURL(), 0, /*foreground*/ false);
   tab_strip_model->ActivateTabAt(2);
 
-  // Now we have one normal tab at 0 and split tab at 1 and 2.
   EXPECT_EQ(3, tab_strip_model->count());
   EXPECT_EQ(2, tab_strip_model->active_index());
   {
@@ -413,8 +336,7 @@ IN_PROC_BROWSER_TEST_F(CruxTabMenuBrowserTest,
               arrange_split_menu_model->GetLabelAt(*index));
   }
 
-  // Non active tab's context menu has swap menu when
-  // active tab is split tab.
+  // Non active tab's context menu has swap menu when active tab is split tab.
   {
     auto menu = CreateMenuControllerAt(0);
     auto* menu_model = CreateMenuModelAt(menu.get(), 0);
@@ -429,7 +351,6 @@ IN_PROC_BROWSER_TEST_F(CruxTabMenuBrowserTest,
                        SplitTabEntryIsLastInFirstSection) {
   auto* tab_strip_model = browser()->tab_strip_model();
 
-  // Returns true if |command_id| is the last item before the first separator.
   auto IsLastBeforeFirstSeparator = [](ui::SimpleMenuModel* model,
                                        int command_id) {
     auto cmd_index = model->GetIndexOfCommandId(command_id);
@@ -444,7 +365,7 @@ IN_PROC_BROWSER_TEST_F(CruxTabMenuBrowserTest,
     return false;
   };
 
-  // Case 1: Normal tab, no active split → CommandAddToSplit.
+  // Case 1: Normal tab, no active split -> CommandAddToSplit.
   {
     auto menu = CreateMenuControllerAt(0);
     auto* menu_model = CreateMenuModelAt(menu.get(), 0);
@@ -453,15 +374,14 @@ IN_PROC_BROWSER_TEST_F(CruxTabMenuBrowserTest,
         << "Case 1: CommandAddToSplit should be last before first separator";
   }
 
-  // Add a second tab and open a split view so we can test the remaining cases.
-  chrome::AddTabAt(browser(), GURL(), -1, /*foreground=*/true);
+  chrome::AddTabAt(browser(), GURL(), -1, /*foreground*/ true);
   ASSERT_EQ(2, tab_strip_model->count());
   chrome::NewSplitTab(browser(), split_tabs::SplitTabLayout::kSideBySide,
                       split_tabs::SplitTabCreatedSource::kTabContextMenu);
   ASSERT_EQ(3, tab_strip_model->count());
   ASSERT_EQ(2, tab_strip_model->active_index());
 
-  // Case 2: Tab in split view → CommandArrangeSplit.
+  // Case 2: Tab in split view -> CommandArrangeSplit.
   {
     auto menu = CreateMenuControllerAt(2);
     auto* menu_model = CreateMenuModelAt(menu.get(), 2);
@@ -470,7 +390,7 @@ IN_PROC_BROWSER_TEST_F(CruxTabMenuBrowserTest,
         << "Case 2: CommandArrangeSplit should be last before first separator";
   }
 
-  // Case 3: Normal tab while active tab is split → CommandSwapWithActiveSplit.
+  // Case 3: Normal tab while active tab is split -> CommandSwapWithActiveSplit.
   {
     auto menu = CreateMenuControllerAt(0);
     auto* menu_model = CreateMenuModelAt(menu.get(), 0);
@@ -479,88 +399,4 @@ IN_PROC_BROWSER_TEST_F(CruxTabMenuBrowserTest,
         << "Case 3: CommandSwapWithActiveSplit should be last before first "
            "separator";
   }
-}
-
-IN_PROC_BROWSER_TEST_F(CruxTabMenuBrowserTest,
-                       UpstreamVerticalTabsToggleIsNotDuplicated) {
-  auto menu = CreateMenuControllerAt(0);
-  auto* menu_model = CreateMenuModelAt(menu.get(), 0);
-
-  EXPECT_TRUE(
-      menu_model->GetIndexOfCommandId(TabStripModel::CommandShowVerticalTabs)
-          .has_value());
-  EXPECT_FALSE(
-      menu_model->GetIndexOfCommandId(TabStripModel::CommandToggleVertical)
-          .has_value());
-}
-
-#if BUILDFLAG(ENABLE_CONTAINERS)
-class CruxTabMenuWithContainersBrowserTest : public CruxTabMenuBrowserTest {
- public:
-  CruxTabMenuWithContainersBrowserTest() = default;
-  ~CruxTabMenuWithContainersBrowserTest() override = default;
-
-  void SetUpOnMainThread() override {
-    CruxTabMenuBrowserTest::SetUpOnMainThread();
-    containers::SetContainersEnabled(true, browser()->GetProfile()->GetPrefs());
-  }
-
- private:
-  base::test::ScopedFeatureList feature_list_{
-      containers::features::kContainers};
-};
-
-IN_PROC_BROWSER_TEST_F(CruxTabMenuWithContainersBrowserTest,
-                       ContainersSubMenuExists) {
-  // Regression test for https://github.com/brave/brave-browser/issues/47808
-  // The Containers submenu should be added even if CommandMoveTabsToNewWindow
-  // doesn't exist in the tab context menu.
-  auto menu = CreateMenuControllerAt(0);
-  auto* menu_model = CreateMenuModelAt(menu.get(), 0);
-  auto index =
-      menu_model->GetIndexOfCommandId(TabStripModel::CommandOpenInContainer);
-  EXPECT_TRUE(index.has_value());
-
-  chrome::NewEmptyWindow(browser()->GetProfile());
-
-  menu = CreateMenuControllerAt(0);
-  menu_model = CreateMenuModelAt(menu.get(), 0);
-  index =
-      menu_model->GetIndexOfCommandId(TabStripModel::CommandOpenInContainer);
-  EXPECT_TRUE(index.has_value());
-}
-#endif  // BUILDFLAG(ENABLE_CONTAINERS)
-
-class CruxTabMenuVerticalTabsBrowserTest : public CruxTabMenuBrowserTest {
- public:
-  CruxTabMenuVerticalTabsBrowserTest() = default;
-  ~CruxTabMenuVerticalTabsBrowserTest() override = default;
-
-  void SetUpOnMainThread() override {
-    CruxTabMenuBrowserTest::SetUpOnMainThread();
-
-    base::CommandLine::ForCurrentProcess()->AppendSwitchASCII(
-        tabs::switches::kVerticalTabMigrationSwitch,
-        tabs::switches::kVerticalTabMigrationForceUpstreamValue);
-  }
-};
-
-IN_PROC_BROWSER_TEST_F(CruxTabMenuVerticalTabsBrowserTest,
-                       ShowVerticalTabsAndToggleVerticalAreMutuallyExclusive) {
-  // Regression test for the vertical tab migration effort: when upstream's
-  // vertical tab is enabled, VerticalTabController::
-  // SupportsCruxVerticalTabs() returns false, so Crux's own
-  // CommandShowVerticalTabs item must not be present, and upstream's
-  // CommandToggleVertical item (added because
-  // VerticalTabStripStateController::From() now returns non-null) must be
-  // the one shown instead.
-  auto menu = CreateMenuControllerAt(0);
-  auto* menu_model = CreateMenuModelAt(menu.get(), 0);
-
-  EXPECT_FALSE(
-      menu_model->GetIndexOfCommandId(TabStripModel::CommandShowVerticalTabs)
-          .has_value());
-  EXPECT_TRUE(
-      menu_model->GetIndexOfCommandId(TabStripModel::CommandToggleVertical)
-          .has_value());
 }

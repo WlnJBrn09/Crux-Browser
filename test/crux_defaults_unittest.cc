@@ -5,8 +5,6 @@
 
 #include "base/feature_list.h"
 #include "crux/browser/crux_stats/buildflags.h"
-#include "crux/browser/themes/crux_dark_mode_utils.h"
-#include "crux/browser/ui/color/color_palette.h"
 #include "crux/browser/ui/crux_mouse/crux_mouse_prefs.h"
 #include "crux/browser/ui/tabs/crux_tab_prefs.h"
 #include "crux/components/ai_chat/core/common/buildflags/buildflags.h"
@@ -31,7 +29,6 @@
 #include "components/prefs/testing_pref_service.h"
 #include "components/sync_preferences/testing_pref_service_syncable.h"
 #include "testing/gtest/include/gtest/gtest.h"
-#include "third_party/skia/include/core/SkColor.h"
 
 namespace {
 
@@ -85,17 +82,6 @@ TEST(CruxDefaultsTest, NtpTakeoverAndBackgroundImagesDisabledByDefault) {
   EXPECT_EQ(value->GetInt(), 0);
 }
 
-TEST(CruxDefaultsTest, ObsidianDarkModeAndPaletteDefaults) {
-  TestingPrefServiceSimple local_state;
-  dark_mode::RegisterCruxDarkModeLocalStatePrefs(local_state.registry());
-
-  EXPECT_EQ(
-      local_state.GetInteger(kCruxDarkMode),
-      static_cast<int>(dark_mode::CruxDarkModeType::CRUX_DARK_MODE_TYPE_DARK));
-  EXPECT_EQ(kCruxNewTabBackgroundDark, SkColorSetRGB(0x0E, 0x0F, 0x11));
-  EXPECT_EQ(kCruxNewTabBackgroundLight, SkColorSetRGB(0xF5, 0xF5, 0xF3));
-}
-
 TEST(CruxDefaultsTest, CruxTabModeEnumAndPrefConstants) {
   EXPECT_STREQ(crux_tabs::kCruxTabMode, "crux.tabs.crux_tab_mode");
   EXPECT_EQ(static_cast<int>(crux_tabs::CruxTabMode::kCruxVertical), 0);
@@ -103,6 +89,7 @@ TEST(CruxDefaultsTest, CruxTabModeEnumAndPrefConstants) {
   EXPECT_EQ(static_cast<int>(crux_tabs::CruxTabMode::kSafari), 2);
   EXPECT_EQ(static_cast<int>(crux_tabs::CruxTabMode::kClassic), 3);
   EXPECT_EQ(static_cast<int>(crux_tabs::CruxTabMode::kClassicVertical), 4);
+  EXPECT_EQ(static_cast<int>(crux_tabs::CruxTabMode::kCruxSafari), 5);
   EXPECT_NE(bookmarks::BookmarkBarVisibilityState::kAlwaysHide,
             bookmarks::BookmarkBarVisibilityState::kOnlyShowOnNtp);
 }

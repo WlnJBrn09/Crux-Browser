@@ -512,8 +512,9 @@ void ToggleSidebarPosition(BrowserWindowInterface* browser) {
 
 void ToggleSidebar(BrowserWindowInterface* browser) {
 #if defined(TOOLKIT_VIEWS)
-  // WebUI browser windows have no sidebar UI to toggle.
-  if (!CHECK_DEREF(sidebar::SidebarController::From(browser)).sidebar()) {
+  // Windows without a sidebar have nothing to toggle.
+  auto* controller = sidebar::SidebarController::From(browser);
+  if (!controller || !controller->sidebar()) {
     return;
   }
 

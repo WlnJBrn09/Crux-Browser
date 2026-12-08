@@ -13,6 +13,12 @@
 #include "chrome/browser/chrome_browser_main.h"
 #include "chrome/browser/chrome_browser_main_extra_parts.h"
 
+#if BUILDFLAG(IS_LINUX)
+namespace crux {
+class SystemThemeWatcher;
+}
+#endif
+
 #if BUILDFLAG(IS_LINUX) && BUILDFLAG(IS_OZONE)
 namespace crux_mouse {
 class CruxMouseController;
@@ -28,6 +34,7 @@ class CruxBrowserMainExtraParts : public ChromeBrowserMainExtraParts {
   ~CruxBrowserMainExtraParts() override;
 
   // ChromeBrowserMainExtraParts overrides.
+  void PreEarlyInitialization() override;
   void PostBrowserStart() override;
   void PreMainMessageLoopRun() override;
   void PreProfileInit() override;
@@ -35,6 +42,9 @@ class CruxBrowserMainExtraParts : public ChromeBrowserMainExtraParts {
   void PostDestroyThreads() override;
 
  private:
+#if BUILDFLAG(IS_LINUX)
+  std::unique_ptr<crux::SystemThemeWatcher> system_theme_watcher_;
+#endif
 #if BUILDFLAG(IS_LINUX) && BUILDFLAG(IS_OZONE)
   std::unique_ptr<crux_mouse::CruxMouseController> crux_mouse_controller_;
 #endif

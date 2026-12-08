@@ -13,16 +13,10 @@
 inline constexpr SkColor kPrivateColorForTest = SkColorSetRGB(0xFF, 0x00, 0x00);
 inline constexpr SkColor kLightColorForTest = SkColorSetRGB(0xFF, 0xFF, 0xFF);
 inline constexpr SkColor kDarkColorForTest = SkColorSetRGB(0x11, 0x11, 0x11);
-inline constexpr SkColor kDarkerColorForTest = SkColorSetRGB(0x00, 0x00, 0x00);
 
 inline constexpr SkColor kPrivateFrame = SkColorSetRGB(0x1F, 0x16, 0x29);
 
 inline constexpr SkColor kPrivateTorFrame = SkColorSetRGB(0x22, 0x15, 0x27);
-
-inline constexpr SkColor kCruxNewTabBackgroundDark =
-    SkColorSetRGB(0x0E, 0x0F, 0x11);
-inline constexpr SkColor kCruxNewTabBackgroundLight =
-    SkColorSetRGB(0xF5, 0xF5, 0xF3);
 
 inline constexpr SkAlpha kCruxDisabledControlAlpha = 0x66;  // 40%
 

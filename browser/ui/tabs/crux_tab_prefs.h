@@ -15,12 +15,16 @@ namespace crux_tabs {
 
 enum TabHoverMode { TOOLTIP = 0, CARD = 1, CARD_WITH_PREVIEW = 2 };
 
+// Stored as integers; keep the values stable. Shown as: Crux Vertical, Crux
+// Horizontal, Safari, Horizontal, Vertical and Crux Safari.
 enum class CruxTabMode {
   kCruxVertical = 0,
   kCruxHorizontal = 1,
   kSafari = 2,
   kClassic = 3,
   kClassicVertical = 4,
+  kCruxSafari = 5,
+  kMaxValue = kCruxSafari,
 };
 
 inline constexpr char kCruxTabMode[] = "crux.tabs.crux_tab_mode";

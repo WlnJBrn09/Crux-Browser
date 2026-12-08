@@ -5,6 +5,7 @@
 
 #include "crux/browser/ui/toolbar/crux_app_menu_model.h"
 
+#include <map>
 #include <memory>
 #include <optional>
 #include <string>
@@ -13,28 +14,42 @@
 #include "base/check_op.h"
 #include "base/memory/raw_ptr.h"
 #include "base/notreached.h"
-#include "crux/app/crux_command_ids.h"
-#include "crux/browser/ui/toolbar/app_menu_icons.h"
-#include "crux/components/ai_chat/core/common/buildflags/buildflags.h"
-#include "crux/components/commander/common/buildflags/buildflags.h"
-#include "crux/components/speedreader/common/buildflags/buildflags.h"
 #include "chrome/app/chrome_command_ids.h"
+#include "chrome/browser/browser_process.h"
 #include "chrome/browser/profiles/profile.h"
+#include "chrome/browser/profiles/profile_attributes_entry.h"
+#include "chrome/browser/profiles/profile_attributes_storage.h"
+#include "chrome/browser/profiles/profile_manager.h"
+#include "chrome/browser/profiles/profile_window.h"
+#include "chrome/browser/ui/browser_commands.h"
+#include "chrome/browser/ui/browser_window.h"
 #include "chrome/browser/ui/browser_window/public/browser_window_interface.h"
+#include "chrome/browser/ui/browser_window/public/profile_browser_collection.h"
 #include "chrome/browser/ui/toolbar/app_menu_model.h"
 #include "chrome/browser/ui/ui_features.h"
 #include "chrome/grit/branded_strings.h"
 #include "chrome/grit/generated_resources.h"
 #include "components/grit/crux_components_strings.h"
+#include "crux/app/crux_command_ids.h"
+#include "crux/browser/ui/toolbar/app_menu_icons.h"
+#include "crux/browser/ui/views/autofill/personal_details_dialog.h"
+#include "crux/components/ai_chat/core/common/buildflags/buildflags.h"
+#include "crux/components/commander/common/buildflags/buildflags.h"
+#include "crux/components/speedreader/common/buildflags/buildflags.h"
+#include "crux/components/vector_icons/vector_icons.h"
+#include "crux/grit/crux_generated_resources.h"
+#include "ui/base/accelerators/menu_label_accelerator_util.h"
 #include "ui/base/l10n/l10n_util.h"
 #include "ui/base/models/button_menu_item_model.h"
+#include "ui/base/models/image_model.h"
 #include "ui/base/models/menu_separator_types.h"
 #include "ui/base/ui_base_features.h"
+#include "ui/color/color_id.h"
 
 #if defined(TOOLKIT_VIEWS)
+#include "chrome/browser/ui/views/frame/browser_view.h"
 #include "crux/browser/ui/sidebar/sidebar_service_factory.h"
 #include "crux/browser/ui/sidebar/sidebar_utils.h"
-#include "chrome/browser/ui/views/frame/browser_view.h"
 #endif
 
 #if BUILDFLAG(ENABLE_CRUX_VPN)
@@ -50,6 +65,54 @@
 #endif
 
 namespace {
+
+class LocalProfilesMenu : public ui::SimpleMenuModel,
+                          public ui::SimpleMenuModel::Delegate {
+ public:
+  explicit LocalProfilesMenu(Profile* profile)
+      : SimpleMenuModel(this),
+        current_path_(profile->GetOriginalProfile()->GetPath()) {
+    auto* manager = g_browser_process->profile_manager();
+    if (!manager) {
+      return;
+    }
+    int command = AppMenuModel::kMinOtherProfileCommandId;
+    for (auto* entry : manager->GetProfileAttributesStorage()
+                           .GetAllProfilesAttributesSortedByNameWithCheck()) {
+      if (entry->IsOmitted()) {
+        continue;
+      }
+      paths_.emplace(command, entry->GetPath());
+      AddCheckItem(command++, ui::EscapeMenuLabelAmpersands(entry->GetName()));
+      SetIcon(GetItemCount() - 1,
+              ui::ImageModel::FromVectorIcon(kLeoUserCircleIcon,
+                                             ui::kColorMenuIcon, 16));
+    }
+  }
+
+ private:
+  bool IsCommandIdChecked(int command) const override {
+    const auto entry = paths_.find(command);
+    return entry != paths_.end() && entry->second == current_path_;
+  }
+  void ExecuteCommand(int command, int event_flags) override {
+    const auto entry = paths_.find(command);
+    if (entry != paths_.end()) {
+      profiles::SwitchToProfile(entry->second, /*always_create=*/false);
+    }
+  }
+  const base::FilePath current_path_;
+  std::map<int, base::FilePath> paths_;
+};
+
+struct MenuEntry {
+  int command;
+  std::u16string label;
+  ui::ImageModel icon;
+  raw_ptr<ui::MenuModel> submenu;
+  raw_ptr<ui::ButtonMenuItemModel> buttons;
+  ui::ElementIdentifier element;
+};
 
 class CruxHelpMenuModel : public ui::SimpleMenuModel {
  public:
@@ -112,6 +175,7 @@ void CruxAppMenuModel::Build() {
   BuildPasswordsAndAutofillSubmenu();
   BuildHelpSubMenu();
   BuildSaveAndShareSubmenu();
+  BuildRequestedMenu();
 
   ApplyLeoIcons(this);
   ApplyLeoIcons(bookmark_sub_menu_model());
@@ -134,6 +198,85 @@ void CruxAppMenuModel::Build() {
     CHECK(reading_list_submenu);
     ApplyLeoIcons(static_cast<ui::SimpleMenuModel*>(reading_list_submenu));
   }
+}
+
+void CruxAppMenuModel::BuildRequestedMenu() {
+  std::map<int, MenuEntry> entries;
+  for (size_t i = 0; i < GetItemCount(); ++i) {
+    if (GetTypeAt(i) != ui::MenuModel::TYPE_SEPARATOR) {
+      const int id = GetCommandIdAt(i);
+      entries.emplace(
+          id, MenuEntry{id, GetLabelAt(i), GetIconAt(i), GetSubmenuModelAt(i),
+                        GetButtonMenuItemAt(i), GetElementIdentifierAt(i)});
+    }
+  }
+  Clear();
+  const auto append = [&](int id) {
+    const auto it = entries.find(id);
+    if (it == entries.end()) {
+      return;
+    }
+    const auto& entry = it->second;
+    if (entry.submenu) {
+      AddSubMenuWithIcon(id, entry.label, entry.submenu, entry.icon);
+    } else if (entry.buttons) {
+      AddButtonItem(id, entry.buttons);
+    } else {
+      AddItemWithIcon(id, entry.label, entry.icon);
+    }
+    SetElementIdentifierAt(GetItemCount() - 1, entry.element);
+  };
+
+  sub_menus().push_back(
+      std::make_unique<LocalProfilesMenu>(browser()->GetProfile()));
+  AddSubMenuWithStringId(kProfileMenuPlaceholder,
+                         IDS_SETTINGS_CRUX_PROFILES_TITLE,
+                         sub_menus().back().get());
+  AddItemWithStringId(IDC_OPEN_GUEST_PROFILE, IDS_CRUX_APP_MENU_GUEST);
+  AddItemWithStringId(IDC_MANAGE_CHROME_PROFILES,
+                      IDS_CRUX_APP_MENU_MANAGE_PROFILES);
+  AddSeparator(ui::NORMAL_SEPARATOR);
+  append(IDC_NEW_TAB);
+  if (auto index = GetIndexOfCommandId(IDC_NEW_TAB)) {
+    SetLabel(*index, l10n_util::GetStringUTF16(IDS_NEW_TAB));
+  }
+  append(IDC_NEW_INCOGNITO_WINDOW);
+  if (auto index = GetIndexOfCommandId(IDC_NEW_INCOGNITO_WINDOW)) {
+    SetLabel(*index, l10n_util::GetStringUTF16(IDS_CRUX_APP_MENU_PRIVATE_TAB));
+  }
+  AddSeparator(ui::NORMAL_SEPARATOR);
+  AddItemWithStringId(IDC_SHOW_TAB_LAYOUT_MENU, IDS_CRUX_APP_MENU_TAB_LAYOUT);
+  AddItemWithStringId(IDC_SHOW_CRUX_MOUSE_SETTINGS,
+                      IDS_SETTINGS_CRUX_MOUSE_TITLE);
+  AddItemWithStringId(IDC_MANAGE_EXTENSIONS, IDS_EXTENSIONS_SUBMENU);
+  AddSeparator(ui::NORMAL_SEPARATOR);
+  if (!browser()->GetProfile()->IsGuestSession()) {
+    auto autofill = std::make_unique<ui::SimpleMenuModel>(this);
+    autofill->AddItemWithStringId(IDC_EDIT_PERSONAL_DETAILS,
+                                  IDS_CRUX_PERSONAL_DETAILS);
+    autofill->AddItemWithStringId(IDC_FILL_PERSONAL_DETAILS,
+                                  IDS_CRUX_FILL_PERSONAL_DETAILS);
+    autofill->AddItemWithStringId(IDC_SHOW_PASSWORD_MANAGER,
+                                  IDS_CRUX_ACCOUNTS_AND_PASSWORDS);
+    ApplyLeoIcons(autofill.get());
+    AddSubMenuWithStringId(kPasswordsAndAutofillMenuPlaceholder,
+                           IDS_CRUX_APP_MENU_AUTOFILL, autofill.get());
+    sub_menus().push_back(std::move(autofill));
+  }
+  append(kRecentTabsMenuPlaceholder);
+  append(kBookmarksMenuPlaceholder);
+  if (auto index = GetIndexOfCommandId(kBookmarksMenuPlaceholder)) {
+    SetLabel(*index, l10n_util::GetStringUTF16(IDS_CRUX_APP_MENU_BOOKMARKS));
+  }
+  append(IDC_SHOW_DOWNLOADS);
+  AddSeparator(ui::NORMAL_SEPARATOR);
+  append(kZoomMenuPlaceholder);
+  AddSeparator(ui::NORMAL_SEPARATOR);
+  append(IDC_PRINT);
+  append(kSaveAndShareMenuPlaceholder);
+  AddItemWithStringId(IDC_FIND, IDS_FIND);
+  AddSeparator(ui::NORMAL_SEPARATOR);
+  append(IDC_OPTIONS);
 }
 
 void CruxAppMenuModel::BuildPasswordsAndAutofillSubmenu() {
@@ -485,6 +628,34 @@ void CruxAppMenuModel::RemoveUpstreamMenus() {
 }
 
 void CruxAppMenuModel::ExecuteCommand(int id, int event_flags) {
+  if (id == IDC_MANAGE_CHROME_PROFILES) {
+    chrome::ShowSettingsSubPage(browser(), "profiles");
+    return;
+  }
+  if (id == IDC_SHOW_CRUX_MOUSE_SETTINGS) {
+    chrome::ShowSettingsSubPage(browser(), "cruxMouse");
+    return;
+  }
+  if (id == IDC_EDIT_PERSONAL_DETAILS || id == IDC_FILL_PERSONAL_DETAILS) {
+    crux::ShowPersonalDetails(browser(), id == IDC_FILL_PERSONAL_DETAILS);
+    return;
+  }
+  if (id == IDC_NEW_INCOGNITO_WINDOW) {
+    if (!IsCommandIdEnabled(id)) {
+      return;
+    }
+    auto* profile = browser()->GetProfile()->GetOriginalProfile();
+    auto* private_profile =
+        profile->GetPrimaryOTRProfile(/*create_if_needed=*/true);
+    if (auto* window = ProfileBrowserCollection::GetForProfile(private_profile)
+                           ->FindTabbedBrowser()) {
+      chrome::NewTab(window, NewTabTypes::kNewTabCommand);
+      BrowserWindow::FromBrowser(window)->Show();
+    } else {
+      chrome::NewIncognitoWindow(profile);
+    }
+    return;
+  }
 #if defined(TOOLKIT_VIEWS)
   if (id == IDC_SIDEBAR_SHOW_OPTION_ALWAYS ||
       id == IDC_SIDEBAR_SHOW_OPTION_MOUSEOVER ||
@@ -500,6 +671,12 @@ void CruxAppMenuModel::ExecuteCommand(int id, int event_flags) {
 }
 
 bool CruxAppMenuModel::IsCommandIdEnabled(int id) const {
+  if (id == IDC_SHOW_CRUX_MOUSE_SETTINGS) {
+    return true;
+  }
+  if (id == IDC_EDIT_PERSONAL_DETAILS || id == IDC_FILL_PERSONAL_DETAILS) {
+    return !browser()->GetProfile()->IsOffTheRecord();
+  }
 #if defined(TOOLKIT_VIEWS)
   if (id == IDC_SIDEBAR_SHOW_OPTION_ALWAYS ||
       id == IDC_SIDEBAR_SHOW_OPTION_MOUSEOVER ||

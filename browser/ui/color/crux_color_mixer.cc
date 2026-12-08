@@ -36,10 +36,6 @@
 #include "crux/components/playlist/core/common/features.h"
 #endif
 
-#if defined(TOOLKIT_VIEWS)
-#include "crux/browser/ui/darker_theme/darker_theme_color_transform_factory.h"
-#include "crux/browser/ui/darker_theme/features.h"
-#endif  // defined(TOOLKIT_VIEWS)
 
 namespace {
 
@@ -146,18 +142,6 @@ void AddCruxVpnColorMixer(ui::ColorProvider* provider,
   }
 
   mixer[kColorCruxVpnButtonBackgroundNormal] = {kColorToolbar};
-
-#if defined(TOOLKIT_VIEWS)
-  if (!base::FeatureList::IsEnabled(
-          darker_theme::features::kCruxDarkerTheme) ||
-      key.scheme_variant != ui::ColorProviderKey::SchemeVariant::kDarker) {
-    return;
-  }
-
-  auto& postprocessing_mixer = provider->AddPostprocessingMixer();
-  postprocessing_mixer[kColorCruxVpnButtonBackgroundNormal] =
-      darker_theme::ApplyDarknessFromColor(nala::kColorPrimitiveNeutral5);
-#endif  // defined(TOOLKIT_VIEWS)
 }
 #endif
 
@@ -222,7 +206,7 @@ void AddChromeLightThemeColorMixer(ui::ColorProvider* provider,
   mixer[kColorForTest] = {kLightColorForTest};
   mixer[kColorNewTabButtonBackgroundFrameActive] = {ui::kColorFrameActive};
   mixer[kColorNewTabButtonBackgroundFrameInactive] = {ui::kColorFrameInactive};
-  mixer[kColorNewTabPageBackground] = {kCruxNewTabBackgroundLight};
+  mixer[kColorNewTabPageBackground] = {nala::kColorPageBackground};
   mixer[kColorTabStrokeFrameActive] = {ui::kColorRefNeutral80};
   mixer[kColorTabStrokeFrameInactive] = {kColorTabStrokeFrameActive};
   mixer[kColorToolbarButtonIconInactive] = {
@@ -253,7 +237,7 @@ void AddChromeDarkThemeColorMixer(ui::ColorProvider* provider,
   mixer[kColorForTest] = {kDarkColorForTest};
   mixer[kColorNewTabButtonBackgroundFrameActive] = {ui::kColorFrameActive};
   mixer[kColorNewTabButtonBackgroundFrameInactive] = {ui::kColorFrameInactive};
-  mixer[kColorNewTabPageBackground] = {kCruxNewTabBackgroundDark};
+  mixer[kColorNewTabPageBackground] = {nala::kColorPageBackground};
   mixer[kColorTabStrokeFrameActive] = {ui::kColorRefNeutral25};
   mixer[kColorTabStrokeFrameInactive] = {kColorToolbar};
   mixer[kColorToolbarButtonIconInactive] = {
@@ -312,7 +296,7 @@ void AddCruxColorMixerForAllThemes(ui::ColorProvider* provider,
   mixer[kColorToolbarButtonActivated] = {nala::kColorPrimitiveBlurple60};
   mixer[kColorSidebarButtonPressed] = {kColorToolbarButtonActivated};
 
-  mixer[kColorLocationBarFocusRing] = {nala::kColorPrimitivePrimary50};
+  mixer[kColorLocationBarFocusRing] = {nala::kColorSchemesPrimary};
 
   // Search conversion button in omnibox.
   mixer[kColorSearchConversionButtonText] = {nala::kColorPrimary60};
@@ -435,8 +419,7 @@ void AddCruxLightThemeColorMixer(ui::ColorProvider* provider,
   // interaction.
   mixer[kColorCruxDownloadToolbarButtonActive] = {nala::kColorIconInteractive};
 
-  mixer[kColorLocationBarHoveredShadow] = {
-      SkColorSetA(SK_ColorBLACK, 0.07 * 255)};
+  mixer[kColorLocationBarHoveredShadow] = {SK_ColorTRANSPARENT};
 
   // Colors for HelpBubble. IDs are defined in
   // chrome/browser/ui/color/chrome_color_id.h
@@ -498,8 +481,7 @@ void AddCruxDarkThemeColorMixer(ui::ColorProvider* provider,
 
   mixer[kColorCruxDownloadToolbarButtonActive] = {nala::kColorIconInteractive};
 
-  mixer[kColorLocationBarHoveredShadow] = {
-      SkColorSetA(SK_ColorBLACK, 0.4 * 255)};
+  mixer[kColorLocationBarHoveredShadow] = {SK_ColorTRANSPARENT};
 
   // Colors for HelpBubble. IDs are defined in
   // chrome/browser/ui/color/chrome_color_id.h
@@ -509,40 +491,6 @@ void AddCruxDarkThemeColorMixer(ui::ColorProvider* provider,
       kColorToolbarInkDropHover};
 
   mixer[ui::kColorMenuButtonBackground] = {SK_ColorTRANSPARENT};
-
-#if defined(TOOLKIT_VIEWS)
-  if (!base::FeatureList::IsEnabled(
-          darker_theme::features::kCruxDarkerTheme) ||
-      key.scheme_variant != ui::ColorProviderKey::SchemeVariant::kDarker) {
-    return;
-  }
-
-  auto& postprocessing_mixer = provider->AddPostprocessingMixer();
-  postprocessing_mixer[kColorForTest] = {kDarkerColorForTest};
-  postprocessing_mixer[ui::kColorFrameActive] =
-      darker_theme::ApplyDarknessFromColor(nala::kColorPrimitiveNeutral0);
-  postprocessing_mixer[ui::kColorFrameInactive] = {
-      postprocessing_mixer.GetResultColor(ui::kColorFrameActive)};
-  postprocessing_mixer[kColorToolbar] =
-      darker_theme::ApplyDarknessFromColor(nala::kColorPrimitiveNeutral5);
-
-  // Override saved tab group button / bookmark folder icon color in darker
-  // theme. These colors are originally defined in material_chrome_color_mixer,
-  // But we override them here because we want to override these only when it's
-  // darker theme mode except Private/Tor profile. Also we want to make it sure
-  // they are overridden regardless of order of adding mixers, so we use
-  // postprocessing mixer.
-  postprocessing_mixer[kColorBookmarkFolderIcon] = {
-      nala::kColorPrimitiveNeutral40};
-  postprocessing_mixer[kColorBookmarkButtonIcon] = {
-      nala::kColorPrimitiveNeutral40};
-
-  // Override menu separator color in darker theme from application side.
-  postprocessing_mixer[ui::kColorMenuSeparator] = {
-      nala::kColorPrimitiveNeutral15};
-  postprocessing_mixer[kColorCruxContentsOutline] = {
-      nala::kColorPrimitiveNeutral15};
-#endif  // defined(TOOLKIT_VIEWS)
 }
 
 // Handling dark or light theme on normal profile.
@@ -711,6 +659,7 @@ void AddCruxOmniboxColorMixer(ui::ColorProvider* provider,
 
   if (!key.custom_theme) {
     mixer[kColorToolbarContentAreaSeparator] = {nala::kColorDividerSubtle};
+    mixer[kColorLocationBarBorder] = {nala::kColorDividerStrong};
 
     if (use_accent_tinted_omnibox && is_dark) {
       // Nala omnibox tokens use neutral primitives which do not visibly pick up
@@ -754,66 +703,6 @@ void AddCruxOmniboxColorMixer(ui::ColorProvider* provider,
   mixer[kColorOmniboxIconBackground] = {SK_ColorTRANSPARENT};
   mixer[kColorOmniboxSecurityChipDangerousBackground] = {SK_ColorTRANSPARENT};
   mixer[kColorOmniboxSecurityChipText] = {kColorOmniboxSecurityChipDangerous};
-
-#if defined(TOOLKIT_VIEWS)
-  if (!base::FeatureList::IsEnabled(
-          darker_theme::features::kCruxDarkerTheme) ||
-      key.scheme_variant != ui::ColorProviderKey::SchemeVariant::kDarker) {
-    return;
-  }
-
-  auto& postprocessing_mixer = provider->AddPostprocessingMixer();
-  // Location bar
-  // Note: The darker (ultra dark) theme intentionally keeps the original
-  // omnibar tokens regardless of accent color. Accent tinting only applies to
-  // the regular dark-mode branch in AddCruxOmniboxColorMixer's
-  // !custom_theme block.
-  postprocessing_mixer[kColorLocationBarBackground] = {
-      nala::kColorPrimitiveNeutral0};
-  postprocessing_mixer[kColorLocationBarBackgroundHovered] = {
-      nala::kColorPrimitiveNeutral0};
-
-  // Omnibox
-  postprocessing_mixer[kColorOmniboxResultsBackground] = {
-      nala::kColorPrimitiveNeutral0};
-  postprocessing_mixer[kColorOmniboxResultsBackgroundHovered] = {
-      nala::kColorPrimitiveNeutral20};
-  postprocessing_mixer[kColorOmniboxResultsBackgroundSelected] = {
-      nala::kColorPrimitiveNeutral20};
-  postprocessing_mixer[kColorCruxOmniboxResultViewSeparator] = {
-      nala::kColorPrimitiveNeutral20};
-
-  // Toolbar
-  postprocessing_mixer[kColorToolbarButtonIcon] = {
-      nala::kColorPrimitiveNeutral50};
-  postprocessing_mixer[kColorToolbarButtonIconPressed] = {
-      nala::kColorPrimitiveNeutral60};
-  postprocessing_mixer[kColorToolbarButtonIconInactive] = {
-      SkColorSetA(postprocessing_mixer.GetResultColor(kColorToolbarButtonIcon),
-                  0xff * 0.6)};
-  postprocessing_mixer[kColorToolbarButtonIconHovered] =
-      darker_theme::ApplyDarknessFromColor(nala::kColorPrimitiveNeutral60);
-  postprocessing_mixer[kColorToolbarButtonActivated] = {
-      nala::kColorPrimitivePrimary60};
-  postprocessing_mixer[kColorToolbarInkDrop] = {nala::kColorPrimitiveNeutral10};
-  postprocessing_mixer[kColorToolbarInkDropHover] = {
-      nala::kColorPrimitiveNeutral10};
-  postprocessing_mixer[kColorToolbarInkDropRipple] = {
-      nala::kColorPrimitiveNeutral20};
-
-  // Sidebar button
-  postprocessing_mixer[kColorSidebarButtonBase] = {
-      postprocessing_mixer.GetResultColor(kColorToolbarButtonIcon)};
-  if (!HasCustomToolbarColor(key)) {
-    mixer[kColorSidebarButtonPressed] = {
-        postprocessing_mixer.GetResultColor(kColorToolbarButtonActivated)};
-  }
-
-  if (!key.custom_theme) {
-    mixer[kColorToolbarContentAreaSeparator] = {
-        postprocessing_mixer.GetResultColor(kColorToolbar)};
-  }
-#endif  // defined(TOOLKIT_VIEWS)
 }
 
 void AddBravifiedTabStripColorMixer(ui::ColorProvider* provider,

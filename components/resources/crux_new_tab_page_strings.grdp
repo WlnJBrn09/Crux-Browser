@@ -221,6 +221,10 @@
     URL
   </message>
 
+  <message name="IDS_NEW_TAB_CRUX_SHORTCUT_LAYOUT" desc="Short label for opening the tab layout menu on the New Tab page" formatter_data="webui=CruxNewTabPage">
+    Layout
+  </message>
+
   <message name="IDS_NEW_TAB_CRUX_SHORTCUT_SPLIT" desc="Short label for opening Split View on the New Tab page" formatter_data="webui=CruxNewTabPage">
     Split
   </message>

@@ -17,8 +17,6 @@ settings_namespace_rewrites = [
   "settings.CruxRewardsBrowserProxyImpl|CruxRewardsBrowserProxyImpl",
   "settings.CruxSearchEnginesPageBrowserProxyImpl|CruxSearchEnginesPageBrowserProxyImpl",
   "settings.CruxSyncBrowserProxy|CruxSyncBrowserProxy",
-  "settings.DefaultCruxShieldsBrowserProxyImpl|DefaultCruxShieldsBrowserProxyImpl",
-  "settings.SocialBlockingPageProxyImpl|SocialBlockingPageProxyImpl",
   "settings.Router|Router",
 ]
 

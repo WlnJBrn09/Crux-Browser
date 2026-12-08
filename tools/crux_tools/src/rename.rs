@@ -52,6 +52,8 @@ fn allowed_patterns() -> Vec<(&'static str, String)> {
                 .to_string(),
         ),
         ("app_id", r"\bcom\.@(?:\.[A-Za-z0-9_]+)+".to_string()),
+        // External import-source labels and Linux profile locations.
+        ("import_source", r#""(?:@@(?: Beta| Nightly)?(?: \(Flatpak\))?|(?:com\.@\.Browser/config/)?@@Software/@@-Browser(?:-Beta|-Nightly)?)""#.to_string()),
         ("chromium_api", r"\bSEARCH_ENGINE_@^\b".to_string()),
         ("crate", r"@[-_]miracl\w*".to_string()),
         (
@@ -362,6 +364,21 @@ mod tests {
             rename_text(&o("github.com/@OLD@/@OLD@-core/issues/1 @OLD@_id")),
             o("github.com/@OLD@/@OLD@-core/issues/1 crux_id")
         );
+    }
+
+    #[test]
+    fn preserves_external_import_sources() {
+        for source in [
+            r#""@CAP@""#,
+            r#""@CAP@ Beta""#,
+            r#""@CAP@ (Flatpak)""#,
+            r#""@CAP@Software/@CAP@-Browser""#,
+            r#""com.@OLD@.Browser/config/@CAP@Software/@CAP@-Browser""#,
+        ] {
+            let source = o(source);
+            assert_eq!(rename_text(&source), source);
+        }
+        assert_eq!(rename_text(&o("@CAP@InternalClass")), "CruxInternalClass");
     }
 }
 

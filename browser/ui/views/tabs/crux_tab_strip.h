@@ -117,6 +117,7 @@ class CruxTabStrip : public TabStrip {
   CruxVerticalTabStripRegionView* GetVerticalTabStripRegionView() const;
 
   void OnAlwaysHideCloseButtonPrefChanged();
+  void OnCruxTabModePrefChanged();
   void OnTabMinWidthModePrefChanged();
   void OnScrollableHorizontalTabStripPrefChanged();
   void OnCompactModePrefChanged();
@@ -136,6 +137,7 @@ class CruxTabStrip : public TabStrip {
   BooleanPrefMember always_use_mini_accent_icon_;
 #endif  // BUILDFLAG(ENABLE_CONTAINERS)
   IntegerPrefMember tab_min_width_mode_;
+  IntegerPrefMember crux_tab_mode_;
   base::OneShotTimer orientation_update_timer_;
 };
 

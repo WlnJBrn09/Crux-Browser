@@ -1,3 +1,5 @@
 include_rules = [
+  "+third_party/skia/include/core/SkColor.h",
   "+ui/color",
+  "+ui/gfx/color_utils.h",
 ]

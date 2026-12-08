@@ -154,8 +154,6 @@
 #endif
 
 #if defined(TOOLKIT_VIEWS)
-#include "crux/browser/ui/darker_theme/features.h"
-#include "crux/browser/ui/darker_theme/pref_names.h"
 #include "crux/components/sidebar/browser/pref_names.h"
 #endif
 
@@ -295,6 +293,9 @@ void RegisterProfilePrefsForMigration(
 
   // Added 10/2025
   registry->RegisterBooleanPref(dark_mode::kCruxDarkModeMigrated, false);
+
+  // Added 12/2026
+  registry->RegisterBooleanPref(kBookmarkBarShownByDefaultMigrated, false);
 #endif
 #if BUILDFLAG(ENABLE_CRUX_WALLET)
   crux_wallet::RegisterProfilePrefsForMigration(registry);
@@ -567,6 +568,8 @@ void RegisterProfilePrefs(user_prefs::PrefRegistrySyncable* registry) {
   registry->RegisterBooleanPref(kEnableWindowClosingConfirm, true);
   registry->RegisterBooleanPref(crux_tabs::kEnableClosingLastTab, true);
   registry->RegisterBooleanPref(kShowFullscreenReminder, true);
+  registry->RegisterBooleanPref(kShowBookmarkBarInstructions, true);
+  registry->RegisterStringPref(kLocalAutofillDetails, std::string());
   registry->RegisterBooleanPref(
       kWebViewRoundedCorners,
       base::FeatureList::IsEnabled(features::kCruxRoundedCornersByDefault));
@@ -617,9 +620,6 @@ void RegisterProfilePrefs(user_prefs::PrefRegistrySyncable* registry) {
 
 #if defined(TOOLKIT_VIEWS)
   bookmarks::prefs::RegisterProfilePrefs(registry);
-  if (base::FeatureList::IsEnabled(darker_theme::features::kCruxDarkerTheme)) {
-    registry->RegisterBooleanPref(darker_theme::prefs::kCruxDarkerMode, true);
-  }
 #endif  // defined(TOOLKIT_VIEWS)
 
 #if BUILDFLAG(ENABLE_CRUX_ADS)

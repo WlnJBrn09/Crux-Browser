@@ -70,8 +70,12 @@ class CruxVirtualPointer
 
   // `linux_button` is BTN_LEFT / BTN_RIGHT.
   bool Button(uint32_t linux_button, bool pressed);
+  // Relative motion, in compositor logical pixels.
+  bool Motion(double dx, double dy);
 
  private:
+  bool EnsurePointer();
+
   raw_ptr<zwlr_virtual_pointer_manager_v1> manager_;
   raw_ptr<zwlr_virtual_pointer_v1> pointer_ = nullptr;
   raw_ptr<WaylandConnection> connection_;

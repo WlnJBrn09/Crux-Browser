@@ -113,3 +113,50 @@ html:not(#z) {
   --leo-color-primitive-tertiary-98: var(--color-ref-tertiary98);
   --leo-color-primitive-tertiary-99: var(--color-ref-tertiary99);
 }
+
+/* Crux sets every UI font in OpenMono Kinky, bundled with the browser. */
+html:not(#z) {
+  --leo-font-components-button-default: 600 14px/20px 'OpenMono Kinky', ui-monospace, monospace;
+  --leo-font-components-button-jumbo: 600 18px/24px 'OpenMono Kinky', ui-monospace, monospace;
+  --leo-font-components-button-large: 600 16px/22px 'OpenMono Kinky', ui-monospace, monospace;
+  --leo-font-components-button-small: 600 12px/18px 'OpenMono Kinky', ui-monospace, monospace;
+  --leo-font-components-label: 400 12px/12px 'OpenMono Kinky', ui-monospace, monospace;
+  --leo-font-components-navbutton: 600 14px/22px 'OpenMono Kinky', ui-monospace, monospace;
+  --leo-font-components-numbers-large: 600 36px/46px 'OpenMono Kinky', ui-monospace, monospace;
+  --leo-font-components-tableheader: 600 13px/16px 'OpenMono Kinky', ui-monospace, monospace;
+  --leo-font-default-link: 400 14px/22px 'OpenMono Kinky', ui-monospace, monospace;
+  --leo-font-default-regular: 400 14px/22px 'OpenMono Kinky', ui-monospace, monospace;
+  --leo-font-default-semibold: 600 14px/22px 'OpenMono Kinky', ui-monospace, monospace;
+  --leo-font-heading-display1: 600 46px/54px 'OpenMono Kinky', ui-monospace, monospace;
+  --leo-font-heading-display2: 600 40px/48px 'OpenMono Kinky', ui-monospace, monospace;
+  --leo-font-heading-display3: 600 34px/40px 'OpenMono Kinky', ui-monospace, monospace;
+  --leo-font-heading-h1: 600 28px/34px 'OpenMono Kinky', ui-monospace, monospace;
+  --leo-font-heading-h2: 600 22px/28px 'OpenMono Kinky', ui-monospace, monospace;
+  --leo-font-heading-h3: 600 20px/26px 'OpenMono Kinky', ui-monospace, monospace;
+  --leo-font-heading-h4: 600 16px/24px 'OpenMono Kinky', ui-monospace, monospace;
+  --leo-font-large-link: 400 16px/24px 'OpenMono Kinky', ui-monospace, monospace;
+  --leo-font-large-regular: 400 16px/24px 'OpenMono Kinky', ui-monospace, monospace;
+  --leo-font-large-semibold: 600 16px/24px 'OpenMono Kinky', ui-monospace, monospace;
+  --leo-font-monospace-default: 400 14px/16.8px 'OpenMono Kinky', ui-monospace, monospace;
+  --leo-font-monospace-large: 400 16px/19.2px 'OpenMono Kinky', ui-monospace, monospace;
+  --leo-font-monospace-small: 400 12px/14.4px 'OpenMono Kinky', ui-monospace, monospace;
+  --leo-font-small-link: 400 12px/18px 'OpenMono Kinky', ui-monospace, monospace;
+  --leo-font-small-regular: 400 12px/18px 'OpenMono Kinky', ui-monospace, monospace;
+  --leo-font-small-semibold: 600 12px/18px 'OpenMono Kinky', ui-monospace, monospace;
+  --leo-font-x-small-link: 400 11px/16px 'OpenMono Kinky', ui-monospace, monospace;
+  --leo-font-x-small-regular: 400 11px/16px 'OpenMono Kinky', ui-monospace, monospace;
+  --leo-font-x-small-semibold: 600 11px/16px 'OpenMono Kinky', ui-monospace, monospace;
+  font-family: 'OpenMono Kinky', ui-monospace, monospace;
+}
+
+/* Square, like the rest of Crux. Pills (--leo-radius-full) stay round. */
+html:not(#z) {
+  --leo-radius-2xs: 0;
+  --leo-radius-xs: 0;
+  --leo-radius-s: 0;
+  --leo-radius-m: 0;
+  --leo-radius-l: 0;
+  --leo-radius-xl: 0;
+  --leo-radius-xxl: 0;
+  --cr-card-border-radius: 0;
+}

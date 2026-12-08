@@ -11,12 +11,13 @@
 #include "base/strings/utf_string_conversions.h"
 #include "base/threading/scoped_blocking_call.h"
 #include "base/values.h"
+#include "chrome/grit/generated_resources.h"
+#include "components/user_data_importer/common/importer_data_types.h"
+#include "components/user_data_importer/common/importer_type.h"
 #include "crux/common/importer/chrome_importer_utils.h"
 #include "crux/common/importer/importer_constants.h"
 #include "crux/components/crux_origin/buildflags/buildflags.h"
 #include "crux/grit/crux_generated_resources.h"
-#include "chrome/grit/generated_resources.h"
-#include "components/user_data_importer/common/importer_type.h"
 #include "ui/base/l10n/l10n_util.h"
 
 namespace {
@@ -34,8 +35,15 @@ void AddChromeToProfiles(
     uint16_t items = user_data_importer::NONE;
     auto* profile = dict->FindString("id");
     auto* name = dict->FindString("name");
-    DCHECK(profile);
-    DCHECK(name);
+    if (!profile || !name) {
+      continue;
+    }
+    const base::FilePath profile_path =
+        base::FilePath::FromUTF8Unsafe(*profile);
+    if (profile_path.IsAbsolute() || profile_path.ReferencesParent() ||
+        (!profile_path.empty() && profile_path != profile_path.BaseName())) {
+      continue;
+    }
     base::FilePath path = user_data_folder;
     if (!ChromeImporterCanImport(path.Append(base::FilePath::StringType(
                                      profile->begin(), profile->end())),
@@ -123,6 +131,14 @@ void DetectChromeProfiles(
       GetWhaleUserDataFolder(), kWhaleBrowser, user_data_importer::TYPE_WHALE);
 
 #if BUILDFLAG(IS_LINUX)
+  for (const auto& source : GetAdditionalChromiumImportSources()) {
+    AddChromeToProfiles(
+        profiles,
+        GetChromeSourceProfiles(
+            source.user_data_folder.AppendASCII(kChromeLocalStateFile)),
+        source.user_data_folder, source.browser_name, source.importer_type);
+  }
+
   // Installed via snap Opera has different profile path.
   AddChromeToProfiles(
       profiles,

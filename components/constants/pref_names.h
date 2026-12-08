@@ -40,6 +40,9 @@ inline constexpr char kWeekOfInstallation[] =
 inline constexpr char kWidevineEnabled[] = "crux.widevine_opted_in";
 inline constexpr char kAskEnableWidvine[] = "crux.ask_widevine_install";
 inline constexpr char kShowBookmarksButton[] = "crux.show_bookmarks_button";
+inline constexpr char kShowBookmarkBarInstructions[] =
+    "crux.show_bookmark_bar_instructions";
+inline constexpr char kLocalAutofillDetails[] = "crux.autofill.encrypted_details";
 inline constexpr char kShowSidePanelButton[] = "crux.show_side_panel_button";
 inline constexpr char kShowScreenshotButton[] = "crux.show_screenshot_button";
 inline constexpr char kLocationBarIsWide[] = "crux.location_bar_is_wide";
@@ -126,6 +129,11 @@ inline constexpr char kShowFullscreenReminder[] =
 
 inline constexpr char kDefaultBrowserLaunchingCount[] =
     "crux.default_browser.launching_count";
+
+// Whether the bookmark bar default (shown) has been applied to a profile
+// made when it was hidden by default.
+inline constexpr char kBookmarkBarShownByDefaultMigrated[] =
+    "crux.bookmarks.bar_shown_by_default_migrated";
 
 // deprecated
 inline constexpr char kOtherBookmarksMigrated[] =

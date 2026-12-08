@@ -8,6 +8,7 @@
 
 #include "base/compiler_specific.h"
 #include "base/memory/raw_ptr.h"
+#include "components/prefs/pref_change_registrar.h"
 #include "ui/base/metadata/metadata_header_macros.h"
 #include "ui/views/context_menu_controller.h"
 #include "ui/views/view.h"
@@ -15,6 +16,7 @@
 namespace views {
 class Label;
 class Link;
+class ImageButton;
 }  // namespace views
 
 class BrowserWindowInterface;
@@ -29,6 +31,7 @@ class BookmarkBarInstructionsView : public views::View,
   METADATA_HEADER(BookmarkBarInstructionsView, views::View)
  public:
   explicit BookmarkBarInstructionsView(BrowserWindowInterface* browser);
+  ~BookmarkBarInstructionsView() override;
   BookmarkBarInstructionsView(const BookmarkBarInstructionsView&) = delete;
   BookmarkBarInstructionsView& operator=(const BookmarkBarInstructionsView&) =
       delete;
@@ -48,10 +51,14 @@ class BookmarkBarInstructionsView : public views::View,
 
   void UpdateColors();
   void LinkClicked();
+  void Dismiss();
+  void OnInstructionsPreferenceChanged();
   SkColor GetInstructionsTextColor();
 
   raw_ptr<views::Label> instructions_ = nullptr;
   raw_ptr<views::Link> import_link_ = nullptr;
+  raw_ptr<views::ImageButton> dismiss_button_ = nullptr;
+  PrefChangeRegistrar pref_change_registrar_;
 
   raw_ptr<BrowserWindowInterface> browser_ = nullptr;
 };

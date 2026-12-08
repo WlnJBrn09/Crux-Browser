@@ -9,8 +9,8 @@
 // constants from our crux_layout_constants.cc because we already override
 // TOOLBAR_CORNER_RADIUS with different value.
 // Not re-defined SetCornerRadius() like below because it is declared from many
-// headers. #define SetCornerRadius(...) SetCornerRadius(8)
-#define kToolbarCornerRadius kToolbarCornerRadius)); (SetCornerRadius(8
+// headers. #define SetCornerRadius(...) SetCornerRadius(0)
+#define kToolbarCornerRadius kToolbarCornerRadius)); (SetCornerRadius(0
 
 #include <chrome/browser/ui/views/omnibox/omnibox_suggestion_button_row_view.cc>
 
